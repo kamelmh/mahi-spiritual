@@ -363,9 +363,6 @@ const QuranAIStudy = (function() {
         if (stale) return stale;
         return null;
     }
-        } catch (e) { /* fallback */ }
-        return [];
-    }
 
     async function fetchArabicText(surah) {
         const endpoint = `surah/${surah}/ar.alafasy`;

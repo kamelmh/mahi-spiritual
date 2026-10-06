@@ -4,10 +4,15 @@
   "description": "MAHI Spiritual System — Astrology, Quran, and Daily Practice Dashboard",
   "scripts": {
     "generate": "python -m backend.generate",
+    "generate:chart": "node backend/regenerate-chart.js",
+    "generate:family": "node backend/regenerate-family.js",
+    "generate:transits": "node backend/regenerate-transits.js",
     "build": "python build.py",
     "dev": "cd frontend && python -m http.server 8000",
     "dev:open": "cd frontend && python -m http.server 8000 --open",
     "test": "python tests/test_backend.py",
+    "test:logic": "node tests/logic-harness.js",
+    "test:all": "node tests/logic-harness.js && node --check frontend/js/quran-progression.js && node --check frontend/js/hifdh-engine.js && node --check frontend/js/fsrs-engine.js && node --check frontend/js/lunar.js",
     "test:e2e": "node node_modules/@playwright/test/cli.js test --reporter=list",
     "lint": "echo 'No linter configured yet'",
     "clean": "rm -rf frontend/data/chart.json frontend/data/family.json frontend/data/dasha.json frontend/data/transits.json test-results/",
@@ -28,5 +33,9 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.62.1"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1",
+    "sweph": "^2.10.3-8"
   }
 }

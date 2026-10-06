@@ -1,7 +1,7 @@
 // MAHI Spiritual System — Service Worker
 // Enables offline use after first visit
 
-const CACHE_NAME = 'mahi-spiritual-v2';
+const CACHE_NAME = 'mahi-spiritual-v8';
 const ASSETS = [
   '/',
   '/index.html',
@@ -10,6 +10,7 @@ const ASSETS = [
   '/css/themes.css',
   '/css/mystic.css',
   '/css/enhanced.css',
+  '/css/quran-display.css',
   '/js/utils.js',
   '/js/state.js',
   '/js/chart-engine.js',
@@ -20,6 +21,11 @@ const ASSETS = [
   '/js/recitation-engine.js',
   '/js/audio-player.js',
   '/js/quran-audio.js',
+  '/js/quran-audio-engine.js',
+  '/js/quran-display.js',
+  '/js/fsrs-engine.js',
+  '/js/quran-tadabbur.js',
+  '/js/quran-progression.js',
   '/js/notifications.js',
   '/js/progress-charts.js',
   '/js/export-reports.js',
@@ -33,11 +39,14 @@ const ASSETS = [
   '/js/family.js',
   '/js/vedic-compat.js',
   '/js/astro-connector.js',
+  '/js/hifdh-engine.js',
+  '/js/quran-ai-study.js',
   '/data/chart.json',
   '/data/verses.json',
   '/data/family.json',
   '/data/dasha.json',
   '/data/transits.json',
+  '/data/lunar-recitation.json',
   '/data/practice.json',
   '/data/spiritual-content.json',
   '/manifest.json'

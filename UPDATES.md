@@ -7,6 +7,112 @@ When finishing work, append an entry below.
 
 ## Recent Changes
 
+### 2026-10-06 — Family chart math ported to Node; family page render fixes; transits refreshed
+- **What:**
+  - **`backend/regenerate-family.js`** (new): full Node+sweph port of `engine.py calculate_family_charts()` — regenerates `frontend/data/family.json` for all 8 members without Python. Same math as `regenerate-chart.js` (Moshier + Lahiri + Whole Sign houses from sidereal ASC) plus aspects (incl. Vedic special aspects), yogas (conjunction/exchange/neecha-bhanga), D9/D10, dignity, and new **`data_quality`** field per member (`confirmed`/`time_approximate`/`time_unknown`/`date_uncertain`/`date_unconfirmed`).
+  - **Two accuracy bugs fixed vs the old Python data:** (1) birth times are CET but were treated as UT — every Moon was ~0.55°/0.5h off; (2) ayanamsa was a linear approximation instead of sweph Lahiri. Kamel Moon now **Virgo 5.84°** and matches `chart.json` exactly (was Virgo 6.38°).
+  - **`window.Family = Family`** added — `const Family` never landed on `window`, so `app.js:119 if(window.Family)Family.init()` was always false: **the family page had never rendered its content** (empty archetypes/synastry/missing-data). Verified live in Chromium: all 8 archetypes, shared-nakshatra bonds, data-quality list render.
+  - **`frontend/js/quran-ai-study.js` parse error fixed** — committed orphan `} catch (e) {} return []; }` tail at line 366 made the whole module a syntax error (broken since 1793511). Removed 3 dead lines; no function or caller was missing.
+  - **`family.js` renderMissingData** now derives from `data_quality` in family.json instead of a hardcoded (stale) list — Sara/Hanane/Father/Zohra entries were wrong.
+  - **transits.json regenerated for 2026-10-06** (was 2026-09-23) against corrected family data: Sun Virgo 19.05°, Moon Cancer 27.63°, Mercury Libra 13.42°, Venus Libra 14.05° ℞, Mars Cancer 10.65° (debilitated), Jupiter Cancer 26.33° (exalted), Saturn Pisces 16.91°, Rahu Aquarius 3.19°.
+  - SW cache v7 → **v8**; npm script **`generate:family`** added.
+- **Files modified:**
+  - `backend/regenerate-family.js` (new), `frontend/data/family.json` (regenerated + data_quality)
+  - `frontend/data/transits.json` (2026-10-06)
+  - `frontend/js/family.js` (window.Family export, data-quality missing list)
+  - `frontend/js/quran-ai-study.js` (orphan catch removed)
+  - `frontend/sw.js` (v8), `package.json` (`generate:family`), `tests/logic-harness.js` (+7 family checks, updated transit date/sign assertions)
+- **Tests:** `npm run test:all` → **36/36 pass**; 44/44 internal validation checks in regenerate-family.js (Kamel == chart.json exact, Rahu/Ketu 180° in all charts, Whole Sign consistency); Playwright family-page e2e pass + live render check (8 archetypes, 0 console syntax errors).
+- **Breaking changes:** None for consumers — `family.json` schema extended only (`ascendant`/`mc`/`ic`/`dsc` top-level + `data_quality`). Old Python `npm run generate` path still exists but needs Python (absent on this machine).
+- **Alerts:** Other projects reading `mahi-spiritual/family.json` or `transits.json` should re-read — Moon positions shifted ~0.5° (CET→UT fix) and transits date is now 2026-10-06. Pre-existing, still open: `/api/astrology/*` and `/api/notifications` 404s when the FastAPI backend isn't running.
+
+### 2026-09-23 — Transits regenerated (Node); FSRS→progression milestone bridge; JUZ syntax fix
+- **What:**
+  - **`backend/regenerate-transits.js`** (new): refreshes `frontend/data/transits.json` for today without Python. sweph Moshier + Lahiri, dignity + D9/D10, aspect analysis for all 8 family members. Ran for **2026-09-23**: Sun Virgo 6.63°, Moon Aquarius 2.56°, Mercury Virgo 26.54° (exalted), Venus Libra 12.64° (moolatrikona), Mars Cancer 3.26° (debilitated), Jupiter Cancer 24.05° (exalted), Saturn Pisces 17.90°, Rahu Aquarius 3.86° / Ketu Leo 3.86°.
+  - **FSRS ↔ QuranProgression bridge:** `QuranProgression.syncFromEngines()` pulls hifdh+FSRS state and runs milestone checks. Called from `HifdhEngine.recordSession`, `HifdhEngine.init`, and the Record button in `index.html`. `getProgressStats` now merges FSRS streak/reviews and computes **juzCompleted** via a precise ayah-range walk (`AYAHS[]` + JUZ table).
+  - **JUZ name syntax fix:** lines with embedded apostrophes (`Sami'ū`, `Sami'na`, `Wa'lamu`, `Ya'tazarūna`, `Sami'allāhu`) were single-quoted and made `quran-progression.js` a **syntax error** (module never loaded under `node --check`). Switched those entries to double quotes.
+  - **HifdhEngine:** removed duplicate ayah write in `setStrength`; added `getState()`; `QuranProgression.init()` on DOMContentLoaded.
+  - **AstroSeek PDF** (`Sidereal Birth Chart Calculator (1).pdf`): image-only (JPEG stream) — no extractable text; visual 11/11 validation already done 2026-09-14. `backend/extract-astroseek.js` added for future text PDFs.
+- **Files modified:**
+  - `backend/regenerate-transits.js` (new), `backend/extract-astroseek.js` (new)
+  - `frontend/data/transits.json` — date → 2026-09-23
+  - `frontend/js/quran-progression.js` — syncFromEngines, juz walker, quote fix, public API
+  - `frontend/js/hifdh-engine.js` — milestone hook, getState, dedupe setStrength
+  - `frontend/index.html` — QuranProgression.init + sync after record
+  - `frontend/sw.js` — cache v6 → v7
+- **Tests:** `node tests/logic-harness.js` **28/28 pass** (juz walker, milestone unlock/persist/dedupe, HifdhEngine.recordSession→sync, FSRS review, transit freshness, SW v7); `node --check` clean on progression/hifdh/fsrs/regenerate-transits/sw; transit regen run OK (8 members). npm scripts: `test:logic`, `generate:transits`, `generate:chart`.
+- **Breaking changes:** None. Old `getProgressStats(hifdhData)` signature unchanged.
+- **Alerts:** None for sibling projects.
+
+### 2026-09-19 — Recitation player: Play Day button, day-pass counter, queue/day loop fixed
+- **What:** Multi-surah day recitation now works as one consistent day-session with a clear repetition counter.
+  - **Play Day button** (primary, always shown): loads today's full surah list from the Imran Hosein plan, forces Loop Day, and restores today's pass count. Replaces the old "Play All" (multi-surah only) which had no day context.
+  - **Day-pass counter**: each completed full pass of the day's queue increments `Pass N`, persisted per calendar day in `localStorage['lunar-day-passes']` (auto-prunes >7 days). Shown in player meta as `2/5 · Pass 1`; click to reset.
+  - **Loop Day ≠ Loop Queue**: both wrap the queue, but only Loop Day counts passes. Loop button shows 🌙 for day mode (was duplicate 🔂).
+  - **parseDaySurahs()**: handles multi-surah days (`A (8) + B (9)`) and day-30 ranges (`Al-Bayyinah (98) through An-Nas (114)` → 17 surahs). Verified all 30 plan days parse to valid surah numbers.
+  - **playDay(lunarDay)** rewritten — old version referenced nonexistent `dayData.surahs`/`names` fields and was never wired to UI. `playToday()` added as the UI entry point (derives lunar day itself).
+  - **Shuffle fixed**: previously only randomized the start index while walking the original order. Now shuffles the actual queue (Play Day keeps first surah first; mid-play shuffle reshuffles only tracks after current).
+- **Files modified:**
+  - `frontend/js/lunar.js` — LunarAudio: `dayPasses`/`dayActive` state, `PASS_KEY` persistence (`todayKey`/`loadPasses`/`savePasses`/`resetDayPasses`), `parseDaySurahs()`, `playToday()`, rewritten `playDay()`, wrap-detecting `advanceQueue()`/`next()`, fixed `toggleShuffle()`, pass display + click-to-reset in `updateProgressUI()`, 🌙 day-loop icon, Play Day button in schedule HTML, `.lunar-play-today` CSS.
+  - `frontend/sw.js` — cache v5 → v6.
+- **Tests:** node logic harness — 30/30 plan days parse; day-loop wrap simulation (pass counts for 3×3, 3×2, mid-pass, single-surah, off/queue modes) 8/8 pass; `node --check lunar.js` + `sw.js` clean.
+- **Breaking changes:** None. Old `playQueue` calls still work (now correctly non-day context).
+- **Alerts:** None for sibling projects.
+
+### 2026-09-14 — AstroSeek cross-validation: ASC/MC/IC surfaced, Moon discrepancy documented
+- **What:** Cross-validated engine against AstroSeek (Lahiri). 11/11 planets match signs and nakshatras. Fixed chart.json to surface ASC (Gemini 21.53°, Punarvasu P1), MC (Pisces 6.81°), IC (Virgo 6.81°), DSC (Sagittarius 21.53°) at top level. Moon position 0.55° off due to ephemeris differences (DE421 vs AstroSeek's source).
+- **Files modified:**
+  - `frontend/data/chart.json` — Added top-level `ascendant`, `mc`, `ic`, `dsc` objects with sign, degree, cusp_degree, nakshatra, pada. Added `ayanamsa` metadata. Updated `houses.ascendant` with nakshatra/pada.
+  - `backend/engine.py` — `calculate_full_chart()` now returns top-level ASC/MC/IC/DSC with nakshatra enrichment.
+  - `backend/regenerate-chart.js` — New Node.js script for chart regeneration (no Python required).
+- **Cross-validation results:** Sun ✅ Moon (0.55° off) Mercury ✅ Venus ✅ Mars ✅ Jupiter ✅ Saturn ✅ Rahu ✅ Ketu ✅ ASC ✅ MC ✅
+
+### 2026-09-13 — Quran Display: Juz & Page navigation added
+- **What:** Added juz (30 parts) and page (604 pages) navigation modes to the Quran Display page. Previously only surah-level navigation existed. New features:
+  - **3-mode toolbar**: Surah / Juz / Page selector buttons at top
+  - **Juz mode**: Dropdown with all 30 juz + labels (Alif Lam Meem, Say He is Allah, etc.), fetches all overlapping surahs and filters ayahs by juz number
+  - **Page mode**: Dropdown with all 604 pages, fetches ayahs filtered by page number
+  - **Inline surah breaks**: When viewing juz/page, surah boundaries are shown inline with Arabic name headers
+  - **URL parameters**: `?juz=5`, `?page=100`, `?surah=2&ayah=255` for deep linking
+  - **prev/next** buttons adapt to current mode (prev juz, next page, etc.)
+- **Files modified:**
+  - `frontend/js/quran-display.js` — Rewritten: added `JUZ_RANGES` static map, `fetchAyahsForJuz()`, `fetchAyahsForPage()`, `renderRangeHeader()`, `renderToolbar()` with mode buttons, `goToJuz()`, `goToPage()`, `nextJuz()`, `prevJuz()`, `nextPage()`, `prevPage()`, `setNavMode()`, `jumpToAyah()`, `jumpToJuzAyah()`, `getJuzLabel()`, `refreshView()`. Updated public API. Ayahs now carry `surahNumber`, `surahName`, `surahArabic` for inline surah breaks.
+  - `frontend/js/app.js` — `navigateTo('quran-display')` now checks URL params (`?juz=X`, `?page=X`, `?surah=X`) for deep linking.
+  - `frontend/sw.js` — Bumped cache to v5.
+- **Breaking changes:** None
+- **Alerts:** Other projects can link directly to a specific juz/page via URL params
+
+### 2026-09-13 — Integration wiring: Tadabbur popup, FSRS ↔ Hifdh, Audio Engine ↔ player
+- **What:** Wired 3 disconnected systems together: (1) Tadabbur popup now appears on verse click in Quran Display, (2) Hifdh Tracker upgraded from Leitner to FSRS-5 backend, (3) Audio Repetition Engine controls now drive the main player.
+- **Files modified:**
+  - `frontend/js/quran-display.js` — Added `openTadabbur()` function and "تدبر" button on every verse in the display. Clicking the button opens the Tadabbur tafsir popup for that specific verse.
+  - `frontend/js/hifdh-engine.js` — Replaced Leitner box system with FSRS-5 engine. `setStrength()` now calls `FSRSEngine.review()`, `getDueReviews()` uses `FSRSEngine.getDueCards()`, removed `getLeitnerBox()`/`getReviewDate()`, replaced `LEITNER_BOXES` with `strengthToRating()`.
+  - `frontend/js/quran-audio.js` — MAHI Practice quick-play buttons now route through `QuranAudioEngine` instead of `QuranAudio` for consistent repetition behavior.
+  - `frontend/js/app.js` — Audio page init now bridges main player controls (play/pause/stop/prev/next) to `QuranAudioEngine` methods, syncs surah select, and updates display on state change.
+  - `frontend/index.html` — Quick surah buttons updated to use `QuranAudioEngine.goToAyah().play()`. Hifdh Tracker "Spaced Repetition Boxes" replaced with FSRS stats panel (Again/Hard/Good/Easy/Due/Retention).
+- **Impact / breaking:** Leitner box display removed from Hifdh page, replaced with FSRS stats. Existing `mahi-hifdh` localStorage data is backward-compatible (FSRS cards stored separately in `mahi-fsrs`). Audio page quick surahs now play through the Repetition Engine by default.
+
+### 2026-09-04 — Quran Learning System: 6 engines built
+- **What:** Built the full Quranic learning system architecture — 6 new engines, 1 CSS file, updated index.html + app.js + sw.js.
+- **Files created:**
+  - `frontend/js/quran-display.js` — Full Quran text display with Arabic Uthmani script, verse highlighting, font switching (Uthmani/Indo-Pak/Naskh), night/day/sepia themes, adjustable text size, smooth scrolling. Data from Al Quran Cloud API with localStorage caching.
+  - `frontend/js/quran-audio-engine.js` — Advanced audio repetition engine: verse-range loop (A→B), variable repetition patterns (3×, 5×, 3→7, 3→7→10), gap-fill mode (pause for user recitation), shadow recitation (delayed echo), speed gradient (gradually increasing speed), sleep/background continuous mode. 7 renowned qaris (Alafasy, Abdul Basit, Muaiqly, Minshawi, Husary, Al-Ghamdi, Radwan).
+  - `frontend/js/fsrs-engine.js` — FSRS-5 spaced repetition algorithm (replacing Leitner). DSR model (Difficulty/Stability/Retrievability), 4-point rating (Again/Hard/Good/Easy), Quranic verse complexity weighting, predictive scheduling, streak tracking.
+  - `frontend/js/quran-tadabbur.js` — Tadabbur (تدبر) AI interface: contextual tafsir popups (Ibn Kathir, Saadi, Maududi), thematic cross-referencing (12 themes), word-root exploration via al-nuqta.com API, semantic field mapping, personalized reflection prompts (5 modes), favorites & notes.
+  - `frontend/js/quran-progression.js` — Progressive unlocking system: 18 milestones (First Steps → Hafiz), 5 thematic journeys (Mercy, Stories, Creation, Afterlife, Short Surahs), surah connection mapping, celebration animations.
+  - `frontend/css/quran-display.css` — Premium UI styles with 10+ keyframe animations, responsive design, print styles, reduced-motion support.
+- **Files modified:** `index.html` (new nav item + Quran Display page + Audio Engine panel), `app.js` (page navigation), `sw.js` (cache new files, v3)
+- **Audio Engine features:** All 7 requested modes implemented — verse-range loop, variable repetition, gap-fill, shadow recitation, speed gradient, sleep mode, multi-qari.
+- **FSRS:** Modern spaced repetition replacing 1970s Leitner system. Same 6,236 ayah coverage, but with scientifically-informed scheduling.
+- **Impact / breaking:** New sidebar nav item "Quran Display" added. Audio page now has the Audio Repetition Engine panel below existing player.
+
+### 2026-09-04 — Coordinates standardized, aspect normalization, transit tests
+- **What:** Standardized all birth-location coordinates from 33.06/1.00 and 34.07/1.33 to **33.68/1.02** (El Bayadh 33°41'N/1°01'E from Astro-Seek PDF). ASC improved from 21.18° to 21.53° (canonical: 21°28'–21°31'). Normalized `calculate_aspects()` output so both standard and Vedic special aspects always include `angle`, `exactness`, and `orb` keys. Added 5 new tests: exact-degree assertions (Moon 6.38°, Sun 22.49°, Venus 6.76°, Jupiter 18.9°, Saturn 2.3°, ASC Gemini ~21.5°), `calculate_transits` structure validation, `calculate_monthly_transits` validation, `generate_transit_forecast` validation.
+- **Files:** `backend/engine.py`, `backend/houses.py`, `tests/test_backend.py`
+- **Testing:** 42/42 passed (was 37). Regenerated `frontend/data/chart.json`, `family.json`, `dasha.json`, `transits.json`.
+- **Deleted:** `backend/_temp_8th.py`
+- **Impact / breaking:** `chart.json` and `dasha.json` regenerated with new coordinates — any hardcoded old degree values in frontend need refresh.
+
 ### 2026-08-28 — Fixed Pages deploy: master now deploys directly
 - **What:** Resolved recurring GitHub Pages deployment failure (was: "Branch master is not allowed to deploy due to environment protection rules"). Root cause was the repo-level GitHub Pages **source branch** locked to `main`, not the environment.
 - **Fix:** Changed Pages source branch from `main` → `master` via API (`PUT /repos/.../pages`). Deleted the protected `github-pages` environment so a fresh unprotected one is auto-created. `deploy.yml` already triggers on `master`+`main`.

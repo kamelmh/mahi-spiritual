@@ -21,6 +21,13 @@ node_modules/
 # OS
 .DS_Store
 Thumbs.db
+nul
+
+# Test/agent artifacts
+test-results/
+playwright-report/
+screenshots/
+.freebuff/
 
 # Local Netlify folder
 .netlify
