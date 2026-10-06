@@ -73,7 +73,48 @@ function navigateTo(page){
         case 'settings': safeLoadSettings(); break;
         case 'prayer': if(window.Notifications)Notifications.init(); break;
         case 'progress': if(window.ProgressCharts)ProgressCharts.init(); break;
-        case 'audio': if(window.AudioPlayer)AudioPlayer.init(); if(window.QuranAudio)QuranAudio.init(); break;
+        case 'audio':
+            if(window.AudioPlayer)AudioPlayer.init();
+            if(window.QuranAudio)QuranAudio.init();
+            if(window.QuranAudioEngine){
+                QuranAudioEngine.init();
+                // Bridge main player controls to Repetition Engine
+                const engPlay=document.getElementById('qa-play');
+                const engPause=document.getElementById('qa-pause');
+                const engStop=document.getElementById('qa-stop');
+                const engPrev=document.getElementById('qa-prev');
+                const engNext=document.getElementById('qa-next');
+                if(engPlay) engPlay.onclick=()=>QuranAudioEngine.togglePlay();
+                if(engPause) engPause.onclick=()=>QuranAudioEngine.pause();
+                if(engStop) engStop.onclick=()=>QuranAudioEngine.stop();
+                if(engPrev) engPrev.onclick=()=>QuranAudioEngine.prevAyah();
+                if(engNext) engNext.onclick=()=>QuranAudioEngine.nextAyah();
+                // Sync display on state change
+                QuranAudioEngine.setOnStateChange((s)=>{
+                    const ref=document.getElementById('qa-ref');
+                    const cnt=document.getElementById('qa-ayah-count');
+                    const btn=document.getElementById('qa-play');
+                    if(ref) ref.textContent=`Surah ${s.currentSurah}:${s.currentAyah}`;
+                    if(cnt) cnt.textContent=`Ayah ${s.currentAyah} of ${s.rangeEnd||'?'}`;
+                    if(btn) btn.textContent=s.isPlaying?'⏸':'▶';
+                });
+                // Sync surah select to Engine
+                const sel=document.getElementById('qa-surah');
+                if(sel) sel.onchange=function(){
+                    const v=parseInt(this.value,10);
+                    if(v>=1&&v<=114) QuranAudioEngine.goToAyah(v,1);
+                };
+            }
+            break;
+        case 'quran-display':
+            if(window.QuranDisplay){
+                const qp=new URLSearchParams(location.search);
+                if(qp.has('juz')){QuranDisplay.goToJuz(parseInt(qp.get('juz'))||1);}
+                else if(qp.has('page')){QuranDisplay.goToPage(parseInt(qp.get('page'))||1);}
+                else if(qp.has('surah')){QuranDisplay.render('quran-display-container',parseInt(qp.get('surah'))||1);}
+                else{QuranDisplay.render('quran-display-container',1);}
+            }
+            break;
         case 'export': if(window.ExportReports)ExportReports.init(); break;
         case 'family': if(window.Family)Family.init(); break;
         case 'transits': initTransits(); break;

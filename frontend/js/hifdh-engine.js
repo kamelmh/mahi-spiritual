@@ -1,6 +1,6 @@
 /* MAHI Spiritual System - Hifdh Tracker Engine
- * Quran Memorization Tracker with Spaced Repetition
- * Uses Modified Leitner system for review scheduling
+ * Quran Memorization Tracker with FSRS-5 Spaced Repetition
+ * Uses FSRSEngine for optimal review scheduling
  */
 
 const HifdhEngine = (() => {
@@ -9,8 +9,14 @@ const HifdhEngine = (() => {
   const STORAGE_KEY = 'mahi-hifdh';
   const TOTAL_AYAHS = 6236;
 
-  // Leitner boxes: review intervals in days
-  const LEITNER_BOXES = [1, 3, 7, 14, 30, 60, 120];
+  // FSRS rating mapping (strength 1-5 → FSRS rating 1-4)
+  // 1=Struggled→Again, 2=Weak→Hard, 3=Okay→Good, 4=Good→Good, 5=Solid→Easy
+  function strengthToRating(strength) {
+    if (strength <= 1) return 1; // Again
+    if (strength <= 2) return 2; // Hard
+    if (strength <= 4) return 3; // Good
+    return 4; // Easy
+  }
 
   // Surah data (name, ayah count, juz, type)
   const SURAH_DATA = [
@@ -189,52 +195,65 @@ const HifdhEngine = (() => {
     save();
   }
 
-  // --- Memory Strength (1-5) ---
+  // --- Memory Strength (1-5) via FSRS ---
   function setStrength(num, strength, ayah) {
     const key = String(num);
     const s = Math.max(1, Math.min(5, strength));
+    const rating = strengthToRating(s);
     
     if (ayah) {
-      // Ayah-level
-      if (!state.surahs[key]) state.surahs[key] = { status: 'in_progress', strength: 0, box: 0, ayahs: {}, lastReview: null };
+      // Ayah-level: use FSRS engine
+      if (typeof FSRSEngine !== 'undefined') {
+        FSRSEngine.review(num, ayah, rating);
+      }
+      // Also update local state for backward compatibility
+      if (!state.surahs[key]) state.surahs[key] = { status: 'in_progress', strength: 0, ayahs: {}, lastReview: null };
       if (!state.surahs[key].ayahs) state.surahs[key].ayahs = {};
+      
+      // Get next review from FSRS if available
+      let nextReview = null;
+      if (typeof FSRSEngine !== 'undefined') {
+        const card = FSRSEngine.getCard(num, ayah);
+        if (card && card.due) nextReview = card.due instanceof Date ? card.due.toISOString() : card.due;
+      }
+
       state.surahs[key].ayahs[String(ayah)] = {
         strength: s,
-        box: getLeitnerBox(s),
         lastReview: new Date().toISOString(),
-        nextReview: getReviewDate(getLeitnerBox(s)),
+        nextReview,
       };
       // Update surah-level strength as average
       const ayahs = Object.values(state.surahs[key].ayahs);
       const avg = ayahs.reduce((sum, a) => sum + a.strength, 0) / ayahs.length;
       state.surahs[key].strength = Math.round(avg);
-      state.surahs[key].box = getLeitnerBox(Math.round(avg));
       state.surahs[key].lastReview = new Date().toISOString();
     } else {
       // Surah-level
-      if (!state.surahs[key]) state.surahs[key] = { status: 'in_progress', strength: 0, box: 0, ayahs: {}, lastReview: null };
+      if (!state.surahs[key]) state.surahs[key] = { status: 'in_progress', strength: 0, ayahs: {}, lastReview: null };
       state.surahs[key].strength = s;
-      state.surahs[key].box = getLeitnerBox(s);
       state.surahs[key].lastReview = new Date().toISOString();
     }
     save();
     updateStats();
   }
 
-  function getLeitnerBox(strength) {
-    // Strength 1 → box 0, strength 2 → box 1, ..., strength 5 → box 6
-    return Math.min(strength - 1, LEITNER_BOXES.length - 1);
-  }
-
-  function getReviewDate(box) {
-    const days = LEITNER_BOXES[box] || LEITNER_BOXES[LEITNER_BOXES.length - 1];
-    const d = new Date();
-    d.setDate(d.getDate() + days);
-    return d.toISOString();
-  }
-
-  // --- Spaced Repetition ---
+  // --- Spaced Repetition (FSRS-backed) ---
   function getDueReviews() {
+    // Use FSRS engine if available
+    if (typeof FSRSEngine !== 'undefined') {
+      const fsrsDue = FSRSEngine.getDueCards();
+      return fsrsDue.map(card => ({
+        surah: card.surah,
+        ayah: card.ayah,
+        strength: card.stability > 30 ? 5 : card.stability > 14 ? 4 : card.stability > 7 ? 3 : card.stability > 1 ? 2 : 1,
+        nextReview: card.due instanceof Date ? card.due.toISOString() : card.due,
+        stability: card.stability,
+        difficulty: card.difficulty,
+        state: card.state,
+      }));
+    }
+    
+    // Fallback: use local state
     const now = new Date();
     const due = [];
     
@@ -247,7 +266,6 @@ const HifdhEngine = (() => {
             surah: parseInt(surahNum),
             ayah: parseInt(ayahNum),
             strength: ayahData.strength,
-            box: ayahData.box,
             nextReview: ayahData.nextReview,
           });
         }
@@ -324,6 +342,7 @@ const HifdhEngine = (() => {
 
   function getStats() {
     updateStats();
+    const fsrsProgress = (typeof FSRSEngine !== 'undefined') ? FSRSEngine.getOverallProgress() : null;
     return {
       ...state.stats,
       totalSurahs: 114,
@@ -332,6 +351,8 @@ const HifdhEngine = (() => {
       ayahPercent: Math.round((state.stats.totalAyahsMemorized / TOTAL_AYAHS) * 100),
       dueReviews: getDueReviews().length,
       startDate: state.startDate,
+      // FSRS stats
+      fsrs: fsrsProgress,
     };
   }
 
@@ -353,7 +374,6 @@ const HifdhEngine = (() => {
       byStatus[status.status].push({
         ...surah,
         strength: status.strength,
-        box: status.box,
         lastReview: status.lastReview,
       });
     });
@@ -382,10 +402,10 @@ const HifdhEngine = (() => {
   function recordSession(surahNum, ayahStart, ayahEnd, strength) {
     const key = String(surahNum);
     if (!state.surahs[key]) {
-      state.surahs[key] = { status: 'in_progress', strength: 0, box: 0, ayahs: {}, lastReview: null };
+      state.surahs[key] = { status: 'in_progress', strength: 0, ayahs: {}, lastReview: null };
     }
     
-    // Record each ayah in range
+    // Record each ayah in range via FSRS
     for (let ayah = ayahStart; ayah <= ayahEnd; ayah++) {
       setStrength(surahNum, strength, ayah);
     }
@@ -401,6 +421,10 @@ const HifdhEngine = (() => {
     
     updateStats();
     save();
+    // Bridge: unlock progression milestones from live hifdh+FSRS state
+    if (typeof QuranProgression !== 'undefined' && QuranProgression.syncFromEngines) {
+      try { QuranProgression.syncFromEngines(); } catch (_) {}
+    }
   }
 
   // --- Reset ---
@@ -441,6 +465,10 @@ const HifdhEngine = (() => {
   function init() {
     load();
     updateStats();
+    // Initial milestone check against stored data
+    if (typeof QuranProgression !== 'undefined' && QuranProgression.syncFromEngines) {
+      try { QuranProgression.syncFromEngines(); } catch (_) {}
+    }
   }
 
   // --- Public API ---
@@ -460,7 +488,8 @@ const HifdhEngine = (() => {
     resetAll,
     exportData,
     importData,
-    LEITNER_BOXES,
+    strengthToRating,
+    getState: () => state,
   };
 })();
 

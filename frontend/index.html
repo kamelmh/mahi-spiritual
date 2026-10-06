@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/themes.css">
     <link rel="stylesheet" href="css/mystic.css">
     <link rel="stylesheet" href="css/enhanced.css">
+    <link rel="stylesheet" href="css/quran-display.css">
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#d4a574">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -48,6 +49,7 @@
                     <li class="nav-item" data-page="audio"><span class="nav-icon">🎧</span><span class="nav-text">Quran Audio</span></li>
                     <li class="nav-item" data-page="hifdh"><span class="nav-icon">📖</span><span class="nav-text">Hifdh Tracker</span></li>
                     <li class="nav-item" data-page="ai-study"><span class="nav-icon">🧠</span><span class="nav-text">AI Quran Study</span></li>
+                    <li class="nav-item" data-page="quran-display"><span class="nav-icon">📖</span><span class="nav-text">Quran Display</span></li>
                 </ul></div>
                 <!-- Practice -->
                 <li class="nav-section open" data-section="practice"><span class="nav-section-arrow">▸</span> Daily Practice</li>
@@ -2081,23 +2083,114 @@
                         <div class="card-header"><h3>Quick Surahs</h3></div>
                         <div class="card-body">
                             <div style="display:flex;flex-wrap:wrap;gap:8px">
-                                <button class="btn btn-primary" onclick="QuranAudio.loadSurah(21,87)">21:87 — Al-Anbiya (Yunus)</button>
-                                <button class="btn btn-primary" onclick="QuranAudio.loadSurah(68,1)">68:1 — Al-Qalam</button>
-                                <button class="btn btn-primary" onclick="QuranAudio.loadSurah(55,1)">55:1-4 — Ar-Rahman</button>
-                                <button class="btn" onclick="QuranAudio.loadSurah(1,1)">1. Al-Fatihah</button>
-                                <button class="btn" onclick="QuranAudio.loadSurah(36,1)">36. Ya-Sin</button>
-                                <button class="btn" onclick="QuranAudio.loadSurah(67,1)">67. Al-Mulk</button>
-                                <button class="btn" onclick="QuranAudio.loadSurah(93,1)">93. Ad-Duhaa</button>
-                                <button class="btn" onclick="QuranAudio.loadSurah(97,1)">97. Al-Qadr</button>
-                                <button class="btn" onclick="QuranAudio.loadSurah(112,1)">112. Al-Ikhlas</button>
-                                <button class="btn" onclick="QuranAudio.loadSurah(113,1)">113. Al-Falaq</button>
-                                <button class="btn" onclick="QuranAudio.loadSurah(114,1)">114. An-Nas</button>
+                                <button class="btn btn-primary" onclick="QuranAudioEngine.goToAyah(21,87);QuranAudioEngine.play()">21:87 — Yunus Dhikr</button>
+                                <button class="btn btn-primary" onclick="QuranAudioEngine.goToAyah(68,1);QuranAudioEngine.play()">68:1 — Al-Qalam</button>
+                                <button class="btn btn-primary" onclick="QuranAudioEngine.goToAyah(55,1);QuranAudioEngine.play()">55:1-4 — Ar-Rahman</button>
+                                <button class="btn" onclick="QuranAudioEngine.goToAyah(1,1);QuranAudioEngine.play()">1. Al-Fatihah</button>
+                                <button class="btn" onclick="QuranAudioEngine.goToAyah(36,1);QuranAudioEngine.play()">36. Ya-Sin</button>
+                                <button class="btn" onclick="QuranAudioEngine.goToAyah(67,1);QuranAudioEngine.play()">67. Al-Mulk</button>
+                                <button class="btn" onclick="QuranAudioEngine.goToAyah(93,1);QuranAudioEngine.play()">93. Ad-Duhaa</button>
+                                <button class="btn" onclick="QuranAudioEngine.goToAyah(97,1);QuranAudioEngine.play()">97. Al-Qadr</button>
+                                <button class="btn" onclick="QuranAudioEngine.goToAyah(112,1);QuranAudioEngine.play()">112. Al-Ikhlas</button>
+                                <button class="btn" onclick="QuranAudioEngine.goToAyah(113,1);QuranAudioEngine.play()">113. Al-Falaq</button>
+                                <button class="btn" onclick="QuranAudioEngine.goToAyah(114,1);QuranAudioEngine.play()">114. An-Nas</button>
                             </div>
+                        </div>
+                    </div>
+
+                    <!-- Audio Repetition Engine Panel -->
+                    <div class="card" style="grid-column:span 2;border-left:3px solid var(--accent-purple)">
+                        <div class="card-header"><h3>🎯 Audio Repetition Engine</h3></div>
+                        <div class="card-body">
+                            <!-- Reciter Selection -->
+                            <div class="reciter-selector" id="re-reciters">
+                                <button class="reciter-btn active" data-reciter="alafasy" onclick="QuranAudioEngine.setReciter('alafasy');this.parentElement.querySelectorAll('.reciter-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">Alafasy</button>
+                                <button class="reciter-btn" data-reciter="basit" onclick="QuranAudioEngine.setReciter('basit');this.parentElement.querySelectorAll('.reciter-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">Abdul Basit</button>
+                                <button class="reciter-btn" data-reciter="muaiqly" onclick="QuranAudioEngine.setReciter('muaiqly');this.parentElement.querySelectorAll('.reciter-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">Muaiqly</button>
+                                <button class="reciter-btn" data-reciter="husary" onclick="QuranAudioEngine.setReciter('husary');this.parentElement.querySelectorAll('.reciter-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">Husary</button>
+                                <button class="reciter-btn" data-reciter="ajmee" onclick="QuranAudioEngine.setReciter('ajmee');this.parentElement.querySelectorAll('.reciter-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">Al-Ghamdi</button>
+                            </div>
+
+                            <!-- Verse Range -->
+                            <div class="range-selector">
+                                <span class="range-label">Range:</span>
+                                <input type="number" id="re-range-start" min="1" value="1" placeholder="From">
+                                <span class="range-label">→</span>
+                                <input type="number" id="re-range-end" min="1" placeholder="To">
+                                <button class="btn" style="padding:6px 12px;font-size:12px" onclick="QuranAudioEngine.setRange(+document.getElementById('re-range-start').value,+document.getElementById('re-range-end').value)">Set</button>
+                                <button class="btn" style="padding:6px 12px;font-size:12px" onclick="QuranAudioEngine.clearRange()">Clear</button>
+                            </div>
+
+                            <!-- Repetition Pattern -->
+                            <div style="margin:8px 0">
+                                <span style="font-size:12px;color:var(--text-secondary)">Repeat pattern:</span>
+                                <div class="repeat-pattern" style="margin-top:4px">
+                                    <button class="pattern-btn active" onclick="QuranAudioEngine.setRepeatPattern([3]);this.parentElement.querySelectorAll('.pattern-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">3×</button>
+                                    <button class="pattern-btn" onclick="QuranAudioEngine.setRepeatPattern([5]);this.parentElement.querySelectorAll('.pattern-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">5×</button>
+                                    <button class="pattern-btn" onclick="QuranAudioEngine.setRepeatPattern([3,7]);this.parentElement.querySelectorAll('.pattern-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">3→7</button>
+                                    <button class="pattern-btn" onclick="QuranAudioEngine.setRepeatPattern([3,7,10]);this.parentElement.querySelectorAll('.pattern-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">3→7→10</button>
+                                    <button class="pattern-btn" onclick="QuranAudioEngine.setRepeatPattern([5,10,15]);this.parentElement.querySelectorAll('.pattern-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active')">5→10→15</button>
+                                </div>
+                            </div>
+
+                            <!-- Mode Controls -->
+                            <div class="mode-controls">
+                                <div class="mode-control" id="re-gapfill" onclick="QuranAudioEngine.setGapFill(!QuranAudioEngine.getState().gapFillEnabled);this.classList.toggle('active')">
+                                    <div class="mode-icon">⏸️</div>
+                                    <div class="mode-label">Gap-Fill</div>
+                                    <div class="mode-desc">Pause for your recitation</div>
+                                </div>
+                                <div class="mode-control" id="re-shadow" onclick="QuranAudioEngine.setShadow(!QuranAudioEngine.getState().shadowEnabled);this.classList.toggle('active')">
+                                    <div class="mode-icon">🎙️</div>
+                                    <div class="mode-label">Shadow</div>
+                                    <div class="mode-desc">Delayed echo playback</div>
+                                </div>
+                                <div class="mode-control" id="re-speed-gradient" onclick="QuranAudioEngine.setSpeedGradient(!QuranAudioEngine.getState().speedGradientEnabled);this.classList.toggle('active')">
+                                    <div class="mode-icon">📈</div>
+                                    <div class="mode-label">Speed Up</div>
+                                    <div class="mode-desc">Gradually increase speed</div>
+                                </div>
+                                <div class="mode-control" id="re-sleep" onclick="if(QuranAudioEngine.getState().sleepMode){QuranAudioEngine.stopSleepMode();this.classList.remove('active')}else{QuranAudioEngine.startSleepMode(30);this.classList.add('active')}">
+                                    <div class="mode-icon">🌙</div>
+                                    <div class="mode-label">Sleep Mode</div>
+                                    <div class="mode-desc">Gentle repetition loop</div>
+                                </div>
+                            </div>
+
+                            <!-- Speed Control -->
+                            <div class="speed-control">
+                                <span style="font-size:12px;color:var(--text-secondary)">Speed:</span>
+                                <input type="range" id="re-speed" min="50" max="200" value="100" oninput="QuranAudioEngine.setPlaybackRate(this.value/100);document.getElementById('re-speed-val').textContent=this.value/100+'×'">
+                                <span class="speed-value" id="re-speed-val">1×</span>
+                            </div>
+
+                            <!-- Volume -->
+                            <div class="speed-control">
+                                <span style="font-size:12px;color:var(--text-secondary)">Volume:</span>
+                                <input type="range" id="re-volume" min="0" max="100" value="80" oninput="QuranAudioEngine.setVolume(this.value/100)">
+                            </div>
+
+                            <!-- Session Stats -->
+                            <div id="re-session-stats" style="font-size:11px;color:var(--text-secondary);text-align:center;margin-top:8px"></div>
                         </div>
                     </div>
                 </div>
             </section>
             
+            <!-- Quran Display Page -->
+            <section class="page" id="quran-display">
+                <div class="page-header">
+                    <div class="mystic-header">
+                        <div class="header-symbol">📖</div>
+                        <div>
+                            <h2>Quran Display</h2>
+                            <p>Full Quran text with Arabic Uthmani script, verse highlighting, and customizable display</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="quran-display-container" style="min-height:400px"></div>
+            </section>
+
             <!-- Hifdh Tracker Page -->
             <section class="page" id="hifdh">
                 <div class="page-header">
@@ -2212,50 +2305,45 @@
                         </div>
                     </div>
 
-                    <!-- Leitner Box System -->
+                    <!-- FSRS Spaced Repetition Stats -->
                     <div class="card" style="grid-column: span 2;">
                         <div class="card-header">
-                            <h3>Spaced Repetition Boxes</h3>
+                            <h3>FSRS Spaced Repetition</h3>
                         </div>
                         <div class="card-body">
                             <p style="font-size:13px;color:var(--text-secondary);margin-bottom:16px">
-                                Modified Leitner system: stronger memories review less frequently.
+                                FSRS-5 algorithm: optimally scheduled reviews based on your actual recall performance.
                             </p>
-                            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px" id="hifdhBoxes">
+                            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px" id="hifdhFSRSStats">
                                 <div style="text-align:center;padding:12px;background:var(--bg-tertiary);border-radius:8px;border-left:3px solid var(--accent-red)">
-                                    <div style="font-weight:600;color:var(--accent-red)">Box 1</div>
-                                    <div style="font-size:11px;color:var(--text-secondary)">Every 1 day</div>
-                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhBox0">0</div>
+                                    <div style="font-weight:600;color:var(--accent-red)">Again</div>
+                                    <div style="font-size:11px;color:var(--text-secondary)">Forgotten</div>
+                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhFSRSAgain">0</div>
                                 </div>
                                 <div style="text-align:center;padding:12px;background:var(--bg-tertiary);border-radius:8px;border-left:3px solid #FF8800">
-                                    <div style="font-weight:600;color:#FF8800">Box 2</div>
-                                    <div style="font-size:11px;color:var(--text-secondary)">Every 3 days</div>
-                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhBox1">0</div>
+                                    <div style="font-weight:600;color:#FF8800">Hard</div>
+                                    <div style="font-size:11px;color:var(--text-secondary)">Struggling</div>
+                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhFSRSHard">0</div>
                                 </div>
                                 <div style="text-align:center;padding:12px;background:var(--bg-tertiary);border-radius:8px;border-left:3px solid var(--accent-gold)">
-                                    <div style="font-weight:600;color:var(--accent-gold)">Box 3</div>
-                                    <div style="font-size:11px;color:var(--text-secondary)">Every 7 days</div>
-                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhBox2">0</div>
+                                    <div style="font-weight:600;color:var(--accent-gold)">Good</div>
+                                    <div style="font-size:11px;color:var(--text-secondary)">Reviewing</div>
+                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhFSRSGood">0</div>
                                 </div>
                                 <div style="text-align:center;padding:12px;background:var(--bg-tertiary);border-radius:8px;border-left:3px solid var(--accent-green)">
-                                    <div style="font-weight:600;color:var(--accent-green)">Box 4</div>
-                                    <div style="font-size:11px;color:var(--text-secondary)">Every 14 days</div>
-                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhBox3">0</div>
+                                    <div style="font-weight:600;color:var(--accent-green)">Easy</div>
+                                    <div style="font-size:11px;color:var(--text-secondary)">Mastered</div>
+                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhFSRSEasy">0</div>
                                 </div>
                                 <div style="text-align:center;padding:12px;background:var(--bg-tertiary);border-radius:8px;border-left:3px solid var(--accent-blue)">
-                                    <div style="font-weight:600;color:var(--accent-blue)">Box 5</div>
-                                    <div style="font-size:11px;color:var(--text-secondary)">Every 30 days</div>
-                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhBox4">0</div>
+                                    <div style="font-weight:600;color:var(--accent-blue)">Due</div>
+                                    <div style="font-size:11px;color:var(--text-secondary)">Reviews Today</div>
+                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhFSRSDue">0</div>
                                 </div>
                                 <div style="text-align:center;padding:12px;background:var(--bg-tertiary);border-radius:8px;border-left:3px solid var(--accent-purple)">
-                                    <div style="font-weight:600;color:var(--accent-purple)">Box 6</div>
-                                    <div style="font-size:11px;color:var(--text-secondary)">Every 60 days</div>
-                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhBox5">0</div>
-                                </div>
-                                <div style="text-align:center;padding:12px;background:var(--bg-tertiary);border-radius:8px;border-left:3px solid #C0C0C0">
-                                    <div style="font-weight:600;color:#C0C0C0">Box 7</div>
-                                    <div style="font-size:11px;color:var(--text-secondary)">Every 120 days</div>
-                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhBox6">0</div>
+                                    <div style="font-weight:600;color:var(--accent-purple)">Retention</div>
+                                    <div style="font-size:11px;color:var(--text-secondary)">Recall Rate</div>
+                                    <div style="font-size:20px;font-weight:700;color:var(--text-primary)" id="hifdhFSRSRetention">—</div>
                                 </div>
                             </div>
                         </div>
@@ -2750,6 +2838,11 @@
     <script src="js/recitation-engine.js"></script>
     <script src="js/audio-player.js"></script>
     <script src="js/quran-audio.js"></script>
+    <script src="js/quran-audio-engine.js"></script>
+    <script src="js/quran-display.js"></script>
+    <script src="js/fsrs-engine.js"></script>
+    <script src="js/quran-tadabbur.js"></script>
+    <script src="js/quran-progression.js"></script>
     <script src="js/hifdh-engine.js"></script>
     <script src="js/quran-ai-study.js"></script>
     <script src="js/notifications.js"></script>
@@ -2774,6 +2867,7 @@
             if (window.AudioPlayer) AudioPlayer.init();
             if (window.QuranAudio) QuranAudio.init();
             if (window.HifdhEngine) HifdhEngine.init();
+            if (window.QuranProgression) QuranProgression.init();
             if (window.QuranAIStudy) QuranAIStudy.init();
             if (window.Notifications) Notifications.init();
             if (window.ProgressCharts) ProgressCharts.init();
@@ -2830,6 +2924,10 @@
                     
                     engine.recordSession(surah, ayahStart, ayahEnd, selectedStrength);
                     refreshHifdhUI();
+                    // Unlock FSRS-backed progression milestones
+                    if (window.QuranProgression && QuranProgression.syncFromEngines) {
+                        try { QuranProgression.syncFromEngines(); } catch (_) {}
+                    }
                     
                     // Show notification
                     if (window.Utils && Utils.showNotification) {

@@ -521,7 +521,7 @@ const QuranAudio = (() => {
       </div>`;
 
       if (practice.surah) {
-        html += `<div style="padding:16px;background:var(--bg-tertiary);border-radius:8px;border-left:3px solid var(--accent-blue);margin-bottom:16px">
+            html += `<div style="padding:16px;background:var(--bg-tertiary);border-radius:8px;border-left:3px solid var(--accent-blue);margin-bottom:16px">
           <div style="font-size:20px;color:var(--accent-gold);font-family:'Amiri',serif;line-height:1.8;text-align:center;direction:rtl;margin-bottom:12px">
             ${practice.arabic}
           </div>
@@ -532,7 +532,7 @@ const QuranAudio = (() => {
             "${practice.translation}"
           </div>
           <div style="text-align:center">
-            <button class="btn btn-primary" onclick="QuranAudio.loadSurah(${practice.surah},${practice.ayahStart})">
+            <button class="btn btn-primary" onclick="QuranAudioEngine.goToAyah(${practice.surah},${practice.ayahStart});QuranAudioEngine.play()">
               ▶ Play Surah ${practice.surah} (${practice.surahName})
             </button>
           </div>

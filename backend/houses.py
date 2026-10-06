@@ -89,6 +89,32 @@ def get_mc(lst: float, obliquity: float) -> float:
     return mc_deg
 
 
+def ecliptic_to_ra(ecliptic_lon: float, obliquity: float) -> float:
+    """Convert ecliptic longitude to right ascension (degrees)."""
+    lam = ecliptic_lon * DEG_TO_RAD
+    eps = obliquity * DEG_TO_RAD
+    ra = math.atan2(math.cos(eps) * math.sin(lam), math.cos(lam)) * RAD_TO_DEG
+    return ra % 360
+
+
+def ra_to_ecliptic(ra: float, obliquity: float) -> float:
+    """Convert right ascension to ecliptic longitude (degrees).
+    
+    From tan(λ) = sin(RA) / (cos(RA)*cos(ε) - tan(0)*sin(ε))
+    which simplifies to: λ = atan2(sin(RA), cos(RA)*cos(ε))
+    """
+    ra_rad = ra * DEG_TO_RAD
+    eps = obliquity * DEG_TO_RAD
+    ecl = math.atan2(math.sin(ra_rad), math.cos(ra_rad) * math.cos(eps)) * RAD_TO_DEG
+    return ecl % 360
+
+
+def ra_arc(ra_start: float, ra_end: float) -> float:
+    """Compute forward RA arc from ra_start to ra_end (0-360 degrees)."""
+    diff = (ra_end - ra_start) % 360
+    return diff
+
+
 def calculate_oblique_ascendant(ramc: float, obliquity: float, latitude: float, house_num: int) -> float:
     """
     Calculate house cusp using Placidus division.
@@ -96,14 +122,12 @@ def calculate_oblique_ascendant(ramc: float, obliquity: float, latitude: float, 
     obliquity: obliquity of ecliptic
     latitude: geographic latitude
     house_num: house number (1-12)
+    
+    Intermediate cusps use real Placidus: divide each quadrant's
+    right ascension into 3 equal temporal hours, then convert
+    each division point back to ecliptic longitude.
     """
-    obl_rad = obliquity * DEG_TO_RAD
-    lat_rad = latitude * DEG_TO_RAD
-
-    # Placidus uses temporal hours — 1/3 of 90° from MC to ASC/IC/DC
-    # For houses 1, 4, 7, 10: these are the angular cusps
-    # For intermediate houses: iterative calculation
-
+    # Angular cusps
     if house_num == 10:  # MC
         return ramc % 360
     elif house_num == 4:  # IC (opposite MC)
@@ -114,30 +138,55 @@ def calculate_oblique_ascendant(ramc: float, obliquity: float, latitude: float, 
         asc = get_ascendant(ramc, obliquity, latitude)
         return (asc + 180) % 360
 
-    # For intermediate cusps, use Placidus temporal division
-    # This is simplified — full Placidus requires iterative solving
+    # --- Intermediate cusps: real Placidus ---
     asc = get_ascendant(ramc, obliquity, latitude)
     ic = (ramc + 180) % 360
     dc = (asc + 180) % 360
 
-    cusps = {10: ramc % 360, 1: asc, 4: ic, 7: dc}
+    # Convert angular cusps to RA
+    ra_mc = ecliptic_to_ra(ramc, obliquity)
+    ra_asc = ecliptic_to_ra(asc, obliquity)
+    ra_ic = ecliptic_to_ra(ic, obliquity)
+    ra_dc = ecliptic_to_ra(dc, obliquity)
+
+    # Placidus divides each quadrant into 3 equal RA arcs
+    # Q1 (MC→ASC): houses 11, 12
+    # Q2 (ASC→IC): houses 2, 3
+    # Q3 (IC→DC): houses 5, 6
+    # Q4 (DC→MC): houses 8, 9
 
     if house_num == 11:
-        return (cusps[10] + (cusps[1] - cusps[10]) / 3) % 360
+        arc = ra_arc(ra_mc, ra_asc)
+        target_ra = (ra_mc + arc / 3.0) % 360
+        return ra_to_ecliptic(target_ra, obliquity)
     elif house_num == 12:
-        return (cusps[10] + 2 * (cusps[1] - cusps[10]) / 3) % 360
+        arc = ra_arc(ra_mc, ra_asc)
+        target_ra = (ra_mc + 2.0 * arc / 3.0) % 360
+        return ra_to_ecliptic(target_ra, obliquity)
     elif house_num == 2:
-        return (cusps[1] + (cusps[4] - cusps[1]) / 3) % 360
+        arc = ra_arc(ra_asc, ra_ic)
+        target_ra = (ra_asc + arc / 3.0) % 360
+        return ra_to_ecliptic(target_ra, obliquity)
     elif house_num == 3:
-        return (cusps[1] + 2 * (cusps[4] - cusps[1]) / 3) % 360
+        arc = ra_arc(ra_asc, ra_ic)
+        target_ra = (ra_asc + 2.0 * arc / 3.0) % 360
+        return ra_to_ecliptic(target_ra, obliquity)
     elif house_num == 5:
-        return (cusps[4] + (cusps[7] - cusps[4]) / 3) % 360
+        arc = ra_arc(ra_ic, ra_dc)
+        target_ra = (ra_ic + arc / 3.0) % 360
+        return ra_to_ecliptic(target_ra, obliquity)
     elif house_num == 6:
-        return (cusps[4] + 2 * (cusps[7] - cusps[4]) / 3) % 360
+        arc = ra_arc(ra_ic, ra_dc)
+        target_ra = (ra_ic + 2.0 * arc / 3.0) % 360
+        return ra_to_ecliptic(target_ra, obliquity)
     elif house_num == 8:
-        return (cusps[7] + (cusps[10] - cusps[7]) / 3) % 360
+        arc = ra_arc(ra_dc, ra_mc)
+        target_ra = (ra_dc + arc / 3.0) % 360
+        return ra_to_ecliptic(target_ra, obliquity)
     elif house_num == 9:
-        return (cusps[7] + 2 * (cusps[10] - cusps[7]) / 3) % 360
+        arc = ra_arc(ra_dc, ra_mc)
+        target_ra = (ra_dc + 2.0 * arc / 3.0) % 360
+        return ra_to_ecliptic(target_ra, obliquity)
 
     return 0
 
@@ -253,8 +302,8 @@ HOUSE_MEANINGS = {
 if __name__ == "__main__":
     print("Testing Placidus House Calculator...")
 
-    # Test with Kamel (March 6, 1996, 14:00 CET, El Bayadh 33.06N 1.00E)
-    result = calculate_houses_placidus(1996, 3, 6, 14, 0, 33.06, 1.00)
+    # Test with Kamel (March 6, 1996, 14:00 CET, El Bayadh 33.68N 1.02E)
+    result = calculate_houses_placidus(1996, 3, 6, 14, 0, 33.68, 1.02)
     print(f"\nKamel (March 6, 1996, 14:00):")
     print(f"  LST: {result['lst']:.2f}°")
     print(f"  MC: {result['mc']:.2f}°")

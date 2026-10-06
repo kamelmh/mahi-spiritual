@@ -181,7 +181,7 @@ def test_kamel_sun_aquarius():
 
 
 def test_aspects_structure():
-    """Aspects return valid list of aspect objects."""
+    """Aspects return valid list of aspect objects with normalized keys."""
     from backend.engine import calculate_planetary_positions, calculate_aspects
     pos = calculate_planetary_positions(1996, 3, 6, 14, 0)
     aspects = calculate_aspects(pos)
@@ -190,6 +190,8 @@ def test_aspects_structure():
         assert "planet1" in asp
         assert "planet2" in asp
         assert "type" in asp
+        assert "angle" in asp, f"aspect missing 'angle': {asp}"
+        assert "exactness" in asp, f"aspect missing 'exactness': {asp}"
         assert "nature" in asp
 
 
@@ -213,7 +215,7 @@ def test_whole_sign_ketu_10th_house():
     """
     from backend import engine
 
-    houses = engine.calculate_houses(1996, 3, 6, 14, 0, 34.07, 1.33)
+    houses = engine.calculate_houses(1996, 3, 6, 14, 0, 33.68, 1.02)
     assert houses["lagna"] == "Gemini", houses
     assert houses["ascendant"]["sign"] == "Gemini", houses
     assert houses["system"] == "Whole Sign", houses
@@ -223,7 +225,7 @@ def test_whole_sign_ketu_10th_house():
 def test_houses_all_12_present():
     """All 12 houses are returned."""
     from backend.engine import calculate_houses
-    houses = calculate_houses(1996, 3, 6, 14, 0, 34.07, 1.33)
+    houses = calculate_houses(1996, 3, 6, 14, 0, 33.68, 1.02)
     for i in range(1, 13):
         assert f"house_{i}" in houses, f"house_{i} missing"
         assert "sign" in houses[f"house_{i}"]
@@ -271,24 +273,24 @@ def test_obliquity():
 def test_local_sidereal_time():
     """LST calculation produces valid degree value."""
     from backend.houses import get_local_sidereal_time
-    lst = get_local_sidereal_time(1996, 3, 6, 14.0, 1.33)
+    lst = get_local_sidereal_time(1996, 3, 6, 14.0, 1.02)
     assert 0 <= lst < 360, f"LST should be 0-360, got {lst}"
 
 
 def test_ascendant():
     """Ascendant calculation returns valid degree."""
     from backend.houses import get_ascendant, get_local_sidereal_time, get_obliquity, get_julian_day
-    lst = get_local_sidereal_time(1996, 3, 6, 14.0, 1.33)
+    lst = get_local_sidereal_time(1996, 3, 6, 14.0, 1.02)
     jd = get_julian_day(1996, 3, 6, 14.0)
     obl = get_obliquity(jd)
-    asc = get_ascendant(lst, obl, 34.07)
+    asc = get_ascendant(lst, obl, 33.68)
     assert 0 <= asc < 360, f"ASC should be 0-360, got {asc}"
 
 
 def test_mc_calculation():
     """MC (Midheaven) calculation returns valid degree."""
     from backend.houses import get_mc, get_local_sidereal_time, get_obliquity, get_julian_day
-    lst = get_local_sidereal_time(1996, 3, 6, 14.0, 1.33)
+    lst = get_local_sidereal_time(1996, 3, 6, 14.0, 1.02)
     jd = get_julian_day(1996, 3, 6, 14.0)
     obl = get_obliquity(jd)
     mc = get_mc(lst, obl)
@@ -298,7 +300,7 @@ def test_mc_calculation():
 def test_placidus_houses():
     """Placidus house calculation returns all 12 cusps."""
     from backend.houses import calculate_houses_placidus
-    result = calculate_houses_placidus(1996, 3, 6, 14, 0, 34.07, 1.33)
+    result = calculate_houses_placidus(1996, 3, 6, 14, 0, 33.68, 1.02)
     assert "cusps" in result
     assert "mc" in result
     assert "asc" in result
@@ -431,6 +433,92 @@ def test_transit_positions():
     assert "Moon" in pos
     assert pos["Sun"]["sign"] in ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
                                    "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
+
+
+def test_kamel_exact_degrees():
+    """Kamel's key positions match canonical values (engine + Astro-Seek PDF)."""
+    from backend.engine import calculate_planetary_positions
+    pos = calculate_planetary_positions(1996, 3, 6, 14, 0)
+    # Moon: Virgo 6.38° (canonical Version B)
+    assert pos["Moon"]["sign"] == "Virgo"
+    assert abs(pos["Moon"]["degree"] - 6.38) < 0.5, f"Moon degree should be ~6.38, got {pos['Moon']['degree']}"
+    assert pos["Moon"]["nakshatra"] == "Uttara Phalguni"
+    # Sun: Aquarius ~22.5°
+    assert pos["Sun"]["sign"] == "Aquarius"
+    assert abs(pos["Sun"]["degree"] - 22.49) < 0.5, f"Sun degree should be ~22.49, got {pos['Sun']['degree']}"
+    # Venus: Aries ~6.8°
+    assert pos["Venus"]["sign"] == "Aries"
+    assert abs(pos["Venus"]["degree"] - 6.76) < 0.5, f"Venus degree should be ~6.76, got {pos['Venus']['degree']}"
+    # Jupiter: Sagittarius ~18.9°
+    assert pos["Jupiter"]["sign"] == "Sagittarius"
+    assert abs(pos["Jupiter"]["degree"] - 18.9) < 0.5, f"Jupiter degree should be ~18.9, got {pos['Jupiter']['degree']}"
+    # Saturn: Pisces ~2.3°
+    assert pos["Saturn"]["sign"] == "Pisces"
+    assert abs(pos["Saturn"]["degree"] - 2.3) < 0.5, f"Saturn degree should be ~2.3, got {pos['Saturn']['degree']}"
+
+
+def test_kamel_ascendant_gemini():
+    """Kamel's ASC is Gemini ~21.5° (Placidus + Lahiri)."""
+    from backend.houses import calculate_houses_placidus
+    result = calculate_houses_placidus(1996, 3, 6, 14, 0, 33.68, 1.02)
+    asc_sign, asc_deg = __import__('backend.houses', fromlist=['get_sign_from_degree']).get_sign_from_degree(result['asc'])
+    assert asc_sign == "Gemini", f"ASC should be Gemini, got {asc_sign}"
+    assert 20.0 < asc_deg < 23.0, f"ASC degree should be ~21.5, got {asc_deg}"
+
+
+def test_calculate_transits_structure():
+    """calculate_transits returns valid structure with all expected keys."""
+    from backend.engine import calculate_planetary_positions, calculate_transits
+    natal = calculate_planetary_positions(1996, 3, 6, 14, 0)
+    result = calculate_transits(natal, 2026, 9, 1, natal_asc_sign="Gemini")
+    assert "date" in result
+    assert "transit_positions" in result
+    assert "transit_aspects" in result
+    assert "summary" in result
+    assert "major_transits" in result["summary"]
+    assert "significant_transits" in result["summary"]
+    assert "active_transits" in result["summary"]
+    # Each transit aspect has normalized keys
+    for asp in result["transit_aspects"]:
+        assert "transit_planet" in asp
+        assert "natal_planet" in asp
+        assert "aspect_type" in asp
+        assert "angle" in asp
+        assert "exactness" in asp
+        assert "nature" in asp
+        assert "is_major" in asp
+
+
+def test_calculate_monthly_transits():
+    """calculate_monthly_transits returns daily significant hits."""
+    from backend.engine import calculate_planetary_positions, calculate_monthly_transits
+    natal = calculate_planetary_positions(1996, 3, 6, 14, 0)
+    result = calculate_monthly_transits(natal, 2026, 9, natal_asc_sign="Gemini")
+    assert isinstance(result, list)
+    for day_entry in result:
+        assert "date" in day_entry
+        assert "significant_aspects" in day_entry
+        assert len(day_entry["significant_aspects"]) > 0
+
+
+def test_generate_transit_forecast():
+    """generate_transit_forecast returns key events and monthly summary."""
+    from backend.engine import calculate_planetary_positions, generate_transit_forecast
+    natal = calculate_planetary_positions(1996, 3, 6, 14, 0)
+    result = generate_transit_forecast(
+        natal, natal_asc_sign="Gemini",
+        start_year=2026, start_month=9, end_year=2026, end_month=12,
+    )
+    assert "key_events" in result
+    assert "monthly_summary" in result
+    assert "major_highlights" in result
+    assert "total_events" in result
+    assert result["total_events"] > 0
+    # Each key event has a date
+    for event in result["key_events"]:
+        assert "date" in event
+        assert "transit_planet" in event
+        assert "natal_planet" in event
 
 
 # ═══════════════════════════════════════════════════════════════════════════════

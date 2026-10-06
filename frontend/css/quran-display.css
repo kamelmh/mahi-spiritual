@@ -1,0 +1,440 @@
+/* ═══════════════════════════════════════════════════════════════
+   Quran Display & Audio Repetition Engine Styles
+   Premium UI for Quranic learning system
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ─── Keyframes ────────────────────────────────────────────── */
+@keyframes quranFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes quranPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+@keyframes quranGlow {
+  0%, 100% { box-shadow: 0 0 5px var(--accent-gold)20; }
+  50% { box-shadow: 0 0 20px var(--accent-gold)40; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-12px); }
+  60% { transform: translateY(-4px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes waveGlow {
+  0% { text-shadow: 0 0 5px var(--accent-gold)00; }
+  50% { text-shadow: 0 0 20px var(--accent-gold)60; }
+  100% { text-shadow: 0 0 5px var(--accent-gold)00; }
+}
+
+/* ─── Quran Display Container ──────────────────────────────── */
+.quran-display {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.quran-display .quran-surah-header {
+  animation: quranFadeIn 0.5s ease;
+}
+
+.quran-display .quran-ayahs {
+  animation: quranFadeIn 0.4s ease;
+}
+
+.quran-display .quran-ayah {
+  animation: quranFadeIn 0.3s ease;
+  animation-fill-mode: both;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.quran-display .quran-ayah:hover {
+  background: var(--bg-tertiary) !important;
+  transform: translateX(-2px);
+}
+
+.quran-display .quran-ayah[data-highlighted="true"] {
+  animation: quranGlow 2s ease infinite;
+}
+
+/* ─── Audio Engine Panel ───────────────────────────────────── */
+.audio-engine-panel {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.audio-engine-panel .reciter-selector {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.audio-engine-panel .reciter-btn {
+  padding: 6px 12px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s ease;
+}
+
+.audio-engine-panel .reciter-btn:hover {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.audio-engine-panel .reciter-btn.active {
+  background: var(--accent-gold)20;
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+/* ─── Mode Controls ────────────────────────────────────────── */
+.mode-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.mode-control {
+  padding: 10px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mode-control:hover {
+  border-color: var(--accent-gold);
+}
+
+.mode-control.active {
+  background: var(--accent-gold)15;
+  border-color: var(--accent-gold);
+}
+
+.mode-control .mode-icon {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.mode-control .mode-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.mode-control .mode-desc {
+  font-size: 10px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+/* ─── Repetition Pattern Selector ──────────────────────────── */
+.repeat-pattern {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.repeat-pattern .pattern-btn {
+  padding: 6px 10px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s ease;
+}
+
+.repeat-pattern .pattern-btn.active {
+  background: var(--accent-gold)20;
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+/* ─── Progress Bar (Audio) ─────────────────────────────────── */
+.audio-progress-bar {
+  height: 4px;
+  background: var(--bg-tertiary);
+  border-radius: 2px;
+  overflow: hidden;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.audio-progress-bar .progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-gold), var(--accent-green));
+  border-radius: 2px;
+  transition: width 0.1s linear;
+}
+
+/* ─── Verse Range Selector ─────────────────────────────────── */
+.range-selector {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 12px;
+  background: var(--bg-tertiary);
+  border-radius: 8px;
+  margin: 8px 0;
+}
+
+.range-selector input {
+  width: 60px;
+  padding: 4px 8px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  color: var(--text-primary);
+  font-size: 13px;
+  text-align: center;
+}
+
+.range-selector .range-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* ─── Speed Control ────────────────────────────────────────── */
+.speed-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.speed-control input[type="range"] {
+  flex: 1;
+  -webkit-appearance: none;
+  height: 4px;
+  background: var(--bg-tertiary);
+  border-radius: 2px;
+  outline: none;
+}
+
+.speed-control input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.speed-control .speed-value {
+  font-size: 12px;
+  color: var(--accent-gold);
+  min-width: 36px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ─── Sleep Mode Panel ─────────────────────────────────────── */
+.sleep-mode-panel {
+  padding: 12px;
+  background: linear-gradient(135deg, var(--bg-tertiary), var(--bg-primary));
+  border: 1px solid var(--accent-purple)40;
+  border-radius: 10px;
+  margin: 8px 0;
+}
+
+.sleep-mode-panel .sleep-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.sleep-mode-panel .sleep-icon {
+  font-size: 20px;
+  animation: quranPulse 2s ease infinite;
+}
+
+.sleep-mode-panel .sleep-timer {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent-purple);
+  text-align: center;
+  margin: 8px 0;
+}
+
+/* ─── FSRS Progress Indicators ─────────────────────────────── */
+.fsrs-progress {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.fsrs-stat {
+  text-align: center;
+  padding: 10px 6px;
+  background: var(--bg-tertiary);
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.fsrs-stat .stat-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+.fsrs-stat .stat-label {
+  font-size: 10px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+/* ─── Tadabbur Popup ───────────────────────────────────────── */
+.tadabbur-popup {
+  animation: scaleIn 0.3s ease;
+}
+
+.tadabbur-popup .tadabbur-tab {
+  transition: all 0.2s ease;
+}
+
+.tadabbur-popup .tadabbur-tab:hover {
+  transform: translateY(-1px);
+}
+
+/* ─── Milestone Celebration ────────────────────────────────── */
+.milestone-celebration {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.8);
+  animation: fadeIn 0.3s ease;
+}
+
+.milestone-celebration .milestone-card {
+  text-align: center;
+  padding: 40px;
+  max-width: 400px;
+  background: var(--bg-secondary);
+  border-radius: 16px;
+  border: 2px solid var(--accent-gold);
+  box-shadow: 0 0 60px var(--accent-gold)40;
+  animation: scaleIn 0.5s ease;
+}
+
+.milestone-celebration .milestone-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  animation: bounce 0.6s ease;
+}
+
+/* ─── Journey Cards ────────────────────────────────────────── */
+.journey-card {
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.journey-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+/* ─── Responsive ───────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .quran-display {
+    padding: 8px;
+  }
+
+  .quran-display .quran-toolbar {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .quran-display .quran-toolbar > div {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .mode-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .audio-engine-panel {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mode-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .range-selector {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/* ─── Print ────────────────────────────────────────────────── */
+@media print {
+  .quran-display .quran-toolbar,
+  .audio-engine-panel,
+  .tadabbur-popup,
+  .milestone-celebration {
+    display: none !important;
+  }
+
+  .quran-display .quran-ayah {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
+/* ─── Reduced Motion ───────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .quran-display .quran-ayah,
+  .quran-display .quran-surah-header,
+  .quran-display .quran-ayahs {
+    animation: none !important;
+  }
+
+  .milestone-celebration .milestone-card {
+    animation: none !important;
+  }
+
+  .milestone-celebration .milestone-icon {
+    animation: none !important;
+  }
+}
