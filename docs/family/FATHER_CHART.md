@@ -2,10 +2,12 @@
 
 > **Father of Kamel, Kheireddine, Ikram, and Ghofran**
 > **Family Role:** Father, patriarch of the Mahi family
-> **Birth Data:** 1961 (exact date unknown), El Bayadh, Algeria
+> **Birth Data:** March 31, 1961 (ASSUMED — not confirmed), 12:00 noon default, El Bayadh, Algeria
 > **Coordinates:** 33.06°N, 1.00°E
 > **Ayanamsa:** Lahiri (Chitrapaksha) — ~23°23'
-> **Last Updated:** 2026-07-20
+> **Last Updated:** 2026-10-06
+
+> **Engine correction (2026-10-06):** `frontend/data/family.json` now carries an assumed date of March 31, 1961 with a noon default, so the engine produces *provisional* positions (marked as such below). Earlier claims — shared Saturn-in-Gemini with Zohra, shared Rahu-in-Virgo, exalted Mars, Virgo rising, "all four children have Hasta" — are retracted against both the engine and each other. Every position here stays provisional until the family confirms the birth date.
 
 ---
 
@@ -13,26 +15,44 @@
 
 | Field | Value | Confidence |
 |-------|-------|------------|
-| Date | 1961 (year only) | ⚠️ Year confirmed, month/day unknown |
-| Time | Unknown | 🔴 NO TIME |
+| Date | March 31, 1961 (assumed) | 🔴 UNCONFIRMED — family says date unknown; guide says UNKNOWN |
+| Time | 12:00 noon default | 🔴 NO TIME |
 | Location | El Bayadh, Algeria | ✅ Verified |
-| Ascendant | Unknown | 🔴 Cannot calculate without date/time |
+| Ascendant | 16°52' Gemini (Ardra Pada 4, noon default) | ⚠️ Provisional — depends entirely on assumed date/time |
 
-**Critical Limitation:** Without exact birth date and time, this is a **year-based analysis only**. Planetary positions are approximate — planets move through signs over weeks/months, so exact positions depend on birth date.
+**Critical Limitation:** Positions below are **provisional** — they depend on an unconfirmed assumed date and a noon time default. Treat them as a working hypothesis, not verified data.
 
 ---
 
-## Planetary Positions — 1961 Overview
+## Provisional Planetary Positions (Engine, assumed 1961-03-31 12:00)
 
-### Sun Sign Analysis
+| Planet | Sign | Degree | Nakshatra | Pada | House | Notes |
+|--------|------|--------|-----------|------|-------|-------|
+| ☉ Sun | ♓ Pisces | 17°11' | Revati | 1 | 10th | Provisional |
+| ☽ Moon | ♍ Virgo | 08°04' | Uttara Phalguni | 4 | 4th | **Shares UP with Kamel's Moon (Vir 5°50)** |
+| ☿ Mercury | ♒ Aquarius | 21°42' | Purva Bhadra | 1 | 9th | Provisional |
+| ♀ Venus | ♈ Aries | 03°28' | Ashwini | 2 | 11th | Provisional |
+| ♂ Mars | ♊ Gemini | 19°53' | Ardra | 4 | 1st | **Conjunct ASC (3° orb) — NOT exalted** |
+| ♃ Jupiter | ♑ Capricorn | 09°22' | Uttara Ashadha | 4 | 8th | Provisional |
+| ♄ Saturn | ♑ Capricorn | 05°19' | Uttara Ashadha | 3 | 8th | Provisional — NOT Gemini |
+| ♅ Uranus | ♋ Cancer | 28°42' | Ashlesha | 4 | 2nd | Era constant |
+| ♆ Neptune | ♎ Libra | 17°25' | Swati | 4 | 5th | Era constant |
+| ☊ Rahu | ♌ Leo | 11°17' | Magha | 4 | 3rd | NOT Virgo |
+| ☋ Ketu | ♒ Aquarius | 11°17' | Shatabhisha | 2 | 9th | — |
 
-The Sun was in the following signs during 1961:
+**Houses (Gemini ASC, whole sign):** H1 Gemini (ASC + Mars), H3 Leo (Rahu), H4 Virgo (Moon), H8 Capricorn (Jupiter + Saturn), H9 Aquarius (Mercury + Ketu), H10 Pisces (Sun), H11 Aries (Venus).
+
+---
+
+## 1961 Sun Sign Overview (kept for date triangulation)
+
+The Sun was in the following sidereal signs during 1961 (tropical → sidereal after Lahiri):
 
 | Period (Tropical) | Sun Sign | Sidereal (after Lahiri) |
 |-------------------|----------|------------------------|
 | Jan 1 – ~Feb 18 | Capricorn | Sagittarius |
 | ~Feb 19 – ~Mar 20 | Aquarius | Capricorn |
-| **~Mar 21 – ~Apr 19** | **Aries** | **Pisces** |
+| **~Mar 21 – ~Apr 19** | **Aries** | **Pisces (Revati)** |
 | ~Apr 20 – ~May 20 | Taurus | Aries |
 | ~May 21 – ~Jun 21 | Gemini | Taurus |
 | ~Jun 22 – ~Jul 22 | Cancer | Gemini |
@@ -46,39 +66,28 @@ The Sun was in the following signs during 1961:
 **"Aries Type" Analysis:**
 
 If the father seems like an Aries type, he could have:
-1. **Sun in Aries (tropical)** — Born ~Mar 21 – Apr 19 → Sidereal Pisces (Revati)
+1. **Sun in Aries (tropical)** — Born ~Mar 21 – Apr 19 → Sidereal Pisces (Revati) — *this is what the assumed date gives*
 2. **Sun in Aries (sidereal)** — Born ~Apr 20 – May 20 → Tropical Taurus
 3. **Multiple planets in Aries** — Depends on exact birth date
-4. **Mars strong** — Mars rules Aries; strong Mars gives Aries energy regardless of Sun sign
+4. **Mars near ASC** — Engine (assumed date): Mars in Gemini conjunct his Gemini rising (Ardra) — initiative comes through the rising, not through an exalted Mars
 
 **Most Likely:** If he seems like an Aries type, he was probably born in **late March to mid-April 1961**, giving him Sun in Aries (tropical) / Pisces (sidereal). The Aries energy comes from tropical Sun position, not sidereal.
 
 ---
 
-### Key Planetary Transits of 1961
+### Key Planetary Positions of 1961 (assumed date, sidereal)
 
-| Planet | Sign(s) in 1961 | Significance |
-|--------|-----------------|--------------|
-| **Saturn** | Gemini → Cancer | Discipline in communication/emotions |
-| **Jupiter** | Aquarius → Pisces | Expansion through innovation/spirituality |
-| **Rahu** | Virgo → Leo | Unconventional service/creativity |
-| **Ketu** | Pisces → Aquarius | Spiritual dissolution/innovation |
+| Planet | Position (engine, 1961-03-31) | Significance |
+|--------|-------------------------------|--------------|
+| **Saturn** | Capricorn 5°19' (Uttara Ashadha) | Discipline in structure and ambition — **not Gemini, not shared with Zohra** (hers is Taurus) |
+| **Jupiter** | Capricorn 9°22' (Uttara Ashadha) | Growth through discipline — conjunct his Saturn; **not Aquarius/Pisces claims below** |
+| **Rahu** | Leo 11°17' (Magha) | Unconventional expression through creativity/children — **not Virgo, not shared with Zohra** (hers is Sagittarius) |
+| **Ketu** | Aquarius 11°17' (Shatabhisha) | Detachment through innovation |
 
-**Saturn in Gemini (most of 1961):**
-- Same Saturn placement as Zohra (Saturn in Gemini)!
-- This creates a **Saturn conjunction** in synastry — powerful karmic bond
-- Both parents share Saturn in Gemini — discipline through communication
-
-**Jupiter in Aquarius/Pisces:**
-- Jupiter in Aquarius (early 1961) — expansion through innovation
-- Jupiter in Pisces (late 1961) — expansion through spirituality
-- If born early 1961: Jupiter in Aquarius (same as Kamel's Jupiter!)
-- If born late 1961: Jupiter in Pisces (same as Ikram's Saturn!)
-
-**Rahu in Virgo (most of 1961):**
-- Same Rahu position as Zohra (Rahu in Virgo)!
-- Both parents share Rahu in Virgo — unconventional service
-- This is the source of the Virgo family pattern
+**Retracted 2026-07 claims:**
+- ~~"Same Saturn placement as Zohra (Saturn in Gemini) — powerful karmic bond"~~ → Father Saturn is Capricorn, Zohra's is Taurus: no conjunction (they are in different signs entirely).
+- ~~"Same Rahu position as Zohra (Rahu in Virgo) — source of the Virgo family pattern"~~ → Father Rahu is Leo, Zohra's is Sagittarius: no conjunction and no Virgo.
+- ~~"Jupiter in Aquarius (same as Kamel's Jupiter) / Jupiter in Pisces (same as Ikram's Saturn)"~~ → Father Jupiter is Capricorn 9°22'; Kamel's Jupiter is Sagittarius 18°50'.
 
 ---
 
@@ -88,8 +97,8 @@ If the father seems like an Aries type, he could have:
 
 Regardless of exact birth date, the father likely has strong Aries energy through:
 
-1. **Tropical Sun in Aries** — If born Mar 21 – Apr 19
-2. **Mars strong** — Mars was in Capricorn (exalted) for much of 1961
+1. **Tropical Sun in Aries** — If born Mar 21 – Apr 19 (the assumed date is Mar 31)
+2. **Mars conjunct his Gemini ASC (Ardra)** — Engine: initiative and combativeness wired directly into his persona; drive expressed through speech/communication, not Capricorn discipline
 3. **Cardinal energy** — 1961 had strong cardinal sign placements
 4. **Independence** — Aries energy manifests as self-reliance and initiative
 
@@ -120,47 +129,49 @@ Regardless of exact birth date, the father likely has strong Aries energy throug
 
 ## Synastry with Zohra
 
-### Planetary Comparison (Approximate)
+### Planetary Comparison (Engine values, provisional for Father)
 
-| Factor | Father (1961) | Zohra (1972) | Synthesis |
-|--------|---------------|--------------|-----------|
-| Saturn | Gemini | Gemini | **Conjunction** — Powerful karmic bond |
-| Rahu | Virgo | Virgo | **Conjunction** — Shared unconventional service |
-| Jupiter | Aquarius or Pisces | Capricorn | Square or trine — Different growth paths |
-| Mars | Capricorn (exalted) | Capricorn (exalted) | **Conjunction** — Shared drive and ambition |
+| Factor | Father (assumed 1961) | Zohra (1972) | Synthesis |
+|--------|----------------------|--------------|-----------|
+| Sun | Pisces 17°11' | Scorpio 15°53' | **Trine (1°30')** — harmonious core identity |
+| Moon | Virgo 8°04' (UP) | Virgo 28°11' (Chitra) | No aspect (orb too wide) — but both Moon in Virgo |
+| Venus | Aries 3°28' | Libra 15°02' | No major aspect (168°) |
+| Mars | Gemini 19°53' | Libra 16°50' | **Trine (3°06')** — shared easy drive |
+| Jupiter | Capricorn 9°22' | Sagittarius 17°27' | No aspect (21°9' apart, different signs) |
+| Saturn | Capricorn 5°19' | Taurus 24°14' | No major aspect (138°9') |
+| Rahu | Leo 11°17' | Sagittarius 25°23' | No aspect (134°1') |
+| Ascendant | Gemini 16°52' | Capricorn 18°35' | Father's Mars trines her ASC (0°04' — tight); his ASC quincunx her Mars |
 
 ### Key Synastry Themes
 
-1. **Saturn Conjunction** — Both have Saturn in Gemini. This creates a powerful karmic bond. They are bound together through discipline, communication lessons, and shared responsibilities. This is a "past life" connection — they have worked together before.
+1. **Sun Trine + Mars Trine** — Core identities and wills flow easily (orbs 1°30' and 3°06'). Agreement and mutual support in action; this is the marriage's real engine.
 
-2. **Rahu Conjunction** — Both have Rahu in Virgo. They share the same unconventional approach to service and work. This can create synergy (working together toward common goals) or tension (competing for the same path).
+2. **His Mars on his own ASC, trining her ASC** — His initiative lands directly on her rising point (0°04'). He activates her; she grounds his drive.
 
-3. **Mars Conjunction** — Both have Mars in Capricorn (exalted). They share tremendous drive and ambition. This is a power couple — both are determined and disciplined. However, two exalted Mars can create power struggles.
+3. **Venus opposition Moon (orb 5°29')** — Her emotional needs (Moon Virgo) and his desires (Venus Aries) pull across the axis; affection styles differ and need translation.
 
-4. **Jupiter Difference** — Father's Jupiter in Aquarius/Pisces vs Zohra's Jupiter in Capricorn. Different approaches to wisdom and expansion. Father is more innovative/spiritual; Zohra is more practical/structured.
+4. **Saturn square her Moon (orb 7°13')** — His discipline lands on her feelings; a sobering, testing influence on the marriage's emotional tone.
+
+**Retracted:** ~~Saturn conjunction, Rahu conjunction, Mars-in-Capricorn conjunction~~ — none exist between engine positions. The old "double exalted Mars power couple" reading is gone: Father's Mars is Gemini, Zohra's is Libra (a trine, not a conjunction, and neither is exalted).
 
 ### The Marriage Dynamic
 
 **Power Structure:**
-- Both have exalted Mars → Equal power dynamic
-- Both have Saturn in Gemini → Shared discipline
-- Sun in Jyeshtha (Zohra) → Authoritative partner
-- Aries energy (Father) → Initiating partner
+- Mars trine (Gemini ↔ Libra) → Cooperative, not rivalrous drive
+- Sun trine (Pisces ↔ Scorpio) → Shared underlying values
+- Her Venus opposition his Moon → Affection needs translation
 
 **Communication:**
-- Saturn in Gemini (both) → Communication is disciplined but may be restricted
-- Mercury in Anuradha (Zohra) → Devotional speech
-- Father's Mercury sign unknown → Cannot assess
+- His Mercury in Aquarius (9th) vs her Mercury in Anuradha/Scorpio (11th) — no aspect; different registers, no locked pattern
+- Saturn square his Moon-her... (Saturn square her Moon) → discipline enters emotional speech
 
 **Challenge:**
-- Two exalted Mars → Power struggles
-- Both Saturn in Gemini → Communication restrictions
-- Aries + Scorpio energy → Intensity and confrontation
+- Venus–Moon opposition → differing love languages
+- Saturn square her Moon → he can dampen or harden her feelings
 
 **Strength:**
-- Shared discipline and drive
-- Complementary wisdom approaches
-- Karmic bond through Saturn and Rahu conjunctions
+- Double fire-water trines (Sun + Mars)
+- His Mars conjunct his ASC trining her ASC — natural activation
 
 ---
 
@@ -168,19 +179,20 @@ Regardless of exact birth date, the father likely has strong Aries energy throug
 
 ### Contribution to Children's Charts
 
-| Pattern | Father's Contribution | Children's Expression |
-|---------|----------------------|----------------------|
-| **Hasta Nakshatra** | Unknown (need his Moon position) | All 4 children have Hasta |
-| **Virgo Rising** | Rahu in Virgo (shared with Zohra) | 3 children have Virgo rising |
-| **Saturn in Unconventional Signs** | Saturn in Gemini (communication) | Children have Saturn in Aries/Sag/Pisces/Aqua |
-| **Debilitated Mars** | Mars exalted (opposite!) | Children have debilitated/neutral Mars |
-| **Mercury in 12th** | Unknown | All 4 children have Mercury in 12th |
+| Pattern | Father's Contribution | Engine Reality |
+|---------|----------------------|----------------|
+| **Hasta Nakshatra** | Moon in Uttara Phalguni (Virgo) — not Hasta | **"All 4 children have Hasta" is FALSE** — only Kheir's Sun and Ghofran's Sun(+Ketu) are genuinely Hasta |
+| **Virgo Rising** | He rises Gemini (noon default) | **"3 children have Virgo rising" is FALSE** — only Ikram rises Virgo (Kheir Pisces, Ghofran Leo) |
+| **Shared Moon sign with Kamel** | Moon Virgo 8°04' UP P4 | **TRUE** — Kamel Moon Virgo 5°50' UP P3: genuine shared-UP Moon bond (father-son) |
+| **Saturn placement** | Saturn Capricorn (8th) | Children's Saturn: Pisces/Aries/Taurus/Capricorn — no shared-sign pattern |
+| **Mars** | Mars Gemini conjunct ASC | **"Mars exalted" is FALSE** — children's Mars: Aquarius/Cancer/Gemini/Libra — none exalted |
+| **Mercury in 12th** | Mercury Aquarius (9th) | **"All 4 children have Mercury in 12th" is FALSE** — only Ikram's is 12th (Kamel 9th, Kheir 8th, Ghofran 2nd) |
 
 ### The Father's Gift
 
-1. **Aries Initiative** — The father's Aries energy gives the children drive and courage
-2. **Exalted Mars** — Tremendous energy and discipline (passed to Zohra's exalted Mars)
-3. **Saturn in Gemini** — Communication discipline (shared with Zohra)
+1. **Shared UP Moon with Kamel** — Moon Virgo Uttara Phalguni in both charts: the verified father-son emotional bond (kindred sensibility, loyalty, craft-adjacent Virgo tone)
+2. **Mars on his ASC** — Initiative modeled directly for the children; courage expressed through presence
+3. **Sun trine + Mars trine to Zohra** — A cooperative parental axis the children experience as stability
 4. **Pioneer Spirit** — Aries energy makes the family innovative and brave
 
 ### The Father's Challenge
@@ -188,14 +200,14 @@ Regardless of exact birth date, the father likely has strong Aries energy throug
 1. **Anger** — Aries energy can be aggressive
 2. **Dominance** — May try to control the family
 3. **Restlessness** — Cannot sit still, always moving
-4. **Communication** — Saturn in Gemini may restrict emotional expression
+4. **Emotional square to Zohra** — Saturn square her Moon: discipline can land coldly at home
 
 ---
 
 ## Open Questions
 
-1. **Exact birth date** — Critical for Sun sign confirmation
-2. **Birth time** — Would complete the chart
+1. **Exact birth date** — Critical: engine positions are provisional until confirmed (Mar 31 is an assumption)
+2. **Birth time** — Would complete the chart (ASC now noon-default only)
 3. **Relationship status** — Is he still married to Zohra? Separated?
 4. **Personality** — Does he match Aries traits described?
 5. **Career** — What does he do for work?
@@ -205,12 +217,12 @@ Regardless of exact birth date, the father likely has strong Aries energy throug
 
 ## Research Notes
 
-- **Ephemeris Source:** astro-seek.com April 1961 ephemeris
+- **Ephemeris Source:** sweph (Swiss Ephemeris) + Lahiri ayanamsa via project engine (`frontend/data/family.json`), assumed date 1961-03-31 noon
 - **Ayanamsa:** Lahiri (Chitrapaksha) — standard for Vedic astrology
 - **House System:** Whole Sign (Parashara)
-- **Birth Data:** Year only (1961) — no exact date or time
-- **Method:** Year-based analysis with synastry to Zohra's chart
-- **Key Finding:** Father shares Saturn in Gemini and Rahu in Virgo with Zohra — powerful karmic bond
+- **Birth Data:** Assumed 1961-03-31 12:00 — UNCONFIRMED (guide says date unknown)
+- **Method:** Provisional engine positions + synastry to Zohra's chart
+- **Key Finding (engine):** Father Moon Vir 8°04' UP P4 ≈ Kamel Moon Vir 5°50' UP P3 — shared UP-nakshatra Moon bond; his Mars sits conjunct his Gemini ASC and trines Zohra's ASC
 
 ---
 

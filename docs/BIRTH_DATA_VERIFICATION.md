@@ -28,7 +28,7 @@
 3. Any family stories about the time of day? ("born before Fajr", "born after lunch", etc.)
 
 ### Father — b. 1961-03-31
-- **Date confirmed:** March 31, 1961
+- **Date ASSUMED March 31, 1961 (not confirmed — see DATA_COLLECTION_GUIDE)**
 - **Time needed:** Any estimate
 - **Current ASC with noon:** Gemini 17° (likely inaccurate)
 - **What's certain:** Sun in Aries, all planetary positions
@@ -40,7 +40,7 @@
 3. Any family recollections?
 
 ### Oumkeltoum (Step-mother) — b. 1994-08-04
-- **Date confirmed:** August 4, 1994
+- **Date ASSUMED August 4, 1994 (conflicts with guide's Aug 8 — see notes)**
 - **Time needed:** Any estimate
 - **Current ASC with noon:** Libra 1° (likely inaccurate — right on the cusp)
 - **What's certain:** Sun in Leo, all planetary positions

@@ -1,16 +1,18 @@
 # Father's Chart Rectification
 
 > **Based on 1961 Ephemeris (Lahiri Ayanamsa: 23°19')**
-> **Last Updated:** 2026-07-27
+> **Last Updated:** 2026-10-06
+
+> ⚠️ **Engine correction (2026-10-06):** The rectification below used Version-A "known positions" that the engine disproves. Retracted: **Sun in 9th house** (engine: Pisces 17°11' Revati, **10th house**, provisional), **Saturn in Gemini** (engine: Capricorn 5°19' H8), **Rahu in Virgo/Hasta** (engine: Leo 11°17' Magha, Ketu Aquarius), and the derived "Purva Bhadra Sun / Mrigashira Saturn / Hasta Rahu" key insights — the engine gives Sun **Revati**, Jupiter **Capricorn 9°22'**, Saturn **Capricorn**, Rahu **Magha**. The birth-date conclusion (Mar 31 – Apr 2, 1961) is unchanged, but the date remains **unconfirmed** (year known, month/day not family-verified). All nakshatra/house interpretations below are pending re-derivation from the engine positions.
 
 ---
 
 ## Known Planetary Positions
 
-From FATHER_CHART.md, we know:
-- **Sun:** Pisces 17°38' (sidereal) — 9th house
-- **Saturn:** Gemini ~2° (sidereal)
-- **Rahu:** Virgo ~24° (sidereal)
+**Superseded:** From FATHER_CHART.md, ~~we know~~ *(Version-A estimates — retracted 2026-10-06)*:
+- ~~**Sun:** Pisces 17°38' (sidereal) — 9th house~~ → engine: **Pisces 17°11' Revati — 10th house** (provisional chart)
+- ~~**Saturn:** Gemini ~2° (sidereal)~~ → engine: **Capricorn 5°19'**
+- ~~**Rahu:** Virgo ~24° (sidereal)~~ → engine: **Leo 11°17' Magha**
 
 ---
 
@@ -86,58 +88,63 @@ Rahu was in Virgo for all of 1961, moving slowly:
 
 ### Planetary Positions (Sidereal Lahiri)
 
-| Planet | Sign | Degree | Nakshatra | Pada |
-|--------|------|--------|-----------|------|
-| Sun | Pisces | 17°38' | Purva Bhadra | 4 |
-| Moon | Unknown | — | — | — |
-| Mercury | Unknown | — | — | — |
-| Venus | Unknown | — | — | — |
-| Mars | Unknown | — | — | — |
-| Jupiter | Pisces | ~14°37' | Purva Bhadra | 1 |
-| Saturn | Gemini | ~2° | Mrigashira | 1 |
-| Rahu | Virgo | ~24° | Hasta | 3 |
-| Ketu | Pisces | ~24° | Revati | 3 |
+> **Engine table (2026-10-06) — provisional chart (noon default, date unconfirmed):**
+
+| Planet | Sign | Degree | Nakshatra | Pada | House |
+|--------|------|--------|-----------|------|-------|
+| ASC | Gemini | 16°87' | Ardra | 4 | 1 (provisional) |
+| Sun | Pisces | 17°11' | Revati | 1 | 10 |
+| Moon | Virgo | 8°04' | Uttara Phalguni | 4 | 4 |
+| Mercury | Aquarius | 21°42' | Purva Bhadra | 1 | 9 |
+| Venus | Aries | 3°28' | Ashwini | 2 | 11 |
+| Mars | Gemini | 19°53' | Ardra | 4 | 1 (conj ASC) |
+| Jupiter | Capricorn | 9°22' | Uttara Ashadha | 4 | 8 |
+| Saturn | Capricorn | 5°19' | Uttara Ashadha | 3 | 8 |
+| Rahu | Leo | 11°17' | Magha | 4 | 3 |
+| Ketu | Aquarius | 11°17' | Shatabhisha | 2 | 9 |
+
+**Superseded Version-A table (retracted):** ~~Sun Pisces 17°38' Purva Bhadra P4 (9th); Jupiter Pisces ~14°37' PBhadra P1; Saturn Gemini ~2° Mrigashira P1; Rahu Virgo ~24° Hasta P3; Ketu Pisces ~24° Revati P3~~ — none match the engine.
 
 ---
 
 ## Key Insights
 
-### 1. Sun in Purva Bhadra (Pada 4)
-- **Symbol:** Front legs of funeral cot
-- **Deity:** Aja Ekapada (One-footed Goat)
-- **Quality:** Tamasic
-- **Interpretation:** Intense spiritual discipline, transformation through crisis
-- **Same nakshatra as Kamel's Sun** — shared teaching fire
+> ⚠️ All four insights below were built on the retracted Version-A positions; each is corrected against the engine.
 
-### 2. Jupiter in Purva Bhadra (Pada 1)
-- **Jupiter in same nakshatra as Sun** — wisdom aligned with identity
-- **Jupiter in Pisces** — exalted potential (if in Cancer, actually exalted)
-- **Same as Kamel's Jupiter in Sagittarius** — shared wisdom path
-
-### 3. Saturn in Mrigashira (Pada 1)
-- **Symbol:** Deer head
-- **Deity:** Soma (Moon God)
+### 1. ~~Sun in Purva Bhadra (Pada 4)~~ → **Sun in Revati (Pada 1), Pisces 17°11'**
+- **Symbol (Revati):** Fish / the heap of riches; deity Pushan (nourisher)
 - **Quality:** Sattvic
-- **Interpretation:** Search for truth, philosophical discipline
-- **Saturn in Gemini** — communication discipline
+- **~~Same nakshatra as Kamel's Sun~~ — retracted:** Kamel's Sun = Aquarius 22°26' Purva Bhadra P1, Father's = Pisces Revati P1. No shared nakshatra; no "shared teaching fire" placement (Father's Sun is 10th house, Kamel's is 9th)
 
-### 4. Rahu in Hasta (Pada 3)
-- **Rahu in same nakshatra as all children's Moon** — karmic connection
-- **Rahu in Hasta** — unconventional craft mastery
-- **Same as Zohra's Rahu in Hasta** — shared karmic lesson
+### 2. ~~Jupiter in Purva Bhadra (Pada 1), "Pisces"~~ → **Jupiter in Uttara Ashadha (Pada 4), Capricorn 9°22' (H8)**
+- ~~Jupiter in Pisces / exalted potential~~ — retracted: Jupiter is in Capricorn (debilitated sign), 8th house
+- ~~Same as Kamel's Jupiter in Sagittarius~~ — no shared nakshatra or sign
+
+### 3. ~~Saturn in Mrigashira (Pada 1), "Saturn in Gemini"~~ → **Saturn in Uttara Ashadha (Pada 3), Capricorn 5°19' (H8)**
+- ~~Saturn in Gemini — communication discipline~~ — retracted: Saturn is Capricorn, conjunct his Jupiter (H8), not Gemini
+- ~~"Shared Saturn in Gemini with Zohra"~~ — retracted: Zohra's Saturn = Taurus 24°14'; they share no Saturn aspect
+
+### 4. ~~Rahu in Hasta (Pada 3)~~ → **Rahu in Magha (Pada 4), Leo 11°17' (H3)**
+- ~~Rahu in same nakshatra as all children's Moon~~ — retracted: children's Moons are UP/Revati/Shravana-class, not Hasta; genuine Hasta = Kheir + Ghofran **Suns** only
+- ~~Rahu in Hasta — unconventional craft mastery~~ — retracted: Magha (ancestral throne, Ketu-ruled lineage marker)
+- ~~Same as Zohra's Rahu in Hasta~~ — retracted: Zohra's Rahu = Sagittarius 25°23' Purva Ashadha
 
 ---
 
 ## Comparison with Kamel
 
+> Rebuilt 2026-10-06 from engine positions (old table claimed SAME Purva Bhadra Sun — retracted).
+
 | Factor | Father | Kamel | Connection |
 |--------|--------|-------|------------|
-| Sun Nakshatra | Purva Bhadra | Purva Bhadra | **SAME** — teaching fire |
-| Jupiter Nakshatra | Purva Bhadra | Purva Ashadha | Adjacent — wisdom path |
-| Saturn Sign | Gemini | Aquarius | Air signs — communication |
-| Rahu Nakshatra | Hasta | Chitra | Both craft-oriented |
+| Sun Nakshatra | Revati (Pis 17°11') | Purva Bhadra (Aqu 22°26') | ~~SAME~~ no share (old claim retracted) |
+| Moon | Virgo 8°04' UP P4 | Virgo 5°50' UP P3 | **Shared UP-nakshatra Moon bond (conj 2°14)** — engine-verified |
+| Jupiter | Capricorn 9°22' (H8) | Sagittarius 18°50' own sign (H7) | adjacent signs — no aspect |
+| Saturn Sign | Capricorn 5°19' (H8) | Pisces 2°17' (H10) | sextile (3°03) — supportive |
+| Mars | Gemini 19°53' conj ASC | Aquarius 22°01' | trine (2°13) |
+| Rahu | Leo 11°17' Magha | Virgo 25°10' Chitra | both Ketu-ruled lineage markers — no aspect |
 
-**Key Finding:** Father and Kamel share **Sun in Purva Bhadra** — this is the DIRECT karmic inheritance of teaching fire.
+**Key Finding (corrected):** ~~Father and Kamel share Sun in Purva Bhadra — DIRECT karmic inheritance of teaching fire.~~ **Retracted — the placements differ. The engine-verified bond is the shared Uttara Phalguni Moon (both Virgo, conjunct 2°14) plus the Saturn–Mars supportive aspects; any teaching resemblance is life-based, not a shared placement.**
 
 ---
 
@@ -149,5 +156,5 @@ Rahu was in Virgo for all of 1961, moving slowly:
 
 ---
 
-*Last Updated: July 27, 2026*
-*Status: Rectified to March 31 - April 2, 1961*
+*Last Updated: 2026-10-06*
+*Status: Date conclusion unchanged (March 31 - April 2, 1961) but **unconfirmed**; positions now follow the engine (provisional noon chart) — Version-A PBhadra/Mrigashira/Hasta claims retracted.*

@@ -203,12 +203,12 @@ But the chart reveals something deeper: **Sara is NOT Father's daughter**. She i
 
 ## BREAKTHROUGH INSIGHT #8: The Hidden 2028 Event
 
-**Discovery (Version B):** Both brothers enter Jupiter's expansion phase ~2031-2032 — Kamel at 2032-10-22 (Jupiter Maha), Kheireddine at 2031-11 (Jupiter Maha following Rahu). Ketu Mahadasha (dissolution) is 2084 (Kamel) / ~2083 (Kheireddine).
+**Discovery (Version B):** Both brothers enter Jupiter's expansion phase ~2032 — Kamel at 2032-10-22 (Jupiter Maha), Kheireddine at **2032-02-10** *(corrected from "2031-11" — engine: Rahu MD ends 2032-02-10)*. Ketu Mahadasha (dissolution) is 2084 (Kamel) / ~2084 (Kheireddine).
 
 | Member | Current Dasha | 2028 Dasha |
 |--------|---------------|------------|
-| Kamel | Rahu (2016-2034) | Rahu continues |
-| Kheireddine | Rahu (2015-2033) | Rahu continues |
+| Kamel | Rahu (2014-10-23 → 2032-10-22) *(corrected from 2016-2034)* | Rahu continues |
+| Kheireddine | Rahu (2014-02-09 → 2032-02-10) *(corrected from 2015-2033)* | Rahu continues |
 
 **Correction:** Actually both are already in Rahu Maha Dasha. The 2028 event is their **shared Rahu period intensification** — both brothers are in the same karmic dissolution phase simultaneously.
 
@@ -299,12 +299,12 @@ Kamel is the **fulcrum** of the family's karmic wheel:
 |--------|--------|------|
 | Kamel | ✅ Excellent | Birth time known, full chart |
 | Kheireddine | ⚠️ Good | Birth time unverified |
-| Ikram | ⚠️ Good | Birth time unverified |
-| Ghofran | ⚠️ Fair | Approximate birth time |
+| Ikram | ⚠️ Good | Date confirmed 1998-09-08; chart computed *(was "birth time unverified")* |
+| Ghofran | ⚠️ Good | Date confirmed 2024-09-27; chart computed *(was "approximate birth time")* |
 | Zohra | ❌ Limited | Noon chart, no birth time |
 | Father | ⚠️ Good | Rectified date, no birth time |
 | Oumkeltoum | ⚠️ Good | Corrected date, no birth time |
-| Sara | ✅ Excellent | Confirmed date and time |
+| Sara | ⚠️ Time known | Date uncertain — May 24 OR Jun 17, 2004 *(corrected from "Confirmed date and time")* |
 
 **Critical Next Step:** Collect exact birth times for Father, Zohra, and Oumkeltoum to enable house placement analysis.
 

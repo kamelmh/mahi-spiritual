@@ -2,7 +2,7 @@
 
 > **Deep integration of family charts, personality mapping, and Quranic belief system**
 > **Last Updated:** 2026-10-06
-> **Status:** Initial framework — birth data needed for Ikram, Ghofran, Sara
+> **Status:** Positions now covered by the engine correction banner below; **birth data is now KNOWN** for Ikram (1998-09-08), Ghofran (2024-09-27) and Sara (date uncertain May 24 / Jun 17, 2004) — their engine charts exist; this file's synastry rows are not yet rebuilt from them. Father's month/day remains unconfirmed; Zohra's birth time unknown (noon default).
 
 > ⚠️ **CORRECTION 2026-10-06:** Kamel's corrected chart per engine = **Moon Virgo 5°50' Uttara Phalguni H4, Venus Aries, Mars Aquarius, Jupiter Purva Ashadha, Saturn Pisces** (Version A said Moon Scorpio/Anuradha, Venus Capricorn, Mars/Saturn Bharani, Jupiter Jyeshta). Bond claims below built on those V-A placements are marked superseded and pending re-derivation (todo 3). Also pending todo-3 triage: other members' rows conflict with engine (e.g. engine Father Sun Revati / Moon Uttara Phalguni — this file says Purva Bhadra / Rohini; engine Kheireddine Moon Uttara Ashadha — says Dhanishta). Kheireddine dasha: Rahu Maha 2014-02-09 → 2032-02-10 (not the Mercury framing used in older notes).
 
@@ -40,7 +40,7 @@
 
 **Core Pattern:** Sun-Jupiter Pisces = spiritual teacher, intuitive, compassionate. Moon Rohini = nurturing, artistic, grounded. Saturn Mrigashira = communication discipline.
 
-### Kheireddine (You) — August 24, 1994
+### Kheireddine (You) — October 4, 1992 *(old date "August 24, 1994" is wrong per engine)*
 | Planet | Sidereal | Nakshatra |
 |--------|----------|-----------|
 | Sun | 7°46' Virgo | Hasta |
@@ -154,38 +154,39 @@
 - Kheireddine-Jyeshta Jupiter + Kamel-Jyeshta Jupiter = Surah Ar-Rahman (55:1-4) — They share the same wisdom channel
 - Kheireddine-Dhanishta Moon + Kamel-Dhanishta Mercury = The same drumbeat (Dhanishta = "the star of symphony")
 
-### Kheireddine ↔ Ikram (Sister — Data Needed)
+### Kheireddine ↔ Ikram (Sister)
 
-**Pattern (estimated):**
-- If Ikram has Virgo rising (as noted in session state), she shares Kheireddine's practical, service-oriented approach
-- If Mercury in Leo (as noted), she shares Kamel's communication style
-- Need exact birth data for precise analysis
+**Pattern (engine data available 2026-10-06, synastry not yet rebuilt):**
+- Ikram rises **Virgo** (ASC 8°50) — Kheireddine rises Pisces; they do NOT share a rising sign (old "if Virgo rising for both" framing dead)
+- Ikram's Mercury = Leo 6°31' Magha H12; Kheireddine's = Libra 2°04' Chitra — no shared Mercury sign
+- Detailed aspect analysis: pending rebuild from engine positions
 
-**Quranic Mapping:**
-- If Virgo rising = Surah Al-Inshirah (94) — "We have not revealed this to you to make you miserable"
+**Quranic Mapping:** *(pending re-derivation from engine aspects)*
 
-### Kheireddine ↔ Ghofran (Sister — Data Needed)
+### Kheireddine ↔ Ghofran (Sister)
 
-**Pattern (estimated):**
-- If Virgo rising (as noted), same practical approach as Ikram
-- Need exact birth data
+**Pattern (engine data available 2026-10-06, synastry not yet rebuilt):**
+- Ghofran rises **Leo** (ASC 16°47) — not Virgo (old "if Virgo rising" estimate dead)
+- Engine shows genuine **Hasta Suns shared Kheireddine ↔ Ghofran** (Vir 17°58' / Vir 10°20') — the only true Hasta-sibling bond
+- Detailed aspect analysis: pending rebuild
 
-### Kamel ↔ Ikram (Brother-Sister — Data Needed)
+### Kamel ↔ Ikram (Brother-Sister)
 
-**Pattern (estimated):**
-- If both have Virgo rising, they share a practical, analytical worldview
-- Need exact birth data
+**Pattern (engine data available 2026-10-06, synastry not yet rebuilt):**
+- Ikram rises Virgo; Kamel rises Gemini — old "both Virgo rising" premise dead
+- Verified engine aspects: Kamel Sun opposition Ikram Sun (0°50), Kamel Mercury opposition Ikram Mercury (1°51), Kamel Venus trine Ikram Venus (1°17), Kamel Mars quincunx Ikram Mars (4°03); Moons do not aspect
 
-### Kamel ↔ Ghofran (Brother-Sister — Data Needed)
+### Kamel ↔ Ghofran (Brother-Sister)
 
-**Pattern (estimated):**
-- Same as above — need data
+**Pattern (engine data available 2026-10-06, synastry not yet rebuilt):**
+- Kamel Rahu Vir 25°10' / Ghofran Ketu Vir 12°22' — she mirrors his Rahu axis (both Virgo–Pisces karmic axis), the strongest family axis pair
+- Detailed aspect analysis: pending rebuild
 
-### Ikram ↔ Ghofran (Sisters — Data Needed)
+### Ikram ↔ Ghofran (Sisters)
 
-**Pattern (estimated):**
-- If both Virgo rising with Mercury in Leo, they are practically identical in approach
-- Need data
+**Pattern (engine data available 2026-10-06, synastry not yet rebuilt):**
+- Ikram rises Virgo, Ghofran rises Leo — old "both Virgo rising with Mercury in Leo" premise dead (only Ikram has Mercury in Leo)
+- Detailed aspect analysis: pending rebuild
 
 ---
 
@@ -271,18 +272,18 @@ This is not random — it is a **family-level Quranic blueprint**. The father se
 - **Challenge:** Karmic burden (Bharani Mars-Saturn), need for transformation
 - **Role in Family:** The one who writes it all down — the family's chronicler, the one who preserves the truth in words
 
-### Ikram — "The Healer" (Estimated)
+### Ikram — "The Healer"
 - **Quranic Verse:** Surah Ash-Sharh (94) — "Indeed, with hardship comes ease"
-- **Personality:** If Virgo rising = practical, analytical, healing-oriented
-- **Strength:** Service through analysis, practical healing
-- **Challenge:** Need for data to confirm
+- **Personality:** Virgo rising **confirmed** (ASC 8°50, engine) — practical, analytical, healing-oriented
+- **Strength:** Service through analysis, practical healing; only sibling with Virgo rising (old three-sibling claim dead)
+- **Challenge:** Saturn debilitated in Aries H8; Jupiter in own Pisces H7
 - **Role in Family:** The one who heals through practical service
 
-### Ghofran — "The Forgiver" (Estimated)
+### Ghofran — "The Forgiver"
 - **Quranic Verse:** Surah Ghafir (40) — "He who forgives sins"
-- **Personality:** If Virgo rising = practical forgiveness, analytical compassion
-- **Strength:** Practical approach to forgiveness and healing
-- **Challenge:** Need for data to confirm
+- **Personality:** Leo rising (ASC 16°47, engine) — ~~"If Virgo rising"~~ estimate dead; warm-hearted, expressive forgiveness
+- **Strength:** Virgo Sun in Hasta (H2) — craft-identity; genuine Hasta bond with Kheireddine
+- **Challenge:** Youngest (2024); charts pending life-experience confirmation
 - **Role in Family:** The one who forgives through understanding
 
 ### Sara — "The Young One" (Data Needed)
@@ -317,13 +318,13 @@ FATHER (Seeker) ──── ZOHRA (Protector)
     │           (V-A "Bharani transforms his karma" superseded 2026-10-06)
     │
     ├── IKRAM (Healer)
-    │       └── Virgo rising (estimated) — practical service
+    │       └── Virgo rising (engine-confirmed 8°50) — practical service
     │
     ├── GHOFRAN (Forgiver)
-    │       └── Virgo rising (estimated) — practical forgiveness
+    │       └── Leo rising (engine, 16°47) — old "Virgo rising (estimated)" dead
     │
     └── SARA (Future)
-            └── Data needed
+            └── Taurus rising (engine, 19°06; date uncertain May 24/Jun 17)
 ```
 
 ---
@@ -332,19 +333,20 @@ FATHER (Seeker) ──── ZOHRA (Protector)
 
 | Member | Needed | Status |
 |--------|--------|--------|
-| Ikram | Exact birth date, time, location | ❌ Missing |
-| Ghofran | Exact birth date, time, location | ❌ Missing |
-| Sara | Exact birth date, time, location | ❌ Missing |
-| Father | Month and day of birth | ❌ Missing |
+| Ikram | — | ✅ Date known (1998-09-08); engine chart computed *(noon default time)* |
+| Ghofran | — | ✅ Date known (2024-09-27); engine chart computed *(noon default time)* |
+| Sara | Date confirmation (May 24 vs Jun 17, 2004) | ⚠️ Chart computed but date uncertain |
+| Father | Month and day of birth | ❌ Missing (year only — chart provisional) |
 | Zohra | Exact birth time | ❌ Missing (noon chart used) |
+| Oumkeltoum | Date conflict (Aug 4 vs Aug 8, 1994) | ⚠️ Conflict flagged, not resolved |
 
 ---
 
 ## Next Steps
 
-1. **Collect birth data** for Ikram, Ghofran, Sara, Father (month/day), Zohra (birth time)
-2. **Cast full charts** for each family member
-3. **Deep synastry analysis** once all data is available
+1. **Collect/confirm** Father (month/day), Zohra (birth time), Oumkeltoum and Sara date conflicts
+2. **Rebuild synastry tables** for all members from engine positions (this file's narrative rows are still largely Version A — see correction banner)
+3. **Deep synastry analysis** for Ikram/Ghofran/Sara (charts exist, aspects not yet written up here)
 4. **Dasha timing** — which family members are in which planetary periods
 5. **Transit analysis** — current transits affecting each family member
 6. **Quranic timing** — connect family dashas to Quranic themes

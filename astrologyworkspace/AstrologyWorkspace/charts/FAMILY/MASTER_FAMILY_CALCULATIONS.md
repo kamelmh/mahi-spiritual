@@ -1,8 +1,10 @@
 # MASTER FAMILY CALCULATIONS — All 8 Members, All Techniques
 
 > **Complete Hellenistic, Vedic, and Harmonic analysis for the entire Mahi family**
-> **Last Updated:** 2026-07-27
+> **Last Updated:** 2026-10-06
 > **Members:** Kamel, Kheireddine, Ikram, Ghofran, Zohra, Father, Oumkeltoum, Sara
+
+> ⚠️ **Engine correction (2026-10-06):** Kamel's tables are corrected (§2). **All other members' natal tables, fixed-star, Egyptian-terms, decan, profection, joy and antiscia rows below are Version A and conflict with the engine** (see `family.json` / truth table) — each section now carries an engine-retraction note with the correct rows; treat the V-A tables as superseded, not current fact. Retracted across sections: "share Virgo rising" (only Ikram rises Virgo), "Jupiter EXALTED in 7th/for Kamel" (own sign Sagittarius), "Sun's Joy 9th shared Father+Kamel" (Father's Sun = 10th house Revati), the Oumkeltoum "Mars debilitated + Jupiter exalted + Neecha Bhanga" block (Mars Taurus, Jupiter Libra), and the "Kamel/Father/Sara shared antiscia inheritance" (antiscia not engine-computed = **TRIAGE**).
 
 ---
 
@@ -43,7 +45,7 @@
 **Old Family (Father + Zohra):**
 - Kheireddine, Kamel, Ikram
 - Share biological mother (Zohra)
-- Share Virgo rising pattern
+- ~~Share Virgo rising pattern~~ — retracted: Kheireddine = Pisces ASC, Kamel = Gemini ASC, Ikram = Virgo ASC (only Ikram rises Virgo)
 
 **New Family (Father + Oumkeltoum):**
 - Ghofran (Father + Oumkeltoum's daughter)
@@ -85,7 +87,7 @@
 | 31 | 2027 | 8th | Capricorn | Saturn | Transformation |
 | 32 | 2028 | 9th | Aquarius | Saturn | Philosophy |
 
-**Current Year (Age 30):** 7th House Profection — Jupiter EXALTED in 7th
+**Current Year (Age 30):** 7th House Profection — Jupiter in its **own sign** Sagittarius in the 7th *(old: "Jupiter EXALTED in 7th" — retracted; exaltation is Cancer)*
 
 ### 3. MONTHLY PROFECTIONS (Age 30)
 
@@ -148,7 +150,7 @@
 |--------|------|-----------|
 | Sun | Diurnal | Strong |
 | Moon | Nocturnal | Weaker |
-| Jupiter | Diurnal | Strong + Exalted |
+| Jupiter | Diurnal | Strong + in own sign (Sagittarius) *(corrected — V-A said "Exalted") |
 | Saturn | Diurnal | Strong + in Pisces *(corrected — V-A said Aquarius)* |
 | Mars | Nocturnal | Weaker + in Aquarius (neutral) *(corrected — V-A said "Exalted" in Aries)* |
 | Venus | Nocturnal | Weaker + in Aries *(corrected — V-A said Capricorn)* |
@@ -224,6 +226,8 @@
 
 ### 14. ANTISCIA
 
+<!-- TRIAGE: Antiscia were NOT computed by the engine (2026-10-06). The rows below are Version A — do not cite as verified. -->
+
 | Planet A | Antiscia Partner | Interpretation |
 |----------|------------------|----------------|
 | Sun Aquarius 22° | Moon Leo 22° | Identity-emotions aligned |
@@ -249,7 +253,7 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ## KHEIREDDINE — MASTER CALCULATION
 
-> ⚠️ **PENDING TRIAGE (2026-10-06):** The natal tables in this section conflict with the engine (engine: ASC Pisces, Moon Capricorn 0°20' Uttara Ashadha, etc.). Kamel's tables above are corrected; Kheireddine's = todo-3 triage. His dasha is corrected: **Rahu Maha 2014-02-09 → 2032-02-10** (see §17 note above).
+> ✅ **TRIAGED (2026-10-06):** The natal tables in this section are **Version-A history only — superseded.** Canonical engine chart: ASC **Pisces 5°43' Uttara Bhadra P1** | Sun **Virgo 17°58' Hasta P3 (H7)** | Moon **Capricorn 0°20' Uttara Ashadha P2 (H11)** | Mercury Libra 2°04' (H8) | Venus Libra 17°56' own sign (H8) | Mars Gemini 18°08' (H4) | Jupiter Virgo 5°00' (H7) | Saturn Capricorn 18°10' + Rahu Sagittarius 1°20' (H10). See ``docs/family/KHEIREDDINE_CHART.md``. His dasha below is correct: **Rahu Maha 2014-02-09 → 2032-02-10** (see §17 note above).
 
 **Birth:** October 4, 1992, 18:00 (unverified), El Bayadh, Algeria
 **Ascendant:** Virgo 28°34' (Hasta Nakshatra)
@@ -337,8 +341,13 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ## IKRAM — MASTER CALCULATION
 
+> ⚠️ **PENDING TRIAGE (2026-10-06):** The natal table below is Version A and conflicts with the engine. Engine rows: ASC **Virgo 8°50'** (not 28°); Sun **Leo 21°36' PPhalguni P3 H12**; Moon **Pisces 16°47' Revati P1 H7** (not Virgo 15°40' Hasta); Mercury **Leo 6°31' Magha H12**; Venus **Leo 8°00' Magha H12** (not Virgo); Mars **Cancer 17°58' Ashlesha H11**; Jupiter **Pisces 0°15' PBhadra P4 H7** (not Virgo); Saturn **Aries 9°19' Ashwini H8** (not Pisces); Rahu **Leo 6°38' Magha H12** / Ketu Aquarius (not Aquarius 18°53'). Everything derived below (profection house, fixed stars, terms, decans) is pending re-derivation.
+
 **Birth:** September 8, 1998, 08:00, El Bayadh, Algeria
-**Ascendant:** Virgo 28° (Hasta Nakshatra)
+**Ascendant:** Virgo 8°50' *(engine; V-A said "Virgo 28° Hasta")*
+
+> ⚠️ **ENGINE (2026-10-06) — section below is Version A, superseded:** ASC Virgo **8°50'** (Uttara Ashadha P4, not 28°/Hasta) | Sun Leo 21°36' PPhalguni P3 H12 | Moon **Pisces 16°47' Revati P1 H7** (NOT Virgo 15°40' Hasta) | Mercury Leo 6°31' Magha P2 H12 | Venus Leo 8°00' Magha P3 H12 | Mars Can 17°58' Ashlesha P1 H11 | Jupiter Pisces 0°15' PBhadra P4 H7 (NOT Virgo Hasta) | Saturn Ari 9°19' Ashwini P3 H8 (NOT Pisces) | Rahu Leo 6°38' Magha P2 H12 / Ketu Aq 6°38' (NOT Aquarius 18°53'). Only Ikram rises Virgo among all siblings.
+
 **Age (2026):** 27 years old
 
 ### 1. NATAL CHART (Sidereal)
@@ -423,9 +432,11 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ## GHOFRAN — MASTER CALCULATION
 
+> ⚠️ **PENDING TRIAGE (2026-10-06):** The natal table below is Version A and conflicts with the engine. Engine rows: ASC **Leo 16°47' PPhalguni P2** (not Virgo ~23°); Sun **Virgo 10°20' Hasta P1 H2** ✓ (only row that matches); Moon **Cancer 8°31' Pushya P2 H12** (not Libra 10°27' Swati); Mercury **Virgo 7°19' UP H2** (not Leo); Venus **Libra 10°44' Swati P2 H3** (not Cancer); Mars **Gemini 18°37' Ardra H11** ✓; Jupiter **Taurus 26°53' Mrigashira H10** ✓; Saturn **Aquarius 20°25' PBhadra H7**; Rahu **Pisces 12°22' UBhadra H8** / Ketu **Virgo 12°22' Hasta H2** (not Aquarius/Leo axis). Dasha correction: Saturn MD 2024-09 → 2042-09 (Sat-Sat to 2029-05) — V-A "Rahu Mahadasha Sep 2024–Sep 2042" mislabeled the same span.
+
 **Birth:** September 27, 2024, ~05:00, El Bayadh, Algeria
 **Mother:** Oumkeltoum (NOT Zohra)
-**Ascendant:** Virgo ~23° (Hasta Nakshatra)
+**Ascendant:** Leo 16°47' *(engine; V-A said "Virgo ~23° Hasta")*
 **Age (2026):** 1 year old
 
 ### 1. NATAL CHART (Sidereal)
@@ -511,8 +522,10 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ## ZOHRA — MASTER CALCULATION
 
+> ⚠️ **PENDING TRIAGE (2026-10-06):** The natal table below is Version A. Engine rows: ASC **Capricorn 18°59' Shravana** (noon default; not Pisces) | Sun **Sco 15°53' Anuradha P4 H11** ✓ | Moon **Virgo 28°11' Chitra H9** (not Sagittarius/Jyeshta/PAsh) | Mercury **Sco 4°25' Anuradha H11** | Venus **Lib 15°02' Swati H10** | Mars **Lib 16°50' Swati H10** — NOT exalted | Jupiter **Sag 17°27' own sign H12** (not Capricorn) | Saturn **Tau 24°14' Mrigashira H5** (not Gemini/Rohini) | Rahu **Sag 25°23' PAsh H12** / Ketu Gem (not Leo/Hasta). Current dasha: **Saturn MD 2011→2030** (Sat-Rahu to late 2026, then Sat-Mercury). The old "Rahu in Hasta 5th house" transmission theory is retracted (PAsh, 12th house).
+
 **Birth:** December 1, 1972 (noon estimate)
-**Ascendant:** Pisces (estimated)
+**Ascendant:** Capricorn 18°59' (noon default) *(engine; V-A said "Pisces (estimated)")*
 **Age (2026):** 53 years old
 
 ### 1. NATAL CHART (Sidereal)
@@ -575,8 +588,10 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ## FATHER — MASTER CALCULATION
 
+> ⚠️ **PENDING TRIAGE (2026-10-06):** Date unconfirmed (year only; provisional noon chart) and the natal table below is Version A. Engine rows: ASC **Gemini 16°87'** (not Pisces) | Sun **Pis 17°11' Revati P1 H10** (not "Pisces 18°46 Jyeshta / 9th") | Moon **Vir 8°04' UP H4** (not Gemini) | Mercury **Aqu 21°42' PBhadra H9** | Venus **Ari 3°28' Ashwini H11** | Mars **Gem 19°53' Ardra H1** (conj ASC) | Jupiter **Cap 9°22' UAshadha H8** (not Pisces/exalted) | Saturn **Cap 5°19' UAshadha H8** (not Gemini) | Rahu **Leo 11°17' Magha H3** (not Virgo). Sun's Joy claim in §12 below is retracted (his Sun is 10th house, not 9th).
+
 **Birth:** 1961 (year only)
-**Ascendant:** Unknown (estimate: Pisces)
+**Ascendant:** Gemini 16°87' (noon default, provisional) *(engine; V-A said "Unknown (estimate: Pisces)")*
 **Age (2026):** ~65 years old
 
 ### 1. NATAL CHART (Sidereal)
@@ -623,10 +638,10 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 | Planet | Actual House | Joy House | Alignment |
 |--------|-------------|-----------|-----------|
-| Sun | 9th | 9th | **PERFECT** |
-| Jupiter | 9th | 11th | Mismatch |
+| Sun | 10th | 9th | Mismatch *(corrected — engine: Pisces Sun = 10th house, not 9th)* |
+| Jupiter | 8th | 11th | Mismatch *(corrected — engine: Capricorn 8th house, not 9th)* |
 
-**Sun in 9th = Sun's JOY!** Teaching IS identity (LIKE KAMEL!)
+~~**Sun in 9th = Sun's JOY!** Teaching IS identity (LIKE KAMEL!)~~ — **retracted:** Father's Sun is in the 10th house (career/standing), provisional chart; only Kamel has the Sun in the 9th. "LIKE KAMEL" shared-joy claim dead (see also §Family Patterns below).
 
 ### 6. EGYPTIAN TERMS
 
@@ -650,8 +665,9 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ## OUMKELTOUM — MASTER CALCULATION
 
-**Birth:** August 8, 1994, noon default, El Bayadh, Algeria
-**Confirmed:** Mars debilitated, Jupiter exalted
+> ⚠️ **ENGINE CORRECTION (2026-10-06):** ~~**Confirmed:** Mars debilitated, Jupiter exalted~~ **RETRACTED — neither is true:** Mars **Taurus 28°01' Mrigashira** (not debilitated), Jupiter **Libra 12°35' Swati** (not exalted — exaltation is Cancer). The Neecha Bhanga claim below does not exist. Engine rows: ASC Libra 0°29' (noon, on cusp) | Sun **Can 18°04' Ashlesha H10** | Moon **Gem 12°49' Ardra H9** | Mercury **Can 8°38' Pushya H10** | Venus **Vir 2°53' UP H12** | Saturn **Aq 17°23' Shatabhisha H5** | Rahu **Lib 25°54' Vishakha H1** / Ketu Ari. **DATE CONFLICT: family.json says Aug 4, 1994; this file says Aug 8 — flagged, do not silently change.** Everything derived below from the V-A positions is superseded.
+
+**Birth:** August 8, 1994 *(conflict: family.json says Aug 4 — flagged)*, noon default, El Bayadh, Algeria
 **Age (2026):** 31 years old
 
 ### 1. NATAL CHART (Sidereal)
@@ -670,17 +686,15 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ### 2. KEY YOGAS
 
-**Jupiter EXALTED in Cancer (12°47'):**
-- Highest spiritual and wisdom potential
-- Natural teacher, healer, nurturing wisdom
-- Same exalted position as Kamel's Jupiter — shared spiritual foundation
+> ⚠️ **ENGINE (2026-10-06) — the yoga rows below are Version A and retracted.** Engine positions: Mars **Taurus 28°01'** (neutral, NOT debilitated), Jupiter **Libra 12°35'** (NOT exalted — exaltation is Cancer). Kamel's Mars = Aquarius, Jupiter = Sagittarius own sign — no shared debilitation/exaltation pair exists.
 
-**Mars DEBILITATED in Cancer (0°14'):**
-- Deep debilitation
-- Emotional anger, passive-aggressive tendencies
-- Same debilitation as Kamel's Mars — shared emotional action pattern
+~~**Jupiter EXALTED in Cancer (12°47'):**~~ — retracted; Oumkeltoum's Jupiter is Libra 12°35'
+- ~~Same exalted position as Kamel's Jupiter — shared spiritual foundation~~ — no such position
 
-**Neecha Bhanga Raja Yoga:** Mars debilitated + Jupiter exalted = struggles transformed through wisdom
+~~**Mars DEBILITATED in Cancer (0°14'):**~~ — retracted; Oumkeltoum's Mars is Taurus 28°01'
+- ~~Same debilitation as Kamel's Mars — shared emotional action pattern~~ — no such position
+
+~~**Neecha Bhanga Raja Yoga:** Mars debilitated + Jupiter exalted = struggles transformed through wisdom~~ — **RETRACTED: the premise (debilitated Mars + exalted Jupiter) does not exist in either chart.**
 
 ### 3. RAHU/KETU ANALYSIS
 
@@ -722,17 +736,19 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 | Pattern | Oumkeltoum | Family Match |
 |---------|------------|--------------|
-| Hasta Nakshatra | No (Chitra Moon) | Breaks pattern |
-| Virgo Rising | Unknown (no birth time) | — |
-| Debilitated Mars | Yes (0°14' Cancer) | YES — matches Kamel |
-| Exalted Jupiter | Yes (12°47' Cancer) | YES — matches Kamel |
+| Hasta Nakshatra | No (Ardra Moon) | Breaks pattern |
+| Virgo Rising | No — **Libra ASC** 0°29' (noon default) *(V-A said "Unknown")* | — |
+| Debilitated Mars | **No — Taurus 28°01'** | ~~YES — matches Kamel~~ retracted (Kamel's Mars = Aquarius, also not debilitated) |
+| Exalted Jupiter | **No — Libra 12°35'** | ~~YES — matches Kamel~~ retracted (Kamel's Jupiter = Sagittarius own sign) |
 | Saturn Unconventional | Yes (Capricorn — own sign) | Partial |
 
 ---
 
 ## SARA — MASTER CALCULATION
 
-**Birth:** May 24, 2004, 06:30 AM, El Bayadh, Algeria
+> ⚠️ **PENDING TRIAGE (2026-10-06):** Date uncertain (May 24 OR Jun 17, 2004 — positions below reflect May 24; if Jun 17 is true, everything shifts). The natal table below is Version A. Engine rows: ASC **Tau 19°06' Rohini** | Sun **Tau 9°28' Krittika H1** | Moon **Can 4°16' Pushya H3** | Mercury **Ari 15°48' Bharani H9** | Venus **Gem 1°43' Mrigashira H11** | Mars **Gem 16°46' Ardra H11** (NOT Virgo Hasta) | Jupiter **Leo 15°55' PPhalguni H4** | Saturn **Gem 17°28' Ardra H11** | Rahu **Ari 16°15' Bharani H9** / Ketu Lib (NOT Aquarius 23° — "Aquarius/Leo reversed axis" retracted).
+
+**Birth:** May 24, 2004, 06:30 AM *(date uncertain — May 24 OR Jun 17)*, El Bayadh, Algeria
 **Relationship:** Oumkeltoum's sister (NOT Father's daughter)
 **Age (2026):** 22 years old
 
@@ -798,19 +814,21 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 | Planet | Actual House | Joy House | Alignment |
 |--------|-------------|-----------|-----------|
-| Sun | 11th (est.) | 9th | Mismatch |
-| Jupiter | 11th (est.) | 11th | **PERFECT** |
+| Sun | 4th | 9th | Mismatch |
+| Jupiter | 4th | 11th | Mismatch |
 
-**Jupiter in 11th = Jupiter's JOY!** Wisdom through community IS her path.
+**Engine correction (2026-10-06):** Sara's Jupiter is in **Leo 15°55' = 4th house** (Taurus ASC), not 11th — the "PERFECT" joy alignment and "Wisdom through community IS her path" line are retracted (V-A rows above).
 
 ### 8. ANTISCIA
 
+<!-- TRIAGE: Antiscia not engine-computed (2026-10-06); V-A rows below also use wrong Moon (engine: Cancer 4°16', NOT Scorpio 9°). -->
+
 | Planet A | Antiscia Partner | Interpretation |
 |----------|------------------|----------------|
-| Sun Taurus 9° | Moon Scorpio 9° | Identity-emotions aligned |
-| Jupiter Gemini 15° | Venus Sagittarius 15° | Wisdom-love aligned |
+| ~~Sun Taurus 9° \| Moon Scorpio 9°~~ | — | **Retracted — engine Moon = Cancer 4°16'; V-A value** |
+| Jupiter Gemini 15° | Venus Sagittarius 15° | Wisdom-love aligned *(TRIAGE — positions V-A: engine Venus = Gem 1°43', Jupiter = Leo 15°55'; no such pair)* |
 
-**Sara shares BOTH Sun-Moon AND Jupiter-Venus antiscia with Kamel and Father!**
+~~**Sara shares BOTH Sun-Moon AND Jupiter-Venus antiscia with Kamel and Father!**~~ — **retracted (TRIAGE):** antiscia not engine-computed, and the underlying Moon position was wrong.
 
 ### 9. TRIPLICITY LORDS (Earth Rising — Taurus)
 
@@ -831,27 +849,29 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 | Member | Axis | Lesson |
 |--------|------|--------|
 | Father | Leo/Aquarius | Shine for humanity |
-| Zohra | Leo/Aquarius | Shine for humanity |
-| Kheireddine | Libra/Aries | Partnership with independence |
-| Kamel | Virgo/Pisces | Practical spiritual service |
-| Ikram (est.) | Virgo/Pisces | Practical spiritual service |
-| Ghofran | Unknown | Unknown |
-| Oumkeltoum | Unknown | Unknown |
-| Sara | Aquarius/Leo (REVERSED!) | Serve through innovation |
+| Zohra | ~~Leo/Aquarius~~ **Sagittarius/Gemini** (Rahu Sag 25°23') | Shine for humanity |
+| Kheireddine | ~~Libra/Aries~~ **Sagittarius/Gemini** (Rahu Sag 1°20') | Partnership with independence |
+| Kamel | Virgo/Pisces ✓ | Practical spiritual service |
+| Ikram | ~~(est.) Virgo/Pisces~~ **Leo/Aquarius** (Rahu Leo 6°38') | Innovative humanitarian service |
+| Ghofran | ~~Unknown~~ **Pisces/Virgo** (Rahu Pis 12°22') | Mirrors Kamel's axis (opposite polarity) |
+| Oumkeltoum | ~~Unknown~~ **Libra/Aries** (Rahu Lib 25°54') | Mirrors Sara's axis |
+| Sara | ~~Aquarius/Leo (REVERSED!)~~ **Aries/Libra** (Rahu Ari 16°15') | Serve through innovation |
 
 ### Planetary Joy
 
 | Member | Sun's Joy (9th)? | Interpretation |
 |--------|------------------|----------------|
-| Kamel | YES | Teaching IS identity |
-| Father | YES | Teaching IS identity |
-| Kheireddine | No (1st) | Self-expression IS identity |
-| Sara | No (11th) | Community IS identity |
-| Zohra | CLOSE (10th) | Career IS identity |
+| Kamel | YES (9th) | Teaching IS identity |
+| Father | ~~YES~~ **No (10th)** | Work/standing IS identity *(retracted — 10th house, not 9th)* |
+| Kheireddine | No (7th) *(corrected from "1st"; engine: Sun Virgo from Pisces ASC = 7th)* | Partnerships mirror identity |
+| Sara | No (1st) *(corrected from "11th")* | Self IS identity |
+| Zohra | No (11th) *(corrected from "CLOSE 10th")* | Community/contributions identity |
 
-**Pattern:** Father and Kamel share Sun's Joy in 9th — DIRECT INHERITANCE
+**Pattern:** ~~Father and Kamel share Sun's Joy in 9th — DIRECT INHERITANCE~~ **RETRACTED: Father's Sun is 10th house Revati; Kamel's is 9th house Purva Bhadra — no shared joy, no shared nakshatra.**
 
 ### Antiscia
+
+<!-- TRIAGE: Antiscia are NOT engine-computed (2026-10-06). Table below = Version A, based on wrong positions (e.g. Sara's engine Moon is Cancer, not Scorpio). Do not cite as verified. -->
 
 | Member | Sun-Moon? | Jupiter-Venus? |
 |--------|-----------|----------------|
@@ -861,9 +881,11 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 | Kheireddine | YES | Unknown |
 | Zohra | Unknown | YES |
 
-**Pattern:** Kamel, Father, Sara share BOTH antiscia — KARMIC connection (not biological)
+**Pattern:** ~~Kamel, Father, Sara share BOTH antiscia — KARMIC connection (not biological)~~ **TRIAGE — not engine-verified (see note above).**
 
 ### Fixed Stars — Regulus
+
+<!-- TRIAGE: Fixed-star, Egyptian-terms and outer-planet sections below are NOT engine-computed (2026-10-06) and use Version-A positions — treat as unverified. -->
 
 | Member | Regulus Connection | Interpretation |
 |--------|-------------------|----------------|
@@ -901,24 +923,24 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 ### The Two Families, One Mission
 
 **OLD FAMILY (Father + Zohra):**
-- Father + Zohra: Both Leo/Aquarius axis — shine for humanity
-- Their children: Kheireddine (Libra/Aries), Kamel (Virgo/Pisces), Ikram (Virgo/Pisces)
+- ~~Father + Zohra: Both Leo/Aquarius axis~~ — Father's Rahu = Leo, Zohra's = Sagittarius; not a shared axis
+- Their children: ~~Kheireddine (Libra/Aries)~~ **Kheireddine (Sagittarius/Gemini)**, Kamel (Virgo/Pisces), Ikram (**Leo/Aquarius**)
 - Mission: Create vision (parents) → Protect it (Kheireddine) → Build it (Kamel, Ikram)
 
 **NEW FAMILY (Father + Oumkeltoum):**
-- Oumkeltoum: Neecha Bhanga Raja Yoga — struggles transformed through wisdom
+- ~~Oumkeltoum: Neecha Bhanga Raja Yoga — struggles transformed through wisdom~~ — **retracted** (Mars Taurus, Jupiter Libra — no debilitation/exaltation)
 - Ghofran: Bridge between old and new family
-- Sara: Aquarius/Leo REVERSED — independent karmic line
-- Mission: Transform struggles (Oumkeltoum) → Bridge (Ghofran) → Innovate (Sara)
+- ~~Sara: Aquarius/Leo REVERSED~~ — Sara's Rahu = **Aries 16°15'** / Ketu Libra
+- Mission: ~~Transform struggles (Oumkeltoum)~~ → Bridge (Ghofran) → Innovate (Sara)
 
 ### The Complete Family Mission
 
-1. **Parents CREATE the vision** (Leo/Aquarius)
-2. **Eldest son PROTECTS it** (Libra/Aries)
-3. **Younger biological children BUILD it** (Virgo/Pisces)
-4. **Step-mother TRANSFORMS it** (Neecha Bhanga Raja Yoga)
-5. **Bridge child CONNECTS it** (Ghofran)
-6. **Independent spirit INNOVATES it** (Aquarius/Leo reversed)
+1. **Parents CREATE the vision** (~~Leo/Aquarius~~ Rahu axes: Father Leo / Zohra Sagittarius)
+2. **Eldest son PROTECTS it** (~~Libra/Aries~~ Sagittarius/Gemini)
+3. **Younger biological children BUILD it** (Virgo/Pisces — Kamel; Leo/Aquarius — Ikram)
+4. ~~**Step-mother TRANSFORMS it** (Neecha Bhanga Raja Yoga)~~ — retracted
+5. **Bridge child CONNECTS it** (Ghofran — Pisces/Virgo)
+6. **Independent spirit INNOVATES it** (~~Aquarius/Leo reversed~~ Aries/Libra)
 
 ### The Family's Quranic Blueprint
 
@@ -936,6 +958,8 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 ---
 
 ## PRACTICAL TIMELINE — FAMILY EVENTS (2026-2030)
+
+> ⚠️ **TRIAGE (2026-10-06):** Only Kamel's rows are engine-verified (Version B). The other members' profection houses/time lords below are Version A (built on the wrong ascendants/positions) and are pending re-derivation. The 2028 "double Ketu" framing anywhere below is disproven (Ketu MD = 2084).
 
 ### 2026 — The Year of Mars Activation
 
@@ -963,6 +987,6 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ---
 
-*Last Updated: July 27, 2026*
+*Last Updated: 2026-10-06*
 *Total Members Analyzed: 8*
-*Status: All techniques applied to all members with available data*
+*Status: Kamel tables corrected per engine; other members' tables marked Version A / pending re-derivation (see section notes)*

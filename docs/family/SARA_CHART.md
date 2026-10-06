@@ -13,7 +13,7 @@
 |-------|-------|
 | **Name** | Sara Djerjour (سارة جرجور) |
 | **Relation** | Oumkeltoum's sister (NOT Father's daughter) |
-| **Date of Birth** | **May 24, 2004** (CONFIRMED) |
+| **Date of Birth** | **May 24, 2004** (assumed; Jun 17, 2004 also possible — see Birth Data Quality) |
 | **Time of Birth** | 06:30 AM (confirmed) |
 | **Place of Birth** | El Bayadh, Algeria |
 | **Age Difference** | ~8 years younger than Kamel (1996) |
@@ -23,6 +23,10 @@
 ---
 
 ## VERSION A: May 24, 2004
+
+> **Note:** All positions in this section assume the **May 24, 2004** date (06:30 AM). If Jun 17 proves true, see Version B below.
+
+<!-- TRIAGE: engine truth table (family.json, sweph + Lahiri) disagrees with several Version A rows below — Moon (engine: Cancer 4°16' Pushya), Mars (Gemini 16°46' Ardra), Jupiter (Leo 15°33'), Saturn (Gemini 17°17' Ardra), Rahu/Ketu (Aries/Libra 16°09'). Left unchanged pending scope decision; do not treat this table as engine-verified. -->
 
 ### Planetary Positions (Sidereal - Lahiri)
 

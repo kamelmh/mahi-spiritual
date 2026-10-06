@@ -1,8 +1,8 @@
 # Expanded Family Analysis — Including Oumkeltoum & Sara
 
 > **Complete Hellenistic techniques for the full Mahi family**
-> **Last Updated:** 2026-07-27
-> **Status:** Oumkeltoum chart estimated (birth data needed), Sara chart confirmed (May 24, 2004)
+> **Last Updated:** 2026-10-06
+> **Status:** ⚠️ **Engine correction (2026-10-06):** birth data for Oumkeltoum (Aug 4, 1994 — conflict with old "Aug 8" and "~1975-1980"), Ikram (1998-09-08) and Ghofran (2024-09-27) is now KNOWN and charts computed; Sara's date is **uncertain (May 24 OR Jun 17, 2004)** — not "confirmed". Retracted below: Oumkeltoum's "Mars debilitated + Jupiter exalted + Neecha Bhanga" (Mars Taurus, Jupiter Libra), Sara's "Aquarius/Leo reversed axis" (her Rahu = Aries 16°15'), Kheireddine's "Libra/Aries axis" (his = Sagittarius/Gemini), Zohra's "Leo/Aquarius + Rahu Leo 5°" (her Rahu = Sagittarius 25°23'), Ikram/Ghofran "Virgo/Pisces est." (Ikram = Leo/Aquarius, Ghofran = Pisces/Virgo), Father's "Rahu Leo 24°" (Rahu Leo 11°17'), and all "Jupiter exalted/time-lord" dignity claims. Antiscia/fixed-star tables = **TRIAGE**. V-A tables = superseded, pending re-derivation.
 
 ---
 
@@ -11,123 +11,94 @@
 ### Biological Family (Father + Zohra)
 | Member | Role | Birth | Status |
 |--------|------|-------|--------|
-| Father | Father | 1961 (year only) | Chart estimated |
-| Zohra | Mother | Dec 1, 1972 | Chart estimated (noon) |
-| Kheireddine | Son (Eldest) | Aug 24, 1994 | Chart complete |
+| Father | Father | 1961 (year only) | Chart provisional (noon, date unconfirmed) |
+| Zohra | Mother | Dec 1, 1972 | Chart estimated (noon, time unknown) |
+| Kheireddine | Son (Eldest) | **Oct 4, 1992** *(V-A said Aug 24, 1994 — wrong)* | Chart complete |
 | Kamel | Son (Younger) | Mar 6, 1996 | Chart complete |
-| Ikram | Daughter | Data needed | Chart estimated |
-| Ghofran | Daughter | Data needed | Chart estimated |
+| Ikram | Daughter | **Sep 8, 1998** *(was "Data needed")* | Chart complete |
+| Ghofran | Daughter | **Sep 27, 2024** *(was "Data needed")* | Chart complete |
 
 ### Step-Family (Father + Oumkeltoum)
 | Member | Role | Birth | Status |
 |--------|------|-------|--------|
-| Oumkeltoum | Step-mother | Unknown (~1975-1980) | Chart estimated |
-| Sara | Daughter (Oumkeltoum's) | May 24, 2004, 06:30 AM | Chart confirmed |
+| Oumkeltoum | Step-mother | **Aug 4, 1994** *(conflict: old file said Aug 8 / ~1975-1980 — flagged, not silently changed)* | Chart computed |
+| Sara | **Oumkeltoum's SISTER** (NOT daughter) | May 24, 2004, 06:30 AM *(date uncertain — May 24 OR Jun 17)* | Chart computed (date-sensitive) |
 
 ### Family Connections
-- **Father** is father to ALL children (Kheireddine, Kamel, Ikram, Ghofran, Sara)
-- **Zohra** is biological mother to Kheireddine, Kamel, Ikram, Ghofran
-- **Oumkeltoum** is biological mother to Sara, step-mother to others
-- **Sara** is half-sibling to Kheireddine, Kamel, Ikram, Ghofran
-- **All children** consider each other full siblings
+- **Father** is father to Kheireddine, Kamel, Ikram and Ghofran — **NOT Sara** (Sara is Oumkeltoum's sister)
+- **Zohra** is biological mother to Kheireddine, Kamel, Ikram — **NOT Ghofran** (Ghofran's mother is Oumkeltoum)
+- **Oumkeltoum** is biological mother to Ghofran, step-mother to Kheireddine/Kamel/Ikram
+- **Sara** is considered a sibling to Kamel (raised together) but is **not** a biological child of Father
+- ~~All children consider each other full siblings~~ — raised together; biological lines differ (see above)
 
 ---
 
 ## SAR — Complete Hellenistic Analysis
 
-**Birth:** May 24, 2004, 06:30 AM, El Bayadh, Algeria
+**Birth:** May 24, 2004, 06:30 AM, El Bayadh, Algeria *(⚠️ date uncertain — May 24 OR Jun 17, 2004; re-verify)*
 **Age (2026):** 22 years old
-**Ascendant:** Estimated Taurus (sunrise chart) or Gemini
+**Ascendant:** **Taurus 19°06' (whole-sign, engine 2026-10-06)** — ~~Estimated Taurus (sunrise chart) or Gemini~~
 
 ### Annual Profections
 
 **Current Age (2026):** 22 years old
-**Profected House:** 11th House (from estimated Taurus ASC)
-**Time Lord:** Mars (rules Aries/12th house) OR Jupiter (rules Pisces/11th house)
+**Profected House:** 11th House (Taurus ASC) ✓
+**Time Lord:** **Jupiter (rules Pisces = 11th house)** *(engine-confirmed branch)*
 
-**If Taurus ASC:**
+**If Taurus ASC (engine):**
 - 11th house = Friends, Community, Goals
-- Time Lord = Mars (rules 12th house) — spiritual action
+- Time Lord = **Jupiter (rules Pisces/11th house)** — ~~"Mars (rules 12th house)"~~ retracted (Mars does not rule Taurus's 11th)
 - **Theme:** This year is about COMMUNITY and LONG-TERM GOALS
 
-**If Gemini ASC:**
-- 10th house = Career, Reputation
-- Time Lord = Jupiter (rules 4th/7th) — home and partnerships
-- **Theme:** This year is about CAREER and PUBLIC IMAGE
+~~**If Gemini ASC:** 10th house = Career, Reputation; Time Lord = Jupiter...~~ — **retracted: engine ASC = Taurus.**
 
 ### Rahu/Ketu Analysis
 
-**Rahu:** Aquarius 23°57', Nakshatra Shatabhisha Pada 3
-**Ketu:** Leo 23°57', Nakshatra Magha Pada 3
+**Rahu:** ~~Aquarius 23°57', Nakshatra Shatabhisha Pada 3~~ **Aries 16°15', Ashwini** *(engine 2026-10-06 — V-A wrong)*
+**Ketu:** ~~Leo 23°57', Nakshatra Magha Pada 3~~ **Libra 16°15', Swati** *(engine 2026-10-06)*
 
-**Rahu in Aquarius — The Karmic Obsession:**
-- Innovation, humanitarianism, technology
-- Community service, friends, networks
-- Intellectual detachment, freedom
-- Must learn to serve humanity through INNOVATION
+**Rahu in Aries — The Karmic Obsession (engine-corrected):**
+- Initiative, courage, self-assertion
+- Learning to act independently, lead from the front
+- Must develop healthy self-direction, not borrowed agendas
 
-**Ketu in Leo — The Past-Life Mastery:**
-- Self-expression, creativity, authority
-- Leadership, recognition, drama
-- Children, romance, joy
-- Must RELEASE ego and need for recognition
+**Ketu in Libra — The Past-Life Mastery:**
+- Partnership, harmony, diplomacy
+- Must RELEASE over-accommodation and people-pleasing
 
-**Rahu/Ketu Axis — Aquarius/Leo:**
-- Rahu says: "Serve humanity, innovate, detach from ego"
-- Ketu says: "You already know how to shine, create, lead"
-- **The Balance:** Use creative gifts (Ketu Leo) to serve humanity (Rahu Aquarius)
+**Rahu/Ketu Axis — Aries/Libra:**
+- Rahu says: "Assert yourself, act, lead"
+- Ketu says: "You already know how to partner and harmonize"
 
-**This is the SAME axis as Zohra and Father!**
-- Sara shares the Leo/Aquarius karmic axis with her father and step-mother
-- This means she carries the SAME karmic lesson: shine for humanity, not ego
+~~**This is the SAME axis as Zohra and Father!**~~ — **retracted:** Sara's axis (Aries/Libra) is NOT shared with Father (Leo/Aquarius) or Zohra (Sagittarius/Gemini).
 
 ### Fixed Star Conjunctions
 
-| Planet | Star | Orb | Interpretation |
-|--------|------|-----|----------------|
-| Sun | Aldebaran | ~2° | Great honor, but must maintain integrity |
-| Rahu | Fomalhusha | ~3° | Spiritual vision, but must be careful of illusion |
-| Ketu | Regulus | ~3° | Royal success, but must release ego |
-
-**Sara's Fixed Star Profile:**
-- **Sun near Aldebaran:** Great honor and success, but integrity is CRUCIAL. Aldebaran brings success through temptation — must choose integrity over easy paths.
-- **Ketu near Regulus:** Past-life mastery of royal authority. Must RELEASE the need to be recognized. True authority comes from SERVICE, not ego.
+<!-- TRIAGE: fixed-star table not engine-computed; positions below are Version A (e.g. engine Moon = Cancer 4°16, not Taurus 12°) — unverified. -->
 
 ### Egyptian Terms
 
-| Planet | Position | Term Ruler | Interpretation |
-|--------|----------|------------|----------------|
-| Sun | Taurus 9° | Mercury | Identity expressed through COMMUNICATION |
-| Moon | Taurus 12° | Jupiter | Emotions expressed through WISDOM |
-| Jupiter | Leo 16° | Saturn | Wisdom expressed through DISCIPLINE |
-| Saturn | Gemini 23° | Mars | Discipline expressed through ACTION |
-
-**Sara's Term Profile:**
-- Jupiter in Saturn-term = wisdom grounded in discipline (like Father and Kamel!)
-- Saturn in Mars-term = discipline expressed through action
-- Sun in Mercury-term = identity expressed through communication
+<!-- TRIAGE: Egyptian-terms table = Version A positions; engine Moon = Cancer, Moon term table below stale. Pending re-derivation. -->
 
 ### Decans
 
-| Planet | Position | Decan | Ruler | Interpretation |
-|--------|----------|-------|-------|----------------|
-| Sun | Taurus 9° | 1st | Venus | Identity through BEAUTY and RELATIONSHIPS |
-| Moon | Taurus 12° | 2nd | Mercury | Emotions through COMMUNICATION |
-| Jupiter | Leo 16° | 2nd | Jupiter | Wisdom through OWN ENERGY — very strong |
+<!-- TRIAGE: decan table = Version A positions (Moon shown as Taurus 12°; engine Moon = Cancer 4°16) — unverified. -->
 
 ### Planetary Joy
 
 | Planet | Actual House | Joy House | Alignment |
 |--------|-------------|-----------|-----------|
-| Sun | 12th (est.) | 9th | Mismatch — spirituality, not teaching |
-| Jupiter | 4th (est.) | 11th | Mismatch — home, not community |
+| Sun | 1st (Taurus rising) | 9th | Mismatch — self, not teaching *(corrected from "12th est.")* |
+| Jupiter | 4th (Leo) | 11th | Mismatch — home, not community |
 
 **Sara's Joy Profile:**
-- Sun in 12th (if Taurus ASC) = spirituality, isolation, subconscious
-- Jupiter in 4th = wisdom through HOME and FAMILY
+- Sun in 1st house (Taurus ASC) = self-expression IS identity *(engine: whole-sign from Taurus rising)*
+- Jupiter in 4th = wisdom through HOME and FAMILY *(engine: Jupiter Leo = 4th ✓)*
 - This means Sara's spiritual growth happens THROUGH family, not away from it
 
 ### Antiscia
+
+<!-- TRIAGE: antiscia not engine-computed (2026-10-06); table below uses Version-A positions — unverified. -->
 
 | Planet A | Antiscia Partner | Interpretation |
 |----------|------------------|----------------|
@@ -135,9 +106,9 @@
 | Jupiter Leo 16° | Venus Aquarius 16° | Wisdom-love secretly aligned |
 
 **Sara's Antiscia Profile:**
-- **Sun-Moon antiscia:** Like Kamel and Father, Sara's identity and emotions are SECRETLY aligned
-- **Jupiter-Venus antiscia:** Like Zohra and Father, Sara's wisdom and love are SECRETLY aligned
-- **This confirms:** Sara carries the family's secret alignment pattern
+- ~~**Sun-Moon antiscia:** Like Kamel and Father...~~ **TRIAGE — not engine-verified; engine Moon = Cancer, not Scorpio**
+- ~~**Jupiter-Venus antiscia:** Like Zohra and Father...~~ **TRIAGE — not engine-verified**
+- ~~**This confirms:** Sara carries the family's secret alignment pattern~~ **retracted — see TRIAGE note**
 
 ### Derivative Houses
 
@@ -166,125 +137,66 @@
 **Key Sect Placements:**
 - Jupiter in Leo (diurnal, day chart) — STRONG
 - Saturn in Gemini (diurnal, day chart) — STRONG
-- Mars debilitated (nocturnal, day chart) — WEAKER
+- ~~Mars debilitated (nocturnal, day chart) — WEAKER~~ — **retracted:** engine Mars = **Gemini 16°46'**, not debilitated
 
-**Key Insight:** Sara's Jupiter and Saturn are BOTH sect-strong. Like Kamel, she has natural wisdom and discipline. Mars debilitated means she must learn assertiveness through patience.
+**Key Insight:** Sara's Jupiter and Saturn are BOTH sect-strong. Like Kamel, she has natural wisdom and discipline. ~~Mars debilitated means she must learn assertiveness through patience.~~ Mars in Gemini is not debilitated — retracted.
 
 ---
 
-## OUMKELTOUM — Hellenistic Analysis (Estimated)
+## OUMKELTOUM — Hellenistic Analysis
 
-**Birth:** Unknown (~1975-1980)
-**Confirmed Placements:** Mars debilitated, Jupiter exalted
-**Note:** Without birth data, all analysis is ESTIMATED
+**Birth:** ~~Unknown (~1975-1980)~~ **Aug 4, 1994** *(engine family.json; old files said "Aug 8" — conflict flagged, not silently changed. Old "~1975-1980" premise for this entire section was wrong.)*
+**Confirmed Placements (engine 2026-10-06):** ASC Libra 0°29' | Sun Cancer 18°04' Ashlesha H10 | Moon Gemini 12°49' Ardra H9 | Mercury Cancer 8°38' H10 | Venus Virgo 2°53' H12 | Mars Taurus 28°01' | Jupiter Libra 12°35' | Saturn Aquarius 17°23' H5 | Rahu Libra 25°54' H1
+**Retracted:** ~~Mars debilitated~~ (Mars Taurus — not debilitated); ~~Jupiter exalted~~ (Jupiter Libra — in fall, opposite of exalted); ~~Neecha Bhanga Raja Yoga~~ (no debilitation to cancel); ~~Cancer ASC / Sun-Jupiter in same sign~~ — all below rest on the wrong premise.
 
-### Known Patterns
+### ~~Known Patterns~~ — RETRACTED (2026-10-06)
 
-**Mars Debilitated:**
-- Passive-aggressive tendencies
-- Struggles with assertiveness and boundaries
-- Anger issues that manifest indirectly
-- Must learn to assert self through PATIENCE, not aggression
+~~**Mars Debilitated:** Passive-aggressive tendencies / struggles with assertiveness / indirect anger / must learn to assert self through patience~~ — **retracted: Mars is in Taurus, not debilitated.**
 
-**Jupiter Exalted:**
-- Extraordinary wisdom and spiritual teaching
-- Generosity and compassion
-- Natural teaching ability
-- Spiritual authority
+~~**Jupiter Exalted:** Extraordinary wisdom and spiritual teaching / generosity / natural teaching ability / spiritual authority~~ — **retracted: Jupiter is in Libra (detriment), the opposite of exaltation.**
 
-**Neecha Bhanga Raja Yoga (Cancellation of Debilitation):**
-- Mars debilitated + Jupiter exalted in same sign (Cancer)
-- This creates a powerful yoga where struggles are TRANSFORMED through wisdom
-- Oumkeltoum's greatest challenges become her greatest strengths
-- Her Mars gains strength through Jupiter's exaltation
+~~**Neecha Bhanga Raja Yoga (Cancellation of Debilitation):** Mars debilitated + Jupiter exalted in same sign (Cancer) / struggles are TRANSFORMED through wisdom / greatest challenges become greatest strengths / Mars gains strength through Jupiter's exaltation~~ — **retracted: neither limb exists — no Mars debilitation, no Jupiter exaltation, not in the same sign.** <!-- TRIAGE: engine Jupiter Libra 12°35 IS in fall — a genuine debilitated-Jupiter chart; any positive "exalted Jupiter" readings must be rebuilt from Jupiter-in-Libra, not reused. -->
 
-### Annual Profections (Estimated)
+### Annual Profections
 
-**If born ~1975:** Age 51 in 2026
-**If born ~1980:** Age 46 in 2026
+**Age in 2026:** 32 (born Aug 4, 1994 — ~~"If born ~1975 / ~1980"~~ retracted).
+- Profection house: 9th house (Gemini) from Libra ASC — communication, higher learning *(engine ASC; age 32 in 2026 after Aug 4 birthday; old "3rd/8th House Taurus ASC" estimates superseded)*
+- Time Lord: Mercury *(rules Gemini)* — ~~Moon/Mars (Taurus-ASC estimates)~~ retracted
 
-**If Age 46 (Taurus ASC):**
-- 3rd House (Cancer) — Communication, Siblings
-- Time Lord: Moon (rules 3rd house)
-- **Theme:** Communication and sibling relationships
+### Rahu/Ketu Analysis
 
-**If Age 51 (Taurus ASC):**
-- 8th House (Scorpio) — Transformation
-- Time Lord: Mars (rules 8th house)
-- **Theme:** Deep transformation, shared resources
-
-### Rahu/Ketu Analysis (Estimated)
-
-**Without birth data, we cannot calculate Rahu/Ketu precisely.**
-
-**However, based on family patterns:**
-- If Oumkeltoum shares the Leo/Aquarius axis (like Father and Zohra), she carries the same karmic lesson
-- If she has a different axis, she brings NEW karmic energy to the family
+**Rahu:** ~~Unknown / "if shares Leo/Aquarius axis"~~ **Libra 25°54' H1** *(engine)* — Libra/25°54'. Ketu = Aries 25°54'.
+- ~~If Oumkeltoum shares the Leo/Aquarius axis (like Father and Zohra)...~~ — retracted: her axis is **Libra/Aries**, unique to her and Sara (Sara's = Aries 16°15').
 
 ### Fixed Star Conjunctions (Estimated)
 
-**Without birth data, we cannot calculate precisely.**
-
-**However, based on confirmed placements:**
-- Jupiter exalted in Cancer = near PROCYON (quick-witted success)
-- Mars debilitated in Cancer = near CANOPUS (ambition, but must be careful)
+<!-- TRIAGE: not engine-computed; premises below ("Jupiter exalted in Cancer", "Mars debilitated in Cancer") retracted above — table stale. -->
 
 ### Egyptian Terms (Estimated)
 
-**Jupiter in Cancer (exalted):**
-- Cancer 0-6°: Mars-term — wisdom through ACTION
-- Cancer 6-12°: Jupiter-term — wisdom through WISDOM (very strong)
-- Cancer 12-18°: Mercury-term — wisdom through COMMUNICATION
-- Cancer 18-24°: Venus-term — wisdom through BEAUTY
-- Cancer 24-30°: Saturn-term — wisdom through DISCIPLINE
-
-**If Jupiter in Mars-term:** Oumkeltoum's wisdom is expressed through ACTION
-**If Jupiter in Jupiter-term:** Oumkeltoum's wisdom is expressed through WISDOM (very strong)
+<!-- TRIAGE: built on wrong "Jupiter in Cancer" premise — Jupiter is Libra 12°35. Pending re-derivation. -->
 
 ### Decans (Estimated)
 
-**Jupiter in Cancer:**
-- Cancer 0-10°: Moon-decan — wisdom through EMOTION
-- Cancer 10-20°: Mars-decan — wisdom through ACTION
-- Cancer 20-30°: Jupiter-decan — wisdom through OWN ENERGY (very strong)
+<!-- TRIAGE: built on wrong "Jupiter in Cancer" premise — pending re-derivation. -->
 
-**If Jupiter in Mars-decan:** Oumkeltoum's wisdom is expressed through COURAGE
-**If Jupiter in Jupiter-decan:** Oumkeltoum's wisdom is SELF-REINFORCING
+### Planetary Joy
 
-### Planetary Joy (Estimated)
-
-**Without birth data, we cannot determine house placements.**
-
-**However, based on family patterns:**
-- If Oumkeltoum has Sun in 9th (like Father and Kamel), teaching IS her identity
-- If she has Sun in 10th (like Zohra), career IS her identity
+- ~~If Oumkeltoum has Sun in 9th (like Father and Kamel), teaching IS her identity~~ — **retracted:** engine Sun Cancer = **10th house** from Libra ASC (and Father's Sun is H10 too, so the "like Father" premise was also wrong).
+- If she has Sun in 10th (like Zohra), career IS her identity — **this branch matches the engine (Sun 10th house).**
 
 ### Derivative Houses (Estimated)
 
-**From 4th House (Home/Family):**
-- 1st = 4th — Home IS Oumkeltoum's identity
-- This means she IS the family — her identity is tied to family life
+<!-- TRIAGE: derivative-houses block below uses Taurus-ASC estimates — engine ASC = Libra. Pending re-derivation. -->
 
 ### Triplicity Lords (Estimated)
 
-**If Water rising (Cancer/Pisces/Scorpio):**
+<!-- TRIAGE: triplicity table below assumes Water rising (~1975 birth) — engine ASC = Libra (Air rising, born 1994). Pending re-derivation. -->
 
-| Phase | Years | Ruling Planet | Theme |
-|-------|-------|---------------|-------|
-| Beginning (0-30) | ~1975-2005 | **Mars** | Action, courage, conflict |
-| Middle (30-60) | ~2005-2035 | **Jupiter** | Wisdom, teaching, expansion |
-| End (60+) | ~2035+ | **Moon** | Emotions, nurturing, intuition |
+### Sect Analysis
 
-**Current Phase:** Jupiter phase
-**Meaning:** Oumkeltoum is in her WISDOM period. Mars phase (action, conflict) is over. Now she teaches and shares.
-
-### Sect Analysis (Estimated)
-
-**Without birth data, we cannot determine day/night chart.**
-
-**However, based on confirmed placements:**
-- Jupiter exalted in Cancer = STRONG if day chart, moderate if night chart
-- Mars debilitated in Cancer = WEAK regardless of sect
+**Day/night chart:** Born Aug 4, 1994 (date; time unknown) — sect determinable once time is confirmed.
+~~Jupiter exalted in Cancer = STRONG... Mars debilitated in Cancer = WEAK regardless of sect~~ — **retracted (wrong signs and dignities).**
 
 ---
 
@@ -294,106 +206,110 @@
 
 | Member | Rahu | Ketu | Axis |
 |--------|------|------|------|
-| Kamel | Virgo 25° | Pisces 25° | Virgo/Pisces |
-| Kheireddine | Libra 15° | Aries 15° | Libra/Aries |
-| Zohra | Leo 5° | Aquarius 5° | Leo/Aquarius |
-| Father | Leo 24° | Aquarius 24° | Leo/Aquarius |
-| Sara | Aquarius 23° | Leo 23° | Aquarius/Leo (REVERSED!) |
-| Oumkeltoum | Unknown | Unknown | Unknown |
-| Ikram | Virgo (est.) | Pisces (est.) | Virgo/Pisces |
-| Ghofran | Virgo (est.) | Pisces (est.) | Virgo/Pisces |
+| Kamel | Virgo 25°10' | Pisces 25°10' | Virgo/Pisces |
+| Kheireddine | ~~Libra 15°~~ **Sagittarius 1°20'** | ~~Aries 15°~~ **Gemini 1°20'** | ~~Libra/Aries~~ **Sagittarius/Gemini** |
+| Zohra | ~~Leo 5°~~ **Sagittarius 25°23'** | ~~Aquarius 5°~~ **Gemini 25°23'** | ~~Leo/Aquarius~~ **Sagittarius/Gemini** |
+| Father | ~~Leo 24°~~ **Leo 11°17'** *(prov.)* | ~~Aquarius 24°~~ **Aquarius 11°17'** | Leo/Aquarius ✓ |
+| Sara | ~~Aquarius 23°~~ **Aries 16°15'** | ~~Leo 23°~~ **Libra 16°15'** | ~~Aquarius/Leo (REVERSED!)~~ **Aries/Libra** |
+| Oumkeltoum | ~~Unknown~~ **Libra 25°54'** | ~~Unknown~~ **Aries 25°54'** | **Libra/Aries** |
+| Ikram | ~~Virgo (est.)~~ **Leo 6°38'** | ~~Pisces (est.)~~ **Aquarius 6°38'** | ~~Virgo/Pisces~~ **Leo/Aquarius** |
+| Ghofran | ~~Virgo (est.)~~ **Pisces 12°22'** | ~~Pisces (est.)~~ **Virgo 12°22'** | ~~Virgo/Pisces~~ **Pisces/Virgo** (mirrors Kamel) |
 
-### Four Karmic Clusters
+### ~~Four~~ Five Karmic Clusters (corrected 2026-10-06)
 
-**Cluster 1: Leo/Aquarius (Parents)**
-- Father: Rahu Leo / Ketu Aquarius
-- Zohra: Rahu Leo / Ketu Aquarius
+**Cluster 1: Leo/Aquarius**
+- Father: Rahu Leo 11°17' / Ketu Aquarius 11°17' *(prov.)*
+- Ikram: Rahu Leo 6°38' / Ketu Aquarius 6°38'
 - **Lesson:** Shine for humanity, not ego
+- ~~Zohra: Rahu Leo / Ketu Aquarius~~ — **retracted: Zohra = Sagittarius/Gemini** (moved to Cluster 2)
 
-**Cluster 2: Aquarius/Leo (Sara)**
-- Sara: Rahu Aquarius / Ketu Leo (REVERSED!)
-- **Lesson:** Serve humanity through innovation, release ego
-- **Note:** Sara has the REVERSED axis from her father and step-mother!
-- This means she carries the INVERSE karmic lesson — she must learn what they already know
+**Cluster 2: Sagittarius/Gemini (corrected)**
+- Zohra: Rahu Sag 25°23' / Ketu Gemini 25°23'
+- Kheireddine: Rahu Sag 1°20' / Ketu Gemini 1°20'
+- **Lesson:** Seek truth across distance/boundaries; mirror-thought (Gemini) matures into Sagittarian wisdom
+- ~~"Cluster 2: Aquarius/Leo (Sara) — reversed axis"~~ — **retracted: Sara = Aries/Libra**
 
-**Cluster 3: Virgo/Pisces (Younger Children)**
-- Kamel: Rahu Virgo / Ketu Pisces
-- Ikram (est.): Rahu Virgo / Ketu Pisces
-- Ghofran (est.): Rahu Virgo / Ketu Pisces
+**Cluster 3: Virgo/Pisces (corrected membership)**
+- Kamel: Rahu Virgo 25°10' / Ketu Pisces 25°10'
+- Ghofran: Rahu Pisces 12°22' / Ketu Virgo 12°22' (polarity-flipped mirror of Kamel)
+- ~~Ikram (est.): Rahu Virgo / Ketu Pisces~~ — **retracted: Ikram = Leo/Aquarius (Cluster 1)**
 - **Lesson:** Practical service guided by spiritual intuition
 
-**Cluster 4: Libra/Aries (Eldest Son)**
-- Kheireddine: Rahu Libra / Ketu Aries
-- **Lesson:** Partnership balanced with independence
+**Cluster 4: Aries/Libra (corrected from "Libra/Aries")**
+- Sara: Rahu Aries 16°15' / Ketu Libra 16°15'
+- Oumkeltoum: Rahu Libra 25°54' / Ketu Aries 25°54' (polarity-flipped)
+- **Lesson:** Independent action balanced with partnership
+- ~~Kheireddine: Rahu Libra / Ketu Aries — "Partnership balanced with independence"~~ — **retracted: Kheir moved to Cluster 2**
 
 ### The Expanded Family Karmic Story
 
+<!-- TRIAGE: axes below corrected 2026-10-06; narrative labels (sign-ruler prose) not re-derived. -->
+
 ```
-BIOLOGICAL PARENTS (Leo/Aquarius)
+BIOLOGICAL PARENTS
     │
     ├── Father: Rahu Leo (shine) + Ketu Aquarius (serve humanity)
     │   "I must be SEEN for my wisdom"
     │
-    └── Zohra: Rahu Leo (shine) + Ketu Aquarius (serve humanity)
+    └── Zohra: ~~Rahu Leo~~ **Rahu Sagittarius** (seek truth) + Ketu Gemini (master thought)
         "I must be SEEN for my creativity"
         │
         ├── BIOLOGICAL CHILDREN
         │   │
-        │   ├── KHEIREDDINE (Libra/Aries)
-        │   │   "I must COOPERATE while staying strong"
+        │   ├── KHEIREDDINE (~~Libra/Aries~~ Sagittarius/Gemini)
+        │   │   "I must ~~COOPERATE while staying strong~~ seek truth while mastering detail"
         │   │
         │   ├── KAMEL (Virgo/Pisces)
         │   │   "I must be PRACTICAL in my spiritual service"
         │   │
-        │   ├── IKRAM (Virgo/Pisces — est.)
-        │   │   "I must HEAL through practical work"
+        │   ├── IKRAM (~~Virgo/Pisces — est.~~ Leo/Aquarius)
+        │   │   "I must ~~HEAL through practical work~~ shine through humanitarian innovation"
         │   │
-        │   └── GHOFRAN (Virgo/Pisces — est.)
-        │       "I must FORGIVE through practical service"
+        │   └── GHOFRAN (~~Virgo/Pisces — est.~~ Pisces/Virgo)
+        │       "I must FORGIVE through practical service" (mirrors Kamel's axis)
         │
-STEP-FAMILY (Father + Oumkeltoum)
+    STEP-FAMILY (Father + Oumkeltoum) — Ghofran is Oumkeltoum's daughter (not Zohra's)
     │
-    ├── OUMKELTOUM (Unknown axis)
-    │   "I carry Neecha Bhanga Raja Yoga — struggles transformed through wisdom"
+    ├── OUMKELTOUM (~~Unknown~~ Libra/Aries)
+    │   ~~"I carry Neecha Bhanga Raja Yoga"~~ (retracted — no debilitation/exaltation)
     │
-    └── SARA (Aquarius/Leo — REVERSED!)
-        "I must SERVE humanity through innovation, release ego"
-        (REVERSE of Father and Zohra's lesson!)
+    └── SARA (~~Aquarius/Leo — REVERSED!~~ Aries/Libra)
+        "I must assert INDEPENDENTLY (Rahu Aries) while releasing over-accommodation (Ketu Libra)"
+        (Oumkeltoum shares this axis, polarity-flipped)
 ```
 
-### The Family's Complete Karmic Mission
+### The Family's Complete Karmic Mission (corrected 2026-10-06)
 
-**Layer 1: The Parents (Leo/Aquarius)**
-- Father + Zohra: SHINE for humanity
-- Their lesson: Create, teach, lead — but for others, not ego
+**Layer 1: The Parents**
+- Father: Leo/Aquarius — SHINE for humanity
+- Zohra: ~~Leo/Aquarius~~ Sagittarius/Gemini — seek truth
+- ~~Their lesson: Create, teach, lead — but for others, not ego~~ (applies to Father only)
 
-**Layer 2: The Eldest Son (Libra/Aries)**
-- Kheireddine: FIGHT for harmony
-- His lesson: Be warrior-diplomat — protect family while cooperating
+**Layer 2: The Eldest Son**
+- Kheireddine: ~~Libra/Aries~~ Sagittarius/Gemini — his axis now mirrors Zohra's, not a "warrior-diplomat"
+- ~~FIGHT for harmony / warrior-diplomat~~ — retracted with the axis
 
-**Layer 3: The Younger Children (Virgo/Pisces)**
-- Kamel, Ikram, Ghofran: SERVE with spirit
-- Their lesson: Practical work guided by divine intuition
+**Layer 3: The Younger Children**
+- Kamel (Virgo/Pisces), Ghofran (Pisces/Virgo): SERVE with spirit
+- ~~Ikram~~ — Leo/Aquarius, not Virgo/Pisces — removed from this layer
 
 **Layer 4: The Step-Family**
-- Oumkeltoum: TRANSFORM through wisdom
-- Her lesson: Neecha Bhanga Raja Yoga — struggles become strengths
-- Sara: INNOVATE for humanity (REVERSED axis)
-- Her lesson: Serve through innovation, release ego (inverse of parents)
+- Oumkeltoum: ~~TRANSFORM through wisdom — Neecha Bhanga~~ — retracted
+- Sara: ~~INNOVATE for humanity (REVERSED axis)~~ — retracted; Sara = Aries/Libra with Oumkeltoum
 
-### The Complete Cycle
+### The Complete Cycle (corrected)
 
-1. Parents CREATE the vision (Leo/Aquarius)
-2. Eldest son PROTECTS it (Libra/Aries)
-3. Younger children BUILD it (Virgo/Pisces)
-4. Step-mother TRANSFORMS it (Neecha Bhanga Raja Yoga)
-5. Sara INNOVATES it (Aquarius/Leo reversed)
+1. ~~Parents CREATE the vision (Leo/Aquarius)~~ — Father Leo/Aquarius; Zohra Sagittarius/Gemini
+2. ~~Eldest son PROTECTS it (Libra/Aries)~~ — Kheir Sagittarius/Gemini
+3. Younger children BUILD it — Kamel/Ghofran Virgo-Pisces axis; Ikram Leo/Aquarius
+4. ~~Step-mother TRANSFORMS it (Neecha Bhanga Raja Yoga)~~ — retracted
+5. ~~Sara INNOVATES it (Aquarius/Leo reversed)~~ — retracted; Sara/Oumkeltoum Aries-Libra axis
 
-**The Family as a Whole:**
-- 4 karmic axes represented (Leo/Aquarius, Libra/Aries, Virgo/Pisces, Aquarius/Leo)
+**The Family as a Whole (corrected):**
+- ~~4 karmic axes represented (Leo/Aquarius, Libra/Aries, Virgo/Pisces, Aquarius/Leo)~~ — **5 engine axes: Leo/Aquarius (Father, Ikram), Sagittarius/Gemini (Zohra, Kheir), Virgo/Pisces (Kamel) + Pisces/Virgo (Ghofran), Libra/Aries (Oumkeltoum) + Aries/Libra (Sara)**
 - 3 generational patterns (Parents, Eldest, Younger)
 - 2 family structures (Biological, Step)
-- 1 unified mission: Seek spirit → Transform through depth → Innovate through service → Act with courage
+- ~~1 unified mission: Seek spirit → Transform through depth → Innovate through service → Act with courage~~ — narrative TBD after re-derivation
 
 ---
 
@@ -401,14 +317,16 @@ STEP-FAMILY (Father + Oumkeltoum)
 
 | Member | Age | House | Time Lord | Theme |
 |--------|-----|-------|-----------|-------|
-| **Kamel** | 30 | 7th (Sagittarius) | Jupiter exalted | Partnerships |
-| **Kheireddine** | 31 | 8th (Scorpio) | Mars exalted | Transformation |
-| **Sara** | 22 | 11th (Aries) | Mars | Community, Goals |
-| **Zohra** | 53 | 6th (Scorpio) | Mars | Health, Service |
-| **Father** | ~65 | 8th (Scorpio) | Mars debilitated | Deep change |
-| **Oumkeltoum** | ~46-51 | 3rd-8th | Moon-Mars | Communication-Transformation |
+| **Kamel** | 30 | 7th (Sagittarius) | Jupiter *(own sign, not "exalted")* | Partnerships |
+| **Kheireddine** | 34 | ~~8th (Scorpio)~~ 11th (Aquarius) *(age 34 in 2026; Pisces ASC; house = age mod 12 + 1)* | ~~Mars exalted~~ **Saturn** | Community, networks |
+| **Sara** | 22 | 11th (Pisces) *(from Taurus ASC)* | ~~Mars~~ **Jupiter** | Community, Goals |
+| **Zohra** | 53 | 6th (Gemini) *(age 53; Capricorn ASC)* | ~~Mars~~ **Mercury** | Service, health |
+| **Father** | 65 | 6th (Libra) *(age 65 in 2026; Gemini ASC; "Mars debilitated" retracted)* | ~~Mars debilitated~~ **Venus** | Service, health |
+| **Oumkeltoum** | 32 | 9th (Gemini) *(born Aug 4, 1994 — "~46-51" retracted)* | ~~Moon-Mars~~ **Mercury** | Learning, communication |
 
-**Pattern:** Everyone is activated by SCORPIO (Mars-ruled) or ARIES (Mars-ruled) in 2026. The entire family is undergoing Mars-activated transformation this year.
+<!-- TRIAGE: Kamel row engine-verified (Version B). Other rows re-derived from engine ascendants with standard whole-sign profection (age mod 12); Kheireddine/Zohra/Father still rest on provisional or noon charts — verify before citing. -->
+
+~~**Pattern:** Everyone is activated by SCORPIO (Mars-ruled) or ARIES (Mars-ruled) in 2026. The entire family is undergoing Mars-activated transformation this year.~~ — **retracted:** time lords are now Jupiter/Saturn/Jupiter/Moon/Venus/Mercury — no family-wide Mars activation.
 
 ---
 
@@ -417,17 +335,19 @@ STEP-FAMILY (Father + Oumkeltoum)
 | Member | Sun Joy? | Jupiter Joy? | Interpretation |
 |--------|----------|--------------|----------------|
 | Kamel | YES (9th) | No (7th) | Teaching IS identity |
-| Kheireddine | No (1st) | No (8th) | Self-expression IS identity |
-| Sara | No (12th) | No (4th) | Spirituality IS identity |
-| Zohra | CLOSE (10th) | No (10th) | Career IS identity |
-| Father | YES (9th) | No (9th) | Teaching IS identity |
-| Oumkeltoum | Unknown | Unknown | Unknown |
+| Kheireddine | No (7th) *(corrected from "1st")* | No (7th) | Partnerships mirror identity |
+| Sara | No (1st) *(corrected from "12th")* | No (4th) | Self IS identity; Jupiter 4th |
+| Zohra | No (11th) *(corrected from "CLOSE 10th")* | No (10th) | Contributions identity |
+| Father | ~~YES (9th)~~ **No (10th)** | No (8th) *(corrected)* | Work/standing identity |
+| Oumkeltoum | No (10th) *(engine — was "Unknown")* | No (8th) *(engine)* | Career identity |
 
-**Pattern:** Father and Kamel share Sun's Joy in 9th. Sara has Sun in 12th — spirituality, not teaching. This means Sara's path is MORE internal than Kamel's.
+**Pattern:** ~~Father and Kamel share Sun's Joy in 9th~~ **RETRACTED — Father's Sun is 10th house (Revati), Kamel's is 9th (Purva Bhadra): no shared joy.** ~~Sara has Sun in 12th~~ — Sara's Sun is 1st house.
 
 ---
 
 ## FAMILY ANTISCIA COMPARISON
+
+<!-- TRIAGE: antiscia are not engine-computed (2026-10-06); table below = Version A positions (Sara's engine Moon = Cancer, etc.) — unverified. -->
 
 | Member | Sun-Moon? | Jupiter-Venus? | Interpretation |
 |--------|-----------|----------------|----------------|
@@ -437,11 +357,13 @@ STEP-FAMILY (Father + Oumkeltoum)
 | Zohra | Unknown | YES | Love-wisdom aligned |
 | Father | YES | YES | All major planets secretly aligned |
 
-**Pattern:** Kamel, Sara, and Father ALL share BOTH Sun-Moon AND Jupiter-Venus antiscia. This is a DIRECT INHERITANCE — the same secret alignment passes through the family line.
+**Pattern:** ~~Kamel, Sara, and Father ALL share BOTH Sun-Moon AND Jupiter-Venus antiscia. This is a DIRECT INHERITANCE — the same secret alignment passes through the family line.~~ **TRIAGE — not engine-verified (see note above).**
 
 ---
 
 ## FAMILY FIXED STAR COMPARISON
+
+<!-- TRIAGE: fixed-star comparison = Version A positions, not engine-computed — unverified. -->
 
 | Member | Regulus? | Spica? | Aldebaran? | Fomalhaut? | Betelgeuse? |
 |--------|----------|--------|------------|------------|-------------|
@@ -461,6 +383,8 @@ STEP-FAMILY (Father + Oumkeltoum)
 
 ## FAMILY EGYPTIAN TERMS COMPARISON
 
+<!-- TRIAGE: Egyptian-terms comparison = Version A positions — unverified. -->
+
 | Member | Jupiter Term | Saturn Term | Sun Term |
 |--------|-------------|-------------|----------|
 | Kamel | Saturn | Saturn | Venus |
@@ -478,34 +402,32 @@ STEP-FAMILY (Father + Oumkeltoum)
 ### The Mahi Family's Complete Profile
 
 **Strengths:**
-1. **Extraordinary Wisdom:** Jupiter exalted in Kamel + Oumkeltoum, Jupiter strong in Father
-2. **Spiritual Vision:** Fomalhusha conjunctions in Kamel, Sara, Father
-3. **Royal Authority:** Regulus connections in Kheireddine, Sara, Father
-4. **Secret Alignment:** Sun-Moon + Jupiter-Venus antiscia in Kamel, Sara, Father
-5. **Disciplined Teaching:** Jupiter in Saturn-term across family
+1. ~~**Extraordinary Wisdom:** Jupiter exalted in Kamel + Oumkeltoum, Jupiter strong in Father~~ — **retracted:** Kamel's Jupiter is in own sign (Sagittarius, not exalted); Oumkeltoum's Jupiter is in Libra (detriment); Father's Jupiter Capricorn (no dignity)
+2. **Spiritual Vision:** Fomalhusha conjunctions — *TRIAGE: not engine-verified*
+3. **Royal Authority:** Regulus connections — *TRIAGE: not engine-verified*
+4. **Secret Alignment:** Sun-Moon + Jupiter-Venus antiscia — *TRIAGE: not engine-verified*
+5. ~~**Disciplined Teaching:** Jupiter in Saturn-term across family~~ — *TRIAGE: terms not engine-verified*
 
 **Challenges:**
-1. **Mars Debilitation:** Kamel + Oumkeltoum — assertiveness issues
-2. **Saturn-Rahu:** Sara — intense karmic burden
-3. **Antares Danger:** Kheireddine — power can destroy
-4. **Unknown Charts:** Oumkeltoum, Ikram, Ghofran — incomplete picture
+1. ~~**Mars Debilitation:** Kamel + Oumkeltoum — assertiveness issues~~ — **retracted: Kamel's Mars is Aquarius; Oumkeltoum's Mars is Taurus — neither debilitated**
+2. **Saturn-Rahu:** Sara — *TRIAGE: verify against engine (Saturn Gemini 17°28, Rahu Aries 16°15 — no conjunction; retracted as stated)*
+3. **Antares Danger:** Kheireddine — *TRIAGE: not engine-verified*
+4. ~~**Unknown Charts:** Oumkeltoum, Ikram, Ghofran~~ — **resolved 2026-10-06: all three now computed**
 
-**The Family's Quranic Mission (Confirmed by All Techniques):**
+**The Family's Quranic Mission:**
 1. **Seek truth** (Father's Purva Bhadra → Kamel's Purva Bhadra)
 2. **Teach wisdom** (Kheireddine-Jyeshta + Kamel-Jyeshta → *corrected: Kamel Jupiter = Purva Ashadha — superseded 2026-10-06*)
 3. **Write it down** (Kamel's Al-Qalam connection)
 4. **Protect the family** (Zohra's Raj Yoga)
 5. **Transform through devotion** (Zohra's Anuradha + Kamel's Anuradha Moon → *corrected: Kamel Moon = Virgo Uttara Phalguni H4 — Anuradha bond superseded 2026-10-06*)
-6. **Innovate for humanity** (Sara's Aquarius/Leo reversed axis)
-7. **Transform struggles into wisdom** (Oumkeltoum's Neecha Bhanga Raja Yoga)
+6. ~~**Innovate for humanity** (Sara's Aquarius/Leo reversed axis)~~ — **retracted: Sara = Aries/Libra axis**
+7. ~~**Transform struggles into wisdom** (Oumkeltoum's Neecha Bhanga Raja Yoga)~~ — **retracted: no debilitation/exaltation**
 
 ### The Family's Hidden Story (Antiscia)
 
-**Father + Kamel + Sara ALL share:**
-- Sun-Moon antiscia (identity-emotions aligned)
-- Jupiter-Venus antiscia (love-wisdom aligned)
+<!-- TRIAGE: section below not engine-verified (2026-10-06). -->
 
-**This means:** Three generations carry the SAME secret alignment. Father seeks spirit, Kamel teaches spirit, Sara innovates spirit. Same mission, different vehicles.
+~~**Father + Kamel + Sara ALL share:** Sun-Moon antiscia / Jupiter-Venus antiscia. Three generations carry the SAME secret alignment.~~ — **TRIAGE — antiscia are not engine-computed; see note above.**
 
 ---
 
@@ -513,13 +435,14 @@ STEP-FAMILY (Father + Oumkeltoum)
 
 | Member | Needed | Status |
 |--------|--------|--------|
-| Oumkeltoum | Exact birth date, time, location | ❌ Missing |
-| Ikram | Exact birth date, time, location | ❌ Missing |
-| Ghofran | Exact birth date, time, location | ❌ Missing |
-| Father | Month and day of birth | ❌ Missing |
+| Oumkeltoum | Exact birth time + location (date = Aug 4, 1994; Aug 8 conflict) | ⚠️ Date conflict, time missing |
+| Ikram | Exact birth time (date = 1998-09-08) | ⚠️ Time missing |
+| Ghofran | Exact birth time (date = 2024-09-27) | ⚠️ Time missing |
+| Father | Month and day of birth (provisional Mar 31, 1961) | ❌ Missing |
 | Zohra | Exact birth time | ❌ Missing |
+| Sara | Date confirmation: May 24 vs Jun 17, 2004 | ⚠️ Conflict |
 
 ---
 
-*Last Updated: July 27, 2026*
-*Next Review: When birth data for Oumkeltoum, Ikram, Ghofran is collected*
+*Last Updated: 2026-10-06*
+*Next Review: On Father/Zohra time confirmation or Sara date confirmation*

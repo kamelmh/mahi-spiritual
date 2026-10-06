@@ -148,7 +148,7 @@ Oumkeltoum's chart shows a soul with **high spiritual potential** (exalted Jupit
 
 | Factor | Rating | Note |
 |--------|--------|------|
-| Birth Date | ⚠️ Good | Year confirmed (1994), month/day assumed (Aug 8) |
+| Birth Date | ⚠️ Good | Year confirmed (1994); month/day conflicting sources: Aug 4 (family.json, this chart) vs Aug 8 (DATA_COLLECTION_GUIDE) — needs family confirmation |
 | Birth Time | ❌ Unknown | Noon default used |
 | House Placements | ❌ Unreliable | Cannot determine without birth time |
 | Planetary Positions | ✅ Good | Computed from ephemeris |

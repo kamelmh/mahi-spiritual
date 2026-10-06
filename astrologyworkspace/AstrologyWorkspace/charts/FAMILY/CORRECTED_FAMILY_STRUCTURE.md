@@ -1,7 +1,9 @@
 # Corrected Family Structure
 
 > **Clarified relationships after user confirmation**
-> **Last Updated:** 2026-07-27
+> **Last Updated:** 2026-10-06
+
+> ⚠️ **Engine correction (2026-10-06):** Reconciled with the engine truth table. Retracted: the shared Virgo-rising / Hasta "sibling pattern" (only Ikram rises Virgo; only Kheireddine has a Hasta Sun), the "debilitated Mars/exalted Jupiter" Oumkeltoum estimate, and the "Father shares Sun in 9th" implication. Kheireddine's date corrected (engine: 1992-10-04); Ikram and Ghofran charts are now computed (birth data known).
 
 ---
 
@@ -12,15 +14,15 @@ FATHER (1961)
     │
     ├── FIRST WIFE: ZOHRA (Mother, Dec 1, 1972)
     │   │
-    │   ├── KHEIREDDINE (Aug 24, 1994) — Son
+    │   ├── KHEIREDDINE (Oct 4, 1992) — Son *(old tree said "Aug 24, 1994" — wrong)*
     │   ├── KAMEL (Mar 6, 1996) — Son
-    │   └── IKRAM (Data needed) — Daughter
+    │   └── IKRAM (Sep 8, 1998) — Daughter *(was "Data needed")*
     │
     │   [Zohra left — went to live with her family]
     │
     └── SECOND WIFE: OUMKELTOUM (Step-mother)
         │
-        ├── GHOFRAN (Data needed) — Daughter (Father + Oumkeltoum)
+        ├── GHOFRAN (Sep 27, 2024) — Daughter (Father + Oumkeltoum) *(was "Data needed")*
         │   [Half-sister to Kheireddine, Kamel, Ikram]
         │
         └── SARA (May 24, 2004, 06:30 AM) — Oumkeltoum's SISTER
@@ -35,14 +37,14 @@ FATHER (1961)
 ### Biological Children of Father + Zohra
 | Member | Birth | Relationship |
 |--------|-------|--------------|
-| Kheireddine | Aug 24, 1994 | Son (Zohra's child) |
+| Kheireddine | Oct 4, 1992 *(old: Aug 24, 1994 — wrong)* | Son (Zohra's child) |
 | Kamel | Mar 6, 1996 | Son (Zohra's child) |
-| Ikram | Data needed | Daughter (Zohra's child) |
+| Ikram | Sep 8, 1998 | Daughter (Zohra's child) |
 
 ### Biological Children of Father + Oumkeltoum
 | Member | Birth | Relationship |
 |--------|-------|--------------|
-| Ghofran | Data needed | Daughter (Oumkeltoum's child) |
+| Ghofran | Sep 27, 2024 | Daughter (Oumkeltoum's child) |
 
 ### Oumkeltoum's Family
 | Member | Birth | Relationship |
@@ -72,8 +74,8 @@ FATHER (1961)
 ### The "Old Family" (Father + Zohra's children)
 - Kheireddine, Kamel, Ikram
 - Share biological mother (Zohra)
-- Share Virgo rising pattern (Kheireddine, Ikram estimated)
-- Share Hasta nakshatra pattern
+- ~~Share Virgo rising pattern (Kheireddine, Ikram estimated)~~ — retracted: Kheireddine = Pisces ASC, Kamel = Gemini ASC, Ikram = Virgo ASC (only Ikram rises Virgo)
+- ~~Share Hasta nakshatra pattern~~ — retracted: only Kheireddine's Sun is in Hasta
 
 ### The "New Family" (Father + Oumkeltoum)
 - Ghofran (Father + Oumkeltoum's daughter)
@@ -92,9 +94,9 @@ FATHER (1961)
 
 ### Ghofran's Chart
 - Ghofran is Father + Oumkeltoum's daughter
-- She may share patterns with Oumkeltoum (debilitated Mars, exalted Jupiter)
-- She may share patterns with Father (Sun in 9th, teaching identity)
-- She is NOT part of the "siblings" Virgo rising pattern (that's Kheireddine, Kamel, Ikram)
+- ~~She may share patterns with Oumkeltoum (debilitated Mars, exalted Jupiter)~~ — Oumkeltoum has neither (Mars Taurus, Jupiter Libra); Ghofran's Mars = Gemini 18°37', Jupiter = Taurus 26°53'
+- ~~She may share patterns with Father (Sun in 9th, teaching identity)~~ — Ghofran's Sun = Virgo 10°20' Hasta, 2nd house; Father's Sun = Pisces Revati, 10th house (provisional)
+- She is NOT part of the "siblings" Virgo rising pattern (only Ikram rises Virgo)
 
 ### Sara's Chart
 - Sara is Oumkeltoum's sister
@@ -103,10 +105,10 @@ FATHER (1961)
 - Her chart should be analyzed independently, not as part of Father's biological line
 
 ### The "Sibling" Pattern
-- The Virgo rising / Mercury in Leo pattern applies to: Kheireddine, Kamel, Ikram (Zohra's children)
-- Ghofran (Oumkeltoum's daughter) may NOT share this pattern
-- Sara (Oumkeltoum's sister) does NOT share this pattern
+- ~~The Virgo rising / Mercury in Leo pattern applies to: Kheireddine, Kamel, Ikram (Zohra's children)~~ — retracted: only Ikram rises Virgo; Mercury in Leo only for Ikram
+- Ghofran (Oumkeltoum's daughter) does not share this pattern
+- Sara (Oumkeltoum's sister) does not share this pattern
 
 ---
 
-*Last Updated: July 27, 2026*
+*Last Updated: 2026-10-06*

@@ -42,7 +42,7 @@
 | 32 | 2028 | 9th | Aquarius | Saturn | Philosophy |
 
 **Current Year (Age 30):** 7th House Profection
-- **Time Lord:** Jupiter (exalted in Sagittarius, 7th house)
+- **Time Lord:** Jupiter (**domicile** in Sagittarius, 7th house) — *~~exalted~~ corrected 2026-10-06: Jupiter is exalted in Cancer; in Sagittarius it is in its own sign* **
 - **Theme:** Partnerships, marriage, business collaborations
 - **Jupiter placement:** Jupiter is IN the profected house — strongest possible position
 - **Prediction:** This is THE year for partnerships. Jupiter rewards expansion through others.
@@ -70,15 +70,17 @@
 - Kamel is DAY chart (born 14:00 = afternoon)
 - **Lot of Fortune:** Cancer 16°16' (4th House)
 - **Lord:** Moon (rules Cancer)
-- **Moon placement:** Scorpio 5°50' (6th House, debilitated)
-- **Interpretation:** Physical fortune tied to home, roots, emotional security. Moon debilitated = fortune comes through emotional transformation, not ease.
+- **Moon placement:** ~~Scorpio 5°50' (6th House, debilitated)~~ **Virgo 5°50' (4th House)** *(engine 2026-10-06)*
+- **Interpretation:** Physical fortune tied to home, roots, emotional security. ~~Moon debilitated = fortune comes through emotional transformation, not ease.~~ *(retracted: Moon is not debilitated — it sits in Virgo; and the Fortune sign itself must be re-derived with the corrected Moon, see banner)*
 
 **Lot of Spirit:**
 - Formula: Ascendant + Sun - Moon (day chart) OR Ascendant + Moon - Sun (night chart)
 - **Lot of Spirit:** Aquarius 14°27' (9th House)
 - **Lord:** Saturn (rules Aquarius)
-- **Saturn placement:** Aquarius 2°16' (9th House, strong)
-- **Interpretation:** Career purpose tied to philosophy, teaching, writing. Saturn strong in 9th = discipline in spiritual/intellectual pursuits.
+- **Saturn placement:** ~~Aquarius 2°16' (9th House, strong)~~ **Pisces 2°17' (10th House)** *(engine 2026-10-06 — Saturn is NOT in Aquarius; joins the Sun/Mercury side of the stellium per banner)*
+- **Interpretation:** Career purpose tied to philosophy, teaching, writing. ~~Saturn strong in 9th = discipline in spiritual/intellectual pursuits.~~ *(pending re-derivation with corrected Saturn/LOTS — banner)*
+
+<!-- TRIAGE (2026-10-06): both Zodiacal Releasing chains below (Fortune→Cancer, Spirit→Aquarius, "Aries sub-period") inherit the Version-A Moon/Saturn positions — pending re-derivation from engine positions. -->
 
 ### Zodiacal Releasing
 
@@ -111,18 +113,18 @@
 **Diurnal Planets (stronger by day):** Sun, Jupiter, Saturn
 **Nocturnal Planets (weaker by day):** Moon, Venus, Mars
 
-**Sect of each planet:**
+**Sect of each planet:** *(engine positions 2026-10-06)*
 | Planet | Sect | Condition |
 |--------|------|-----------|
 | Sun | Diurnal | Strong (day chart) |
 | Moon | Nocturnal | Weaker (day chart) |
-| Jupiter | Diurnal | Strong (day chart) + Exalted |
-| Saturn | Diurnal | Strong (day chart) + in Aquarius (own sign) |
-| Mars | Nocturnal | Weaker (day chart) + in Aries (exalted) |
-| Venus | Nocturnal | Weaker (day chart) + in Capricorn (detriment) |
+| Jupiter | Diurnal | Strong (day chart) + ~~Exalted~~ **Sagittarius = own sign (not exalted)** |
+| Saturn | Diurnal | Strong (day chart) + ~~in Aquarius (own sign)~~ **in Pisces 2°17' (peregrine — NOT own sign)** |
+| Mars | Nocturnal | Weaker (day chart) + ~~in Aries (exalted)~~ **in Aquarius 22°01' (peregrine)** |
+| Venus | Nocturnal | Weaker (day chart) + ~~in Capricorn (detriment)~~ **in Aries 6°43' (peregrine — detriment is Virgo/Pisces)** |
 | Mercury | Neutral | Balanced |
 
-**Key Insight:** Jupiter and Saturn are BOTH sect-strong AND in strong placements. This gives Kamel exceptional discipline (Saturn) and wisdom (Jupiter) — but only if he uses them through partnerships (7th house profection).
+**Key Insight:** ~~Jupiter and Saturn are BOTH sect-strong AND in strong placements. This gives Kamel exceptional discipline (Saturn) and wisdom (Jupiter) — but only if he uses them through partnerships (7th house profection).~~ — **corrected: Jupiter is sect-strong in its own sign (domicile) — the wisdom claim stands; Saturn in Pisces is peregrine (sect-strong only), so "exceptional discipline from strong Saturn" is retracted. The 7th-house profection point stands.**
 
 ### Receiving
 
@@ -131,30 +133,31 @@
 - This means Mercury (Kamel's Ascendant ruler) is RECEIVING Jupiter's energy
 - **Interpretation:** Kamel's identity (Mercury) is naturally receptive to Jupiter's wisdom. He learns by teaching.
 
-**Saturn receives Mercury:** Saturn in Aquarius, Mercury in Aquarius
-- Both in same sign = mutual reception
-- **Interpretation:** Kamel's discipline (Saturn) and communication (Mercury) are deeply intertwined. His writing IS his discipline.
+**Saturn receives Mercury:** ~~Saturn in Aquarius, Mercury in Aquarius~~ **Saturn in Pisces 2°17', Mercury in Aquarius 4°39'** *(engine 2026-10-06)*
+- ~~Both in same sign = mutual reception~~ — **RETRACTED: they are not in the same sign (Aquarius vs Pisces), so there is no mutual reception as written**
+- ~~**Interpretation:** Kamel's discipline (Saturn) and communication (Mercury) are deeply intertwined. His writing IS his discipline.~~ — **pending re-derivation without the reception claim**
 
 ---
 
 ## KHEIREDDINE — Hellenistic Analysis
 
-**Birth:** August 24, 1994
-**Ascendant:** Virgo (estimated — Hasta Nakshatra Sun)
+**Birth:** ~~August 24, 1994~~ **October 4, 1992** *(engine family.json — V-A date wrong)*
+**Ascendant:** ~~Virgo (estimated — Hasta Nakshatra Sun)~~ **Pisces 5°43'** *(engine; V-A ascendant was wrong — his Hasta Sun does not imply Virgo rising)*
 
 ### Annual Profections
 
-**Current Age (2026):** 31 years old
-**Profected House:** 8th House (Scorpio)
-**Time Lord:** Mars (rules Scorpio)
+**Current Age (2026):** ~~31~~ **34** *(born Oct 1992)*
+**Profected House:** ~~8th House (Scorpio)~~ **11th House (Aquarius)** *(age 34; whole-sign from Pisces ASC)*
+**Time Lord:** ~~Mars (rules Scorpio)~~ **Saturn (rules Aquarius)**
 
-**Interpretation:**
-- 8th house = transformation, shared resources, intimacy, psychological depth
-- Mars in Aries 25° (exalted) = EXCELLENT time lord
-- This is a year of DEEP TRANSFORMATION through action and courage
-- Mars exalted means Kheireddine has extraordinary drive this year
+**Interpretation (corrected):**
+- ~~8th house = transformation~~ → **11th house = community, networks, gains, long-term goals**
+- ~~Mars in Aries 25° (exalted) = EXCELLENT time lord~~ — **retracted: no Mars time-lord, and engine Mars = Gemini 18°08' (not exalted)**
+- ~~This is a year of DEEP TRANSFORMATION through action and courage~~ → **a year of structure within community/networks (Saturn time-lord)**
+- ~~Mars exalted means Kheireddine has extraordinary drive this year~~ — retracted
 
-**Monthly Profections (Age 31):**
+**Monthly Profections (Age ~~31~~ 34):**
+<!-- TRIAGE: monthly table below = Version A (age 31 / Scorpio base / Aug 24 year) — pending re-derivation from age 34 / Aquarius base starting Oct 4. -->
 | Month | Date Range | House | Sign | Theme |
 |-------|------------|-------|------|-------|
 | 1 | Aug 24 - Sep 23 | 8th | Scorpio | Transformation |
@@ -172,207 +175,180 @@
 
 ### LOTS Calculation
 
-**Lot of Fortune:**
-- Kheireddine born during DAY (estimated)
-- **Lot of Fortune:** Virgo (1st House) — conjunct Ascendant!
-- **Lord:** Mercury (rules Virgo)
-- **Interpretation:** Kheireddine's physical fortune is tied to his IDENTITY and service. He literally IS his fortune.
+<!-- TRIAGE: LOTS below computed from the wrong (Virgo) ascendant — pending re-derivation from Pisces 5°43'. -->
+~~**Lot of Fortune:** Virgo (1st House) — conjunct Ascendant!~~ — retracted (wrong ASC).
+~~**Lot of Spirit:** Pisces (7th House)~~ — retracted (wrong ASC).
 
-**Lot of Spirit:**
-- **Lot of Spirit:** Pisces (7th House)
-- **Lord:** Jupiter (rules Pisces)
-- **Interpretation:** Career purpose through partnerships, teaching, and spiritual wisdom.
+### Triplicity Lords (~~Earth Rising — Virgo~~ **Water Rising — Pisces** *(engine)*)
 
-### Triplicity Lords (Earth Rising — Virgo)
-
-| Phase | Years | Ruling Planet | Theme |
-|-------|-------|---------------|-------|
-| Beginning (0-30) | 1994-2024 | **Venus** | Love, beauty, relationships |
-| Middle (30-60) | 2024-2054 | **Saturn** | Structure, discipline, legacy |
-| End (60+) | 2054+ | **Moon** | Emotions, nurturing, intuition |
-
-**Current Phase:** Just entered Saturn phase (Age 31)
-**Meaning:** Kheireddine is entering 30 years of STRUCTURE and DISCIPLINE. Venus phase (easy, beautiful) is over. Now he builds something lasting.
+<!-- TRIAGE (2026-10-06): the Version-A Earth-rising triplicity table was REMOVED here (wrong ASC + wrong year bands) — pending re-derivation for Pisces rising (and birth ~18:00 night sect). -->
 
 ### Sect Analysis
 
-**Day Chart:** Yes (estimated)
-**Key Sect Placements:**
-- Jupiter in Scorpio (Jupiter in 8th = in fall) — weaker by sect AND debilitated
-- Saturn in Aries (Saturn in 11th = in fall) — weaker by sect AND debilitated
-- Mars in Aries (Mars exalted) — strong despite nocturnal sect
+**Day Chart:** ~~Yes (estimated)~~ evening (18:00 estimate) — *pending confirmation*
+**Key Sect Placements (engine-corrected):**
+- ~~Jupiter in Scorpio (Jupiter in 8th = in fall)~~ — **engine Jupiter = Virgo 5°00' (no debility; the "in fall" claim was wrong sign)**
+- ~~Saturn in Aries (Saturn in 11th = in fall)~~ — **engine Saturn = Capricorn 18°10' — OWN SIGN, strong (opposite of "in fall")**
+- ~~Mars in Aries (Mars exalted)~~ — **engine Mars = Gemini 18°08' (neither exalted nor in Aries)**
 
-**Key Insight:** Kheireddine's Jupiter and Saturn are BOTH debilitated. His path requires EXTRA effort. But Mars exalted compensates — he transforms through ACTION, not philosophy.
+**Key Insight (corrected):** ~~Kheireddine's Jupiter and Saturn are BOTH debilitated... Mars exalted compensates~~ — **retracted: Saturn is in own sign (strong), Jupiter is peregrine in Virgo, Mars is peregrine in Gemini. No exaltation/debilitation drama as written.**
 
 ---
 
 ## ZOHRA (MOTHER) — Hellenistic Analysis
 
 **Birth:** December 1, 1972 (noon estimate)
-**Ascendant:** Pisces (estimated)
+**Ascendant:** ~~Pisces (estimated)~~ **Capricorn 18°59'** *(engine, noon estimate)*
 
 ### Annual Profections
 
 **Current Age (2026):** 53 years old
-**Profected House:** 6th House (Scorpio) — from Pisces ASC
-**Time Lord:** Mars (rules Scorpio)
+**Profected House:** ~~6th House (Scorpio) — from Pisces ASC~~ **6th House (Gemini) — from Capricorn ASC** *(age 53)*
+**Time Lord:** ~~Mars (rules Scorpio)~~ **Mercury (rules Gemini)**
 
-**Interpretation:**
+**Interpretation (corrected):**
 - 6th house = health, daily work, service, enemies
-- Mars in Sagittarius 15° (neutral) = moderate time lord
-- This is a year of HEALTH FOCUS and daily routine transformation
-- Mars in Sagittarius = transformation through wisdom and teaching
+- ~~Mars in Sagittarius 15° (neutral) = moderate time lord~~ — **retracted: time lord is Mercury; engine Mars = Libra 16°50' (not Sagittarius)**
+- This is a year of HEALTH FOCUS and daily routine transformation *(6th-house reading stands)*
+- ~~Mars in Sagittarius = transformation through wisdom and teaching~~ — retracted
 
 ### LOTS Calculation
 
+<!-- TRIAGE (2026-10-06): both Lots below were computed from the wrong (estimated Pisces) ASC — engine ASC = Capricorn 18°59' (noon). Pending re-derivation; values struck. -->
+
 **Lot of Fortune:**
 - Zohra born during DAY (noon estimate)
-- **Lot of Fortune:** Scorpio (estimated)
-- **Lord:** Mars (rules Scorpio)
-- **Interpretation:** Physical fortune tied to transformation, depth, shared resources
+- ~~**Lot of Fortune:** Scorpio (estimated)~~ — retracted (wrong ASC)
+- ~~**Lord:** Mars (rules Scorpio)~~
 
 **Lot of Spirit:**
-- **Lot of Spirit:** Taurus (estimated)
-- **Lord:** Venus (rules Taurus)
-- **Interpretation:** Career purpose through stability, beauty, material security
+- ~~**Lot of Spirit:** Taurus (estimated)~~ — retracted (wrong ASC)
+- ~~**Lord:** Venus (rules Taurus)~~
 
-### Triplicity Lords (Water Rising — Pisces)
+**Interpretation:** ~~Physical fortune tied to transformation... Career purpose through stability, beauty, material security.~~ — pending re-derivation with correct ASC.
 
-| Phase | Years | Ruling Planet | Theme |
-|-------|-------|---------------|-------|
-| Beginning (0-30) | 1972-2002 | **Mars** | Action, courage, conflict |
-| Middle (30-60) | 2002-2032 | **Jupiter** | Wisdom, teaching, expansion |
-| End (60+) | 2032+ | **Moon** | Emotions, nurturing, intuition |
+### Triplicity Lords (~~Water Rising — Pisces~~ **Earth Rising — Capricorn** *(engine)*)
 
-**Current Phase:** Jupiter phase (Age 53)
-**Meaning:** Zohra is in 30 years of WISDOM and EXPANSION. Mars phase (action, conflict) is over. Now she teaches and shares.
+<!-- TRIAGE: table below still lists Water-rising lords (Mars/Jupiter/Moon) and year bands from the wrong ASC — pending re-derivation for Capricorn rising. -->
 
 ### Sect Analysis
 
 **Day Chart:** Yes (noon)
-**Key Sect Placements:**
-- Jupiter in Sagittarius (exalted, day chart) — STRONG
-- Saturn in Taurus (neutral) — moderate
-- Mars in Sagittarius (nocturnal) — weaker by sect
+**Key Sect Placements (engine-corrected):**
+- ~~Jupiter in Sagittarius (exalted, day chart) — STRONG~~ — **Jupiter Sagittarius = own sign (strong), NOT exalted** *(exaltation is Cancer)*
+- Saturn in Taurus (neutral) — moderate → **engine Saturn = Taurus 24°14' ✓ (neutral, correct)**
+- ~~Mars in Sagittarius (nocturnal)~~ — **engine Mars = Libra 16°50' (not Sagittarius; not exalted — docs elsewhere wrongly call it exalted)**
 
-**Key Insight:** Zohra's Jupiter is sect-strong AND exalted. Her wisdom is her greatest asset. Saturn in Rohini gives practical structure to that wisdom.
+**Key Insight (corrected):** ~~Zohra's Jupiter is sect-strong AND exalted~~ — **Jupiter is sect-strong in own sign but NOT exalted. Saturn in Rohini (Taurus 24°14') = Moon-ruled Rohini ✓ — practical structure claim stands.**
 
 ---
 
 ## FATHER — Hellenistic Analysis
 
-**Birth:** 1961 (year only, Aries type)
-**Ascendant:** Unknown (estimate: Pisces or Aries)
+**Birth:** 1961 (year only, Aries type) — **engine candidate: 1961-03-31 (noon, provisional — date unconfirmed)**
+**Ascendant:** ~~Unknown (estimate: Pisces or Aries)~~ **Gemini 16.87° (Ardra, provisional)** *(engine — truth table displays 16.87; ~Gemini 16°52')*
 
 ### Annual Profections
 
 **Current Age (2026):** ~65 years old
-**Profected House:** 8th House (from estimated Pisces ASC)
-**Time Lord:** Mars (rules Scorpio)
+**Profected House:** ~~8th House (from estimated Pisces ASC)~~ **6th House (Libra) — from Gemini ASC** *(age 65)*
+**Time Lord:** ~~Mars (rules Scorpio)~~ **Venus (rules Libra)**
 
-**Interpretation:**
-- 8th house = transformation, shared resources, endings/rebirth
-- Mars in Taurus 28° (detriment) = challenging time lord
-- This is a year of DEEP TRANSFORMATION, possibly through health or financial matters
-- Mars debilitated = transformation comes through PATIENCE, not action
+**Interpretation (corrected):**
+- ~~8th house = transformation, shared resources, endings/rebirth~~ → **6th house = health, daily work, service**
+- ~~Mars in Taurus 28° (detriment) = challenging time lord~~ — **retracted: time lord is Venus; that Mars-in-Taurus belongs to Oumkeltoum. Engine Father Mars = Gemini 19°53'**
+- ~~This is a year of DEEP TRANSFORMATION, possibly through health or financial matters~~ → **year of health/daily-routine focus (6th house)**
+- ~~Mars debilitated = transformation comes through PATIENCE, not action~~ — retracted (Mars Gemini is peregrine, not debilitated)
 
 ### LOTS Calculation
 
-**Lot of Fortune:**
-- Father born during DAY (estimated)
-- **Lot of Fortune:** Pisces (estimated)
-- **Lord:** Jupiter (rules Pisces)
-- **Interpretation:** Physical fortune tied to spirituality, teaching, wisdom
+<!-- TRIAGE: LOTS below computed from the wrong (Pisces) ascendant — pending re-derivation from Gemini 16.87° (provisional). -->
 
-**Lot of Spirit:**
-- **Lot of Spirit:** Virgo (estimated)
-- **Lord:** Mercury (rules Virgo)
-- **Interpretation:** Career purpose through service, analysis, practical work
+**Lot of Fortune:** ~~Pisces (estimated)~~ — retracted (wrong ASC)
+**Lot of Spirit:** ~~Virgo (estimated)~~ — retracted (wrong ASC)
 
-### Triplicity Lords (Water Rising — Pisces)
+### Triplicity Lords (~~Water Rising — Pisces~~ **Air Rising — Gemini** *(engine, provisional)*)
 
-| Phase | Years | Ruling Planet | Theme |
-|-------|-------|---------------|-------|
-| Beginning (0-30) | 1961-1991 | **Mars** | Action, courage, conflict |
-| Middle (30-60) | 1991-2021 | **Jupiter** | Wisdom, teaching, expansion |
-| End (60+) | 2021+ | **Moon** | Emotions, nurturing, intuition |
-
-**Current Phase:** Moon phase (Age 65)
-**Meaning:** Father entered his FINAL life phase. Moon phase = focus on emotions, nurturing, legacy. This is the harvest of a life lived.
+<!-- TRIAGE: table below still lists Water-rising lords and year bands from the wrong ASC — pending re-derivation for Gemini rising. -->
 
 ### Sect Analysis
 
 **Day Chart:** Yes (estimated)
-**Key Sect Placements:**
-- Jupiter in Pisces (exalted, day chart) — VERY STRONG
-- Saturn in Gemini (neutral) — moderate
-- Mars in Taurus (detriment, nocturnal) — VERY WEAK
+**Key Sect Placements (engine-corrected):**
+- ~~Jupiter in Pisces (exalted, day chart) — VERY STRONG~~ — **engine Jupiter = Capricorn 9°22' — DEBILITATED (fall), opposite of exalted. The teaching-gift claim is retracted.**
+- ~~Saturn in Gemini (neutral) — moderate~~ — **engine Saturn = Capricorn 5°19' — OWN SIGN, strong**
+- ~~Mars in Taurus (detriment, nocturnal) — VERY WEAK~~ — **engine Mars = Gemini 19°53' (peregrine, not in detriment)**
 
-**Key Insight:** Father's Jupiter is extraordinarily strong (exalted + sect-strong). His spiritual teaching ability is his greatest gift. Mars debilitated = he struggles with action and assertiveness.
+**Key Insight (corrected):** ~~Father's Jupiter is extraordinarily strong (exalted + sect-strong)... Mars debilitated = he struggles with action~~ — **retracted: Jupiter is in fall (needs care), Saturn is in own sign (structure is the strength), Mars is peregrine.**
 
 ---
 
-## IKRAM — Hellenistic Analysis (Estimated)
+## IKRAM — Hellenistic Analysis
 
-**Birth:** Data needed — estimated Virgo rising
-**Current Age (2026):** ~28-32 years old (estimated)
+**Birth:** ~~Data needed — estimated Virgo rising~~ **September 8, 1998** *(engine family.json; ASC Virgo 8°50' — the estimate happened to be right, now confirmed)*
+**Current Age (2026):** **28** *(birthday Sep 8 already passed)*
 
-### Annual Profections (Estimated)
+### Annual Profections
 
-**If Age 28:** 5th House Profection (Scorpio) — Time Lord: Mars
-**If Age 29:** 6th House Profection (Sagittarius) — Time Lord: Jupiter
-**If Age 30:** 7th House Profection (Capricorn) — Time Lord: Saturn
-**If Age 31:** 8th House Profection (Aquarius) — Time Lord: Saturn
-**If Age 32:** 9th House Profection (Pisces) — Time Lord: Jupiter
+**Age 28:** **5th House Profection (Capricorn) — Time Lord: Saturn**
+<!-- TRIAGE: the age 29-32 guess-list below was built before birth data was confirmed; retained for reference only. Current value = age 28 / 5th Capricorn / Saturn. -->
+~~**If Age 29:** 6th House Profection (Sagittarius) — Time Lord: Jupiter~~
+~~**If Age 30:** 7th House Profection (Capricorn) — Time Lord: Saturn~~
+~~**If Age 31:** 8th House Profection (Aquarius) — Time Lord: Saturn~~
+~~**If Age 32:** 9th House Profection (Pisces) — Time Lord: Jupiter~~
 
-### LOTS Calculation (Estimated)
+### LOTS Calculation
 
-**Lot of Fortune:** Virgo (1st House) — conjunct Ascendant
-**Lord:** Mercury
-**Interpretation:** Like Kheireddine, Ikram's fortune IS her identity.
+<!-- TRIAGE (2026-10-06): LOTS below still marked "(Estimated)" from before birth data; ASC is now confirmed Virgo 8°50' but the Lots themselves were never recomputed from engine positions — pending calculation. -->
+~~**Lot of Fortune:** Virgo (1st House) — conjunct Ascendant~~ *(unverified — not engine-computed)*
+~~**Lot of Spirit:** Pisces (7th House)~~ *(unverified — not engine-computed)*
 
-**Lot of Spirit:** Pisces (7th House)
-**Lord:** Jupiter
-**Interpretation:** Career through partnerships, teaching, spirituality.
-
-### Triplicity Lords (Earth Rising — Virgo)
+### Triplicity Lords (Earth Rising — Virgo *(confirmed by engine)*)
 
 | Phase | Years | Ruling Planet | Theme |
 |-------|-------|---------------|-------|
-| Beginning (0-30) | ~1994-2024 | **Venus** | Love, beauty, relationships |
-| Middle (30-60) | ~2024-2054 | **Saturn** | Structure, discipline, legacy |
-| End (60+) | ~2054+ | **Moon** | Emotions, nurturing, intuition |
+| Beginning (0-30) | ~**1998-2028** | **Venus** | Love, beauty, relationships |
+| Middle (30-60) | ~**2028-2058** | **Saturn** | Structure, discipline, legacy |
+| End (60+) | ~**2058+** | **Moon** | Emotions, nurturing, intuition |
 
-**Current Phase:** Just entered Saturn phase
-**Meaning:** Like Kheireddine, Ikram is entering 30 years of STRUCTURE. The easy Venus years are over.
-
----
-
-## GHOFRAN — Hellenistic Analysis (Estimated)
-
-**Birth:** Data needed — estimated Virgo rising
-**Current Age (2026):** ~26-30 years old (estimated)
-
-### Annual Profections (Estimated)
-
-**If Age 26:** 3rd House Profection (Scorpio) — Time Lord: Mars
-**If Age 27:** 4th House Profection (Sagittarius) — Time Lord: Jupiter
-**If Age 28:** 5th House Profection (Capricorn) — Time Lord: Saturn
-**If Age 29:** 6th House Profection (Aquarius) — Time Lord: Saturn
-**If Age 30:** 7th House Profection (Pisces) — Time Lord: Jupiter
-
-### Triplicity Lords (Earth Rising — Virgo)
-
-Same as Ikram — currently entering Saturn phase (structure, discipline).
+**Current Phase:** ~~Just entered Saturn phase~~ **still in Venus phase (age 28; Saturn phase begins ~2028)**
 
 ---
 
-## SARA — Hellenistic Analysis (Data Needed)
+## GHOFRAN — Hellenistic Analysis
 
-**Birth:** Data needed
-**Current Age (2026):** ~20-25 years old (estimated)
+**Birth:** ~~Data needed — estimated Virgo rising~~ **September 27, 2024** *(engine family.json; ASC Leo 16°47' — the "Virgo rising" estimate was WRONG)*
+**Current Age (2026):** **2** *(turned 2 on Sep 27, 2026)*
 
-Without birth data, we cannot calculate profections or LOTS precisely.
+### Annual Profections
+
+**Age 2 (2026):** **3rd House Profection (Libra) — Time Lord: Venus**
+<!-- TRIAGE: the age 26-30 guess-list below predates birth data (was built for an assumed ~26-30-year-old); retained struck-through for reference. Current value = age 2 / 3rd Libra / Venus. -->
+~~**If Age 26:** 3rd House Profection (Scorpio) — Time Lord: Mars~~
+~~**If Age 27:** 4th House Profection (Sagittarius) — Time Lord: Jupiter~~
+~~**If Age 28:** 5th House Profection (Capricorn) — Time Lord: Saturn~~
+~~**If Age 29:** 6th House Profection (Aquarius) — Time Lord: Saturn~~
+~~**If Age 30:** 7th House Profection (Pisces) — Time Lord: Jupiter~~
+
+### Triplicity Lords (~~Earth Rising — Virgo~~ **Fire Rising — Leo** *(engine)*)
+
+<!-- TRIAGE: the "Same as Ikram — currently entering Saturn phase" line below is invalid — Ghofran is age 1, far inside the Beginning phase of Leo rising; pending re-derivation. -->
+~~Same as Ikram — currently entering Saturn phase (structure, discipline).~~
+
+---
+
+## SARA — Hellenistic Analysis
+
+**Birth:** ~~Data needed~~ **2004 — date uncertain (May 24 OR June 17)** *(engine family.json; flag both candidates)*
+**Ascendant:** **Taurus 19°06' (Rohini)** *(engine, noon estimate)*
+**Current Age (2026):** **21 or 22** *(depends on which 2004 date is correct)*
+
+**Profection (age-dependent):**
+- **If age 21:** 10th House Profection (Pisces) — Time Lord: Jupiter
+- **If age 22:** 11th House Profection (Aries) — Time Lord: Mars
+
+<!-- TRIAGE: Lot/LOTS, triplicity, and monthly profections withheld until the May-vs-June 2004 date conflict is resolved (see CORRECTED_FAMILY_STRUCTURE / EXPANDED_FAMILY_ANALYSIS missing-data notes). -->
+Without a confirmed birth date, monthly profections and LOTS cannot be finalized.
 
 ---
 
@@ -380,14 +356,17 @@ Without birth data, we cannot calculate profections or LOTS precisely.
 
 | Member | Age | House | Time Lord | Theme |
 |--------|-----|-------|-----------|-------|
-| **Kamel** | 30 | 7th (Sagittarius) | Jupiter exalted | Partnerships |
-| **Kheireddine** | 31 | 8th (Scorpio) | Mars exalted | Transformation |
-| **Zohra** | 53 | 6th (Scorpio) | Mars | Health, Service |
-| **Father** | ~65 | 8th (Scorpio) | Mars debilitated | Deep change |
-| **Ikram** | ~28-32 | 5th-9th | varies | varies |
-| **Ghofran** | ~26-30 | 3rd-7th | varies | varies |
+| **Kamel** | 30 | 7th (Sagittarius) | Jupiter ~~exalted~~ **(own sign)** | Partnerships |
+| **Kheireddine** | ~~31~~ **34** | ~~8th (Scorpio)~~ **11th (Aquarius)** | ~~Mars exalted~~ **Saturn** | ~~Transformation~~ **Community, Goals** |
+| **Zohra** | 53 | ~~6th (Scorpio)~~ **6th (Gemini)** | ~~Mars~~ **Mercury** | Health, Service |
+| **Father** | ~65 | ~~8th (Scorpio)~~ **6th (Libra)** | ~~Mars debilitated~~ **Venus** | ~~Deep change~~ **Health, Service** |
+| **Ikram** | ~~28-32~~ **28** | ~~5th-9th~~ **5th (Capricorn)** | ~~varies~~ **Saturn** | ~~varies~~ **Creativity** |
+| **Ghofran** | ~~26-30~~ **2** | ~~3rd-7th~~ **3rd (Libra)** | ~~varies~~ **Venus** | ~~varies~~ **Communication** |
+| **Sara** | *(new)* **22** | *(new)* **11th (Pisces)** | *(new)* **Jupiter** | *(new)* **Community, Goals** |
 
-**Pattern:** Everyone is activated by SCORPIO (Mars-ruled) in 2026. The entire family is undergoing TRANSFORMATION this year. This is not coincidence — it's a family-level karmic activation.
+*(engine re-derivation 2026-10-06: whole-sign house = age mod 12 + 1 from each member's engine ASC; dates/houses cross-checked against EXPANDED_FAMILY_ANALYSIS)*
+
+**Pattern:** ~~Everyone is activated by SCORPIO (Mars-ruled) in 2026. The entire family is undergoing TRANSFORMATION this year. This is not coincidence — it's a family-level karmic activation.~~ — **RETRACTED (engine): the 2026 time lords are Jupiter, Saturn, Mercury, Venus, Saturn, Venus, Jupiter — Mars rules nothing in this table, and only Kheireddine (Age-31 row, itself corrected) ever showed Scorpio. There is no family-level Scorpio/Mars activation.**
 
 ---
 
@@ -410,6 +389,8 @@ For each planet at X° in sign Y:
 
 ### KAMEL — D12 Chart
 
+<!-- TRIAGE (2026-10-06): every table in this D12 part is built from Version-A natal positions, and the output suspiciously equals the natal sign for every planet (the stated formula almost never does that). Kamel rows needing engine fixes: Moon Scorpio→Virgo 5°50', Venus Capricorn→Aries 6°43', Mars Aries→Aquarius 22°01', Saturn Aquarius→Pisces 2°17'. Pending full re-derivation — do not cite. -->
+
 | Planet | Natal Position | D12 Position | D12 Sign | Interpretation |
 |--------|---------------|--------------|----------|----------------|
 | Sun | Aquarius 22°26' | Aquarius 22°26' | Aquarius | Ancestral pattern: Innovation, humanitarianism |
@@ -422,9 +403,11 @@ For each planet at X° in sign Y:
 | Rahu | Virgo 25°09' | Virgo 25°09' | Virgo | Ancestral pattern: Service, perfection |
 | Ketu | Pisces 25°09' | Pisces 25°09' | Pisces | Ancestral pattern: Spiritual mastery |
 
-**Kamel's D12 Insight:** All planets remain in same signs in D12. This means Kamel's natal chart IS his ancestral pattern — he is living out his family karma directly. No hidden layer — what you see is what you inherited.
+**Kamel's D12 Insight:** ~~All planets remain in same signs in D12... what you see is what you inherited.~~ — **TRIAGE: rests on V-A positions and a same-sign output that looks like a computation artifact (see note above).**
 
 ### KHEIREDDINE — D12 Chart (Estimated)
+
+<!-- TRIAGE (2026-10-06): ALL natal rows below are Version-A and wrong vs engine — Sun Vir 7°46'→17°58', Moon Aquarius→Capricorn 0°20', Mercury Leo→Libra 2°04', Venus Leo→Libra 17°56', Mars Aries→Gemini 18°08', Jupiter Scorpio→Virgo 5°00', Saturn Aries→Capricorn 18°10', Rahu Libra→Sagittarius 1°20'. Entire table pending re-derivation — do not cite. -->
 
 | Planet | Natal Position | D12 Sign | Interpretation |
 |--------|---------------|----------|----------------|
@@ -437,29 +420,31 @@ For each planet at X° in sign Y:
 | Saturn | Aries 17°28' | Aries | Ancestral pattern: Discipline in action |
 | Rahu | Libra 15°55' | Libra | Ancestral pattern: Balance, beauty |
 
-**Kheireddine's D12 Insight:** Jupiter in Scorpio in D12 = ancestral pattern of DEEP TRANSFORMATION through wisdom. This family carries a karmic pattern of spiritual seeking through crisis.
+**Kheireddine's D12 Insight:** ~~Jupiter in Scorpio in D12 = ancestral pattern of DEEP TRANSFORMATION through wisdom...~~ — **RETRACTED: engine Jupiter = Virgo 5°00', not Scorpio; whole row-set is V-A (see table note).**
 
 ### ZOHRA — D12 Chart (Estimated)
 
+<!-- TRIAGE (2026-10-06): Moon row is wrong — engine Moon = Virgo 28°11' (Chitra), NOT Scorpio 22°4'. Sun/Jupiter/Saturn rows have correct signs (small degree drift vs engine 15°53'/17°27'/24°14'). Table pending re-derivation. -->
 | Planet | Natal Position | D12 Sign | Interpretation |
 |--------|---------------|----------|----------------|
 | Sun | Scorpio 14°49' | Scorpio | Ancestral pattern: Transformation |
-| Moon | Scorpio 22°4' | Scorpio | Ancestral pattern: Emotional depth |
+| Moon | ~~Scorpio 22°4'~~ **Virgo 28°11'** *(engine)* | ~~Scorpio~~ **Virgo** | ~~Emotional depth~~ **Service, discernment — pending re-derivation** |
 | Jupiter | Sagittarius 16°46' | Sagittarius | Ancestral pattern: Wisdom, expansion |
 | Saturn | Taurus 23°41' | Taurus | Ancestral pattern: Material stability |
 
-**Zohra's D12 Insight:** DOUBLE Scorpio in D12 (Sun + Moon) = ancestral pattern of INTENSE TRANSFORMATION. This family carries deep emotional karma. Zohra is the vehicle for this transformation.
+**Zohra's D12 Insight:** ~~DOUBLE Scorpio in D12 (Sun + Moon) = ancestral pattern of INTENSE TRANSFORMATION. This family carries deep emotional karma. Zohra is the vehicle for this transformation.~~ — **RETRACTED: engine Moon is Virgo, so there is no double-Scorpio; only the Scorpio Sun remains (and D12 itself is pending rebuild).**
 
 ### FATHER — D12 Chart (Estimated)
 
+<!-- TRIAGE (2026-10-06): only the Sun row has the right sign. Engine: Moon Virgo 8°04' (not Taurus), Jupiter Capricorn 9°22' (not Pisces), Saturn Capricorn 5°19' (not Gemini). Table pending re-derivation. -->
 | Planet | Natal Position | D12 Sign | Interpretation |
 |--------|---------------|----------|----------------|
 | Sun | Pisces 17°38' | Pisces | Ancestral pattern: Spiritual seeking |
-| Moon | Taurus 21°37' | Taurus | Ancestral pattern: Grounded nurturing |
-| Jupiter | Pisces 14°37' | Pisces | Ancestral pattern: Spiritual teaching |
-| Saturn | Gemini 1°37' | Gemini | Ancestral pattern: Communication discipline |
+| Moon | ~~Taurus 21°37'~~ **Virgo 8°04'** *(engine)* | ~~Taurus~~ **Virgo** | ~~Grounded nurturing~~ **Service, care — pending re-derivation** |
+| Jupiter | ~~Pisces 14°37'~~ **Capricorn 9°22'** *(engine)* | ~~Pisces~~ **Capricorn** | ~~Spiritual teaching~~ **Wisdom through structure — pending re-derivation** |
+| Saturn | ~~Gemini 1°37'~~ **Capricorn 5°19'** *(engine)* | ~~Gemini~~ **Capricorn** | ~~Communication discipline~~ **Endurance — pending re-derivation** |
 
-**Father's D12 Insight:** DOUBLE Pisces in D12 (Sun + Jupiter) = ancestral pattern of SPIRITUAL SEEKING. Father carries the family's spiritual karma. He is the source of the family's spiritual quest.
+**Father's D12 Insight:** ~~DOUBLE Pisces in D12 (Sun + Jupiter) = ancestral pattern of SPIRITUAL SEEKING. Father carries the family's spiritual karma. He is the source of the family's spiritual quest.~~ — **RETRACTED: engine Jupiter is Capricorn (in fall), so there is no double-Pisces; the Sun alone in Pisces does not support "the source of the family's spiritual quest" as written.**
 
 ---
 
@@ -469,61 +454,64 @@ For each planet at X° in sign Y:
 
 | Pattern | Members | Sign | Meaning |
 |---------|---------|------|---------|
-| **Scorpio** | Kamel (Moon), Zohra (Sun, Moon) | Scorpio | Family karma: Deep emotional transformation |
-| **Pisces** | Father (Sun, Jupiter), Kamel (Ketu) | Pisces | Family karma: Spiritual seeking, transcendence |
-| **Aquarius** | Kamel (Sun, Mercury, Saturn), Kheireddine (Moon) | Aquarius | Family karma: Innovation, humanitarianism |
-| **Aries** | Kamel (Mars), Kheireddine (Mars, Saturn) | Aries | Family karma: Courage, pioneering action |
-| **Virgo** | Kheireddine (Sun), Kamel (Rahu) | Virgo | Family karma: Service, perfection, healing |
+| **Scorpio** | ~~Kamel (Moon), Zohra (Sun, Moon)~~ **Zohra (Sun) only** *(engine: Kamel Moon & Zohra Moon are Virgo — they actually share VIRGO moons)* | Scorpio | ~~Family karma: Deep emotional transformation~~ Partially retracted — see cells |
+| **Pisces** | ~~Father (Sun, Jupiter)~~ **Father (Sun)**, Kamel (Ketu) *(engine: Father Jupiter = Capricorn)* | Pisces | Family karma: Spiritual seeking *(weaker — Sun + Ketu only)* |
+| **Aquarius** | Kamel (Sun, Mercury~~, Saturn~~), ~~Kheireddine (Moon)~~ *(engine: Saturn = Pisces; Kheir Moon = Capricorn)* | Aquarius | Family karma: Innovation *(Kamel's own stellium, not a family pattern)* |
+| **Aries** | ~~Kamel (Mars), Kheireddine (Mars, Saturn)~~ — **row RETRACTED** *(engine: Mars Aquarius / Mars Gemini / Saturn Capricorn — nobody shares Aries)* | — | — |
+| **Virgo** | Kheireddine (Sun), Kamel (Rahu) **✓ stands** (+ Ghofran Sun, Kamel & Zohra Moons per engine) | Virgo | Family karma: Service, perfection, healing |
+
+*(engine cross-check 2026-10-06 — only the Virgo row fully survives)*
 
 ### The Family's D12 Story
 
 **Layer 1: Pisces (Spiritual Seeking)**
-- Father's Sun + Jupiter in Pisces = he IS the spiritual seeker
-- Kamel's Ketu in Pisces = he inherits this spiritual quest
-- **Karmic Pattern:** The family seeks God through suffering (Pisces = dissolution, surrender)
+- Father's Sun ~~+ Jupiter~~ in Pisces = he IS the spiritual seeker *(engine: Jupiter = Capricorn — retracted)*
+- Kamel's Ketu in Pisces = he inherits this spiritual quest *(stands)*
+- **Karmic Pattern:** The family seeks God through suffering (Pisces = dissolution, surrender) *(weakened — Sun + Ketu only)*
 
-**Layer 2: Scorpio (Transformation)**
-- Zohra's Sun + Moon in Scorpio = she IS the transformation
-- Kamel's Moon in Scorpio = he inherits this emotional intensity
-- **Karmic Pattern:** The family transforms through emotional depth, not surface change
+**Layer 2: Scorpio (Transformation)** — **partially RETRACTED (engine)**
+- Zohra's Sun ~~+ Moon~~ in Scorpio = she IS the transformation *(engine: Zohra Moon = Virgo 28°11')*
+- ~~Kamel's Moon in Scorpio = he inherits this emotional intensity~~ — **engine Kamel Moon = Virgo 5°50'; mother and son actually share VIRGO moons (UP 3°14' apart)**
+- **Karmic Pattern:** ~~transforms through emotional depth~~ → *real pattern: shared Virgo Moon — care through service/discernment (pending re-derivation)*
 
 **Layer 3: Aquarius (Innovation)**
-- Kamel's Sun, Mercury, Saturn in Aquarius = he IS the innovator
-- Kheireddine's Moon in Aquarius = he shares this vision
-- **Karmic Pattern:** The family innovates through intellect, not emotion
+- Kamel's Sun, Mercury~~, Saturn~~ in Aquarius = he IS the innovator *(engine: Saturn = Pisces 2°17' — retracted)*
+- ~~Kheireddine's Moon in Aquarius~~ — **engine Kheir Moon = Capricorn 0°20' — retracted**
+- **Karmic Pattern:** The family innovates through intellect ~~(Aquarius + Kheir Moon)~~ → *weakened: Kamel's own stellium only*
 
-**Layer 4: Aries (Courage)**
-- Kamel's Mars in Aries, Kheireddine's Mars in Aries = both ARE warriors
-- **Karmic Pattern:** The family acts with courage, not hesitation
+**Layer 4: Aries (Courage)** — **RETRACTED (engine)**
+- ~~Kamel's Mars in Aries, Kheireddine's Mars in Aries = both ARE warriors~~ — **engine: Kamel Mars = Aquarius 22°01', Kheir Mars = Gemini 18°08'. No shared Aries; no warrior thread as written.**
+- ~~**Karmic Pattern:** The family acts with courage, not hesitation~~ — retracted
 
 ### The Complete Ancestral Blueprint
 
 ```
-FATHER (Pisces) ──── ZOHRA (Scorpio)
-    │                      │
-    ├── KHEIREDDINE (Virgo + Aquarius + Aries)
-    │       Service + Innovation + Courage
+FATHER (Pisces Sun) ──── ZOHRA (Scorpio Sun)
+    │                          │
+    ├── KHEIREDDINE (Virgo Sun + Cap Moon/Saturn + Gem Mars)
+    │       Service + Structure + (~~Courage~~ Gemini Mars)
     │
-    ├── KAMEL (Aquarius + Scorpio + Pisces + Aries)
-    │       Innovation + Transformation + Spirit + Courage
+    ├── KAMEL (Aquarius + Virgo + Pisces + Aries-Venus)
+    │       Innovation + Service + Spirit + (Venus in Aries)
+    │       ~~Scorpio/Mars-Aries labels corrected 2026-10-06~~
     │
-    ├── IKRAM (Virgo — estimated)
-    │       Service, healing
+    ├── IKRAM (Virgo ASC confirmed; Leo Sun)
+    │       (~~Service~~ Leo Sun: expression, warmth)
     │
-    ├── GHOFRAN (Virgo — estimated)
+    ├── GHOFRAN (Virgo Sun Hasta; Leo ASC)
     │       Service, forgiveness
     │
-    └── SARA (Data needed)
+    └── SARA (Taurus ASC — date uncertain, May 24 OR Jun 17 2004)
 ```
 
 **The Family Karma:**
-1. Father seeks spirit (Pisces)
-2. Mother transforms through depth (Scorpio)
-3. Children innovate through service (Aquarius + Virgo)
-4. All carry courage (Aries)
+1. Father seeks spirit (Pisces Sun) ✓
+2. Mother transforms through depth (Scorpio Sun) ✓
+3. Children innovate through service (~~Aquarius~~ **Aquarius Sun = Kamel** + Virgo = Kheir/Ghofran Sun) *(partially stands)*
+4. ~~All carry courage (Aries)~~ — **RETRACTED: no shared-Aries thread exists (engine Mars positions differ for everyone)**
 
 **The Family Mission:**
-Seek spirit → Transform through depth → Innovate through service → Act with courage
+Seek spirit → Transform through depth → Innovate through service ~~→ Act with courage~~ **(final step retracted)**
 
 ---
 
@@ -533,74 +521,76 @@ Seek spirit → Transform through depth → Innovate through service → Act wit
 
 | Technique | Theme | Confirmation |
 |-----------|-------|--------------|
-| Annual Profection | 7th House — Partnerships | Jupiter exalted in 7th |
-| Monthly Profection | 11th House — Community | Mars rules Aries |
-| Zodiacal Releasing (Fortune) | Leo — Creativity | Self-expression |
-| Zodiacal Releasing (Spirit) | Pisces — Spirituality | Transcendence |
+| Annual Profection | 7th House — Partnerships | Jupiter ~~exalted~~ **(own sign)** in 7th |
+| Monthly Profection | 11th House — Community *(July row; as of Oct 6 the active row is Oct 5–Nov 3 = **2nd house Cancer**)* | Mars rules Aries *(11th-row ruler only)* |
+| Zodiacal Releasing (Fortune) | Leo — Creativity | Self-expression — **TRIAGE: LOTS pending re-derivation (banner)** |
+| Zodiacal Releasing (Spirit) | Pisces — Spirituality | Transcendence — **TRIAGE: LOTS pending re-derivation (banner)** |
 | Triplicity Lords | Jupiter Phase — Expansion | Just entered |
-| Dasha | Mercury — Writing | Communication |
-| D12 | Same as natal | Living family karma |
-| Sect | Jupiter + Saturn strong | Day chart advantage |
+| Dasha | ~~Mercury — Writing~~ **Rahu MD (2014-10-23 → 2032-10-22), Venus bhukti 2026-05 → 2029-05** *(engine)* | Communication/~~Mercury~~ → **Rahu-activation period** |
+| D12 | Same as natal | Living family karma — **TRIAGE (see D12 part note)** |
+| Sect | ~~Jupiter + Saturn strong~~ **Jupiter strong (own sign); Saturn peregrine in Pisces** | Day chart advantage *(weakened)* |
 
-**ALL EIGHT TECHNIQUES say the same thing:** This is Kamel's year to PARTNER, EXPAND, TEACH, and WRITE. The timing is perfect.
+**~~ALL EIGHT TECHNIQUES say the same thing:~~** with the corrections above (Jupiter own-sign, real dasha = Rahu/Venus, LOTS/D12 under TRIAGE), **the surviving engine-verified read is: 7th-house profection with Jupiter in domicile — partnerships/teaching year, inside a Rahu Mahadasha.** The timing claim stands only on that narrower basis.
 
-### For Kheireddine (Age 31, 2026)
+### For Kheireddine (Age ~~31~~ **34**, 2026)
 
 | Technique | Theme | Confirmation |
 |-----------|-------|--------------|
-| Annual Profection | 8th House — Transformation | Mars exalted |
-| Triplicity Lords | Saturn Phase — Structure | Just entered |
-| D12 | Jupiter in Scorpio | Ancestral transformation |
-| Sect | Jupiter debilitated | Needs extra effort |
+| Annual Profection | ~~8th House — Transformation~~ **11th House — Community, Goals** | ~~Mars exalted~~ **Saturn (Aquarius time-lord)** |
+| Triplicity Lords | ~~Saturn Phase~~ — **TRIAGE: re-derive for Pisces rising (section table left Version A)** | pending |
+| D12 | ~~Jupiter in Scorpio~~ **retracted — Jupiter = Virgo; D12 pending rebuild** | ~~Ancestral transformation~~ |
+| Sect | ~~Jupiter debilitated~~ **Jupiter peregrine in Virgo; Saturn own-sign Capricorn** | ~~Needs extra effort~~ **Saturn-structured year** |
 
-**Theme:** Kheireddine is entering a period of STRUCTURE through TRANSFORMATION. The easy years (Venus phase) are over. Now he builds something lasting through crisis.
+**Theme:** ~~Kheireddine is entering a period of STRUCTURE through TRANSFORMATION. The easy years (Venus phase) are over. Now he builds something lasting through crisis.~~ — **corrected: 11th-house profection under Saturn — structure through community/networks and long-term goals, inside Rahu MD (to 2032-02-10). No 8th-house/crisis framing remains.**
 
 ### For Zohra (Age 53, 2026)
 
 | Technique | Theme | Confirmation |
 |-----------|-------|--------------|
-| Annual Profection | 6th House — Health/Service | Mars moderate |
-| Triplicity Lords | Jupiter Phase — Wisdom | Currently in |
-| D12 | Double Scorpio | Ancestral transformation |
-| Sect | Jupiter exalted + sect-strong | Very strong |
+| Annual Profection | 6th House — Health/Service **(Gemini — engine)** | ~~Mars moderate~~ **Mercury (time-lord)** |
+| Triplicity Lords | Jupiter Phase — Wisdom | Currently in — **TRIAGE: section table re-derived for Capricorn ASC pending** |
+| D12 | ~~Double Scorpio~~ **retracted — Moon is Virgo; D12 pending rebuild** | ~~Ancestral transformation~~ |
+| Sect | ~~Jupiter exalted~~ **Jupiter own-sign (Sagittarius), sect-strong** | Strong *(exaltation claim removed)* |
 
-**Theme:** Zohra is in her WISDOM period. Jupiter exalted gives her extraordinary spiritual authority. Her health focus is appropriate for 6th house profection.
+**Theme:** Zohra is in her WISDOM period. ~~Jupiter exalted gives~~ **Jupiter in its own sign gives** her spiritual authority *(weakened from "exalted")*. Her health focus is appropriate for 6th house profection. *(2026 time-lord = Mercury — communication/service, engine-verified.)*
 
 ### For Father (Age ~65, 2026)
 
 | Technique | Theme | Confirmation |
 |-----------|-------|--------------|
-| Annual Profection | 8th House — Deep Change | Mars debilitated |
-| Triplicity Lords | Moon Phase — Emotions | Currently in |
-| D12 | Double Pisces | Ancestral spirituality |
-| Sect | Jupiter exalted + sect-strong | Very strong |
+| Annual Profection | ~~8th House — Deep Change~~ **6th House — Health, Service (Libra — engine)** | ~~Mars debilitated~~ **Venus (time-lord)** |
+| Triplicity Lords | ~~Moon Phase~~ — **TRIAGE: re-derive for Gemini ASC (section table left Version A)** | pending |
+| D12 | ~~Double Pisces~~ **retracted — Jupiter = Capricorn; D12 pending rebuild** | ~~Ancestral spirituality~~ |
+| Sect | ~~Jupiter exalted + sect-strong~~ **Jupiter IN FALL (Capricorn 9°22'); Saturn own-sign** | ~~Very strong~~ **Jupiter needs care; Saturn is the strength** |
 
-**Theme:** Father is in his FINAL life phase (Moon). His spiritual authority (Jupiter exalted) is at its peak. The 8th house profection suggests deep transformation — possibly health-related.
+**Theme:** ~~Father is in his FINAL life phase (Moon). His spiritual authority (Jupiter exalted) is at its peak. The 8th house profection suggests deep transformation — possibly health-related.~~ — **corrected: 6th-house profection under Venus — health, daily work, service focus for the year. Jupiter's exaltation and the 8th-house framing are both retracted (Jupiter is in fall; ASC is Gemini).** *(provisional chart — date unconfirmed.)*
 
 ---
 
 ## PRACTICAL TIMELINE: FAMILY ACTIVATION
 
-### 2026 — The Year of Family Transformation
+> **Engine correction (2026-10-06):** Kamel's monthly rows below are consistent with his engine-confirmed Gemini ASC monthly table. **All Kheireddine monthly rows are Version A** (age 31 / Aug-24-birthday base) — his engine profection year starts Oct 4, base 11th Aquarius/Saturn, so these rows need re-derivation before citing. Mars/Scorpio claims retracted.
+
+### 2026 — The Year of ~~Family Transformation~~ **Family Profection Updates**
 
 **July 2026:**
-- Kamel: 11th house monthly (Community, Goals)
-- Kheireddine: 6th house monthly (Health, Work)
-- Both activated by Mars (Scorpio rulership)
+- Kamel: 11th house monthly (Community, Goals) ✓
+- ~~Kheireddine: 6th house monthly (Health, Work)~~ — **TRIAGE: V-A row (wrong base)**
+- ~~Both activated by Mars (Scorpio rulership)~~ — **RETRACTED: no shared Mars activation; Kheir's 2026 time-lord is Saturn**
 
 **August 2026:**
-- Kamel: 12th house monthly (Spirituality)
-- Kheireddine: 7th house monthly (Partnerships)
-- Both activated by spiritual themes
+- Kamel: 12th house monthly (Spirituality) ✓
+- ~~Kheireddine: 7th house monthly (Partnerships)~~ — **TRIAGE: V-A row (wrong base)**
+- ~~Both activated by spiritual themes~~ — weakened: no engine-verified shared activation
 
 **September 2026:**
-- Kamel: 1st house monthly (Identity)
-- Kheireddine: 8th house monthly (Transformation)
-- Identity meets transformation
+- Kamel: 1st house monthly (Identity) ✓
+- ~~Kheireddine: 8th house monthly (Transformation)~~ — **TRIAGE: V-A row (wrong base)**
+- ~~Identity meets transformation~~ — pending Kheir monthly re-derivation
 
-**The Pattern:** The family is undergoing SIMULTANEOUS transformation in 2026. This is a family-level karmic event.
+**The Pattern:** ~~The family is undergoing SIMULTANEOUS transformation in 2026. This is a family-level karmic event.~~ — **RETRACTED (engine): 2026 time-lords are Jupiter (Kamel), Saturn (Kheir), Mercury (Zohra), Venus (Father, Ghofran), Saturn (Ikram), Jupiter (Sara) — no common Mars/Scorpio activation, no "simultaneous transformation" signature.**
 
 ---
 
-*Last Updated: July 27, 2026*
-*Next Review: When birth data for Ikram, Ghofran, Sara is collected*
+*Last Updated: 2026-10-06 (engine correction pass — see top banner and inline retractions)*
+*Next Review: When Sara's birth date conflict (May 24 vs June 17, 2004) is resolved — Ikram (1998-09-08) and Ghofran (2024-09-27) data are now known* 

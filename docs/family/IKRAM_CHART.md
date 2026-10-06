@@ -5,7 +5,9 @@
 > **Birth Data:** September 8, 1998, 08:00, El Bayadh, Algeria
 > **Coordinates:** 33.06°N, 1.00°E
 > **Ayanamsa:** Lahiri (Chitrapaksha) — 23°47'
-> **Last Updated:** 2026-07-20
+> **Last Updated:** 2026-10-06
+
+> **Engine correction (2026-10-06):** Positions rebuilt from `frontend/data/family.json` (sweph + Lahiri). Superseded: Moon Virgo 15°40 Hasta, Jupiter Virgo 18°28 Hasta, Venus Virgo 6°47, Saturn Pisces, Rahu Aquarius, ASC Virgo 28° — plus the "Moon Hasta shared with Kheireddine" claims built on them.
 
 ---
 
@@ -14,9 +16,9 @@
 | Field | Value | Confidence |
 |-------|-------|------------|
 | Date | September 8, 1998 | ✅ Verified |
-| Time | 08:00 | ✅ Confirmed |
+| Time | 08:00 | ⚠️ Approximate (engine: time_approximate) |
 | Location | El Bayadh, Algeria | ✅ Verified |
-| Ascendant | 28° Virgo | ✅ Calculated |
+| Ascendant | 8°50' Virgo (Uttara Phalguni Pada 4) | ⚠️ Depends on birth time |
 
 ---
 
@@ -26,17 +28,18 @@
 
 | Planet | Sign | Degree | Nakshatra | Pada | House | Strength |
 |--------|------|--------|-----------|------|-------|----------|
-| ☉ Sun | ♌ Leo | 21°22' | Purva Phalguni | 2 | 12th | Moderate (friendly sign, hidden house) |
-| ☽ Moon | ♍ Virgo | 15°40' | Hasta | 2 | 1st | Strong (own sign, friendly nakshatra) |
-| ☿ Mercury | ♌ Leo | 06°04' | Magha | 2 | 12th | Moderate (inimical sign, hidden house) |
-| ♀ Venus | ♍ Virgo | 06°47' | Uttara Phalguni | 4 | 1st | Strong (friendly sign, auspicious nakshatra) |
-| ♂ Mars | ♋ Cancer | 22°31' | Ashlesha | 4 | 11th | Debilitated (fallen in Cancer) |
-| ♃ Jupiter | ♍ Virgo | 18°28' | Hasta | 3 | 1st | Strong (friendly sign, skill-oriented nakshatra) |
-| ♄ Saturn | ♓ Pisces | 06°39' | Uttarabhadra | 2 | 7th | Strong (own sign, spiritual nakshatra) |
+| ☉ Sun | ♌ Leo | 21°36' | Purva Phalguni | 3 | 12th | Moderate (friendly sign, hidden house) |
+| ☽ Moon | ♓ Pisces | 16°47' | Revati | 1 | 7th | Good (friendly sign, Mercury-ruled nakshatra) |
+| ☿ Mercury | ♌ Leo | 06°31' | Magha | 2 | 12th | Moderate (inimical sign, hidden house) |
+| ♀ Venus | ♌ Leo | 08°00' | Magha | 3 | 12th | Moderate (inimical sign, friendly nakshatra) |
+| ♂ Mars | ♋ Cancer | 17°58' | Ashlesha | 1 | 11th | Debilitated (fallen in Cancer) |
+| ♃ Jupiter | ♓ Pisces | 00°15' | Purva Bhadra | 4 | 7th | Strong (own sign, early degree) |
+| ♄ Saturn | ♈ Aries | 09°19' | Ashwini | 3 | 8th | Debilitated (fallen in Aries) |
 | ♅ Uranus | ♓ Pisces | 12°30' | Uttarabhadra | 4 | 7th | — |
 | ♆ Neptune | ♒ Aquarius | 15°20' | Shatabhisha | 2 | 6th | — |
 | ♇ Pluto | ♎ Libra | 03°49' | Chitra | 2 | 2nd | — |
-| ☊ Rahu | ♒ Aquarius | 18°53' | Purva Bhadra | 3 | 6th | — |
+| ☊ Rahu | ♌ Leo | 06°38' | Magha | 2 | 12th | — |
+| ☋ Ketu | ♒ Aquarius | 06°38' | Dhanishta | 4 | 6th | — |
 | ⚷ Chiron | ♎ Libra | 19°43' | Swati | 4 | 2nd | — |
 | ☋ Lilith | ♎ Libra | 15°13' | Swati | 2 | 2nd | — |
 
@@ -45,10 +48,10 @@
 | Field | Value |
 |-------|-------|
 | Rising Sign | Virgo (Kanya) |
-| Rising Degree | 28° |
-| Ascendant Nakshatra | Hasta (Pada 4) |
+| Rising Degree | 8°50' |
+| Ascendant Nakshatra | Uttara Phalguni (Pada 4) |
 | Ascendant Lord | Mercury (in 12th house Leo) |
-| Navamsa Ascendant | Gemini (Mithuna) |
+| Navamsa Ascendant | Not engine-verified (recompute when birth time confirmed) <!-- TRIAGE: D9 not in truth table --> |
 
 ---
 
@@ -66,44 +69,42 @@
     │ ♐  │        D1 RASI             │ ♒  │
     │Sag │      VIRGO RISING          │Aqua│
     │    │                             │    │
-    │    │   ☽ Moon  ♀ Venus          │♆☊  │
-    │    │    15°40'  06°47' Virgo     │Shat│
-    │    │     (Hasta P.2)            │P.B.│
+    │    │   ☉ Sun  ☿ Mercury         │♆☊  │
+    │    │   21°36'  6°31' Leo         │Shat│
+    │    │   (12th house)             │Dha │
     ├────┤                             ├────┤
     │    │                             │    │
     │ 3rd│                             │1st │
     │    │                             │    │
-    │ ♑  │                             │ ♍  │
-    │Cap │                             │Vir │
+    │ ♏  │                             │ ♍  │
+    │Sco │                             │Vir │
     │    │                             │    │
-    │    │                             │♃    │
-    │    │                             │18°28│
-    │    │                             │Hasta│
+    │    │                             │(ASC│
+    │    │                             │8°50│
     └────┤                             ├────┘
          │         7th House           │
          │      ♓ Pisces               │
-         │   ♄ Saturn  ♅ Uranus        │
-         │    (Uttarabhadra)           │
+         │   ☽ Moon  ♃ Jupiter  ♅ Uranus│
+         │   16°47' Revati  0°15' P.B.  │
          └─────────────────────────────┘
 ```
 
 **House Distribution:**
-- 1st (Virgo): Moon, Venus, Jupiter
+- 1st (Virgo): ASC (empty)
 - 2nd (Libra): Pluto, Chiron, Lilith
-- 6th (Aquarius): Neptune, Rahu
-- 7th (Pisces): Saturn, Uranus
+- 6th (Aquarius): Neptune, Ketu
+- 7th (Pisces): Moon, Jupiter, Uranus
+- 8th (Aries): Saturn
 - 11th (Cancer): Mars
-- 12th (Leo): Sun, Mercury
+- 12th (Leo): Sun, Mercury, Venus, Rahu
 
 ---
 
 ## House Analysis (Whole Sign)
 
 ### 1st House — Virgo (Self, Personality)
-- **Moon in Hasta Pada 2** — Skillful, dexterous, craft-oriented personality
-- **Venus in Uttara Phalguni Pada 4** — Warm, generous, loyal in relationships
-- **Jupiter in Hasta Pada 3** — Wise, practical, teaching-oriented
-- **Effect:** Triple planet stellium in 1st house — strong, magnetic personality. Practical, service-oriented, with natural teaching abilities. Moon+Jupiter in Hasta creates "Gaja Kesari Yoga" (elephant quality) — wisdom, respect, and prosperity.
+- **Empty (ASC at 8°50', Uttara Phalguni Pada 4)** — ruled by Mercury (in 12th house Leo)
+- **Effect:** Analytical, service-oriented identity; self-expression filtered through the 12th house (behind-the-scenes, spiritual, or foreign-linked work). Rising pada in Uttara Phalguni adds warmth and loyalty to the Virgo reserve.
 
 ### 2nd House — Libra (Wealth, Family, Speech)
 - **Pluto in Chitra Pada 2** — Transformative wealth patterns, artistic expression
@@ -111,160 +112,163 @@
 - **Lilith in Swati Pada 2** — Hidden family patterns, independence in finances
 - **Effect:** Complex family wealth dynamics. Potential for healing through artistic expression. Speech is persuasive and transformative.
 
-### 3rd House — Capricorn (Siblings, Communication, Courage)
-- **Empty** — ruled by Saturn (in 7th house)
-- **Effect:** Sibling relationships connected to marriage/partnership dynamics. Communication is disciplined and structured.
+### 3rd House — Scorpio (Siblings, Communication, Courage)
+- **Empty** — ruled by Mars (in 11th house)
+- **Effect:** Sibling relationships connected to community and gains. Communication is probing and private (Scorpio).
 
-### 4th House — Aquarius (Home, Mother, Emotional Security)
-- **Neptune in Shatabhisha Pada 2** — Spiritual home environment, potential for confusion about roots
-- **Rahu in Purva Bhadra Pada 3** — Unconventional home life, foreign connections
-- **Effect:** Home life is unconventional and possibly spiritual. May live abroad or in a non-traditional household. Mother may be spiritual or unconventional.
+### 4th House — Sagittarius (Home, Mother, Emotional Security)
+- **Empty** — ruled by Jupiter (in 7th house)
+- **Effect:** Home life is philosophical and freedom-loving; emotional security through partnership (Jupiter in 7th).
 
-### 5th House — Aries (Creativity, Children, Intelligence)
-- **Empty** — ruled by Mars (debilitated in 11th)
-- **Effect:** Creative expression through community work. Children may bring challenges but also transformation.
+### 5th House — Capricorn (Creativity, Children, Intelligence)
+- **Empty** — ruled by Saturn (in 8th house)
+- **Effect:** Creative expression through depth and shared resources; disciplined intelligence.
 
-### 6th House — Taurus (Enemies, Health, Service)
-- **Empty** — ruled by Venus (in 1st house)
-- **Effect:** Health is generally strong (Venus in 1st). Service-oriented work.
+### 6th House — Aquarius (Enemies, Health, Service)
+- **Neptune in Shatabhisha Pada 2** — Spiritual service, potential for confusion about health routines
+- **Ketu in Dhanishta Pada 4** — Detachment from conflict; spiritual approach to obstacles
+- **Effect:** Service has an unconventional, spiritual flavor. Health matters may feel confusing at times (Neptune); Ketu reduces enemy friction.
 
-### 7th House — Gemini (Marriage, Partnership)
+### 7th House — Pisces (Marriage, Partnership)
+- **Moon in Revati Pada 1** — Nurturing, adaptive partnership; emotions expressed through relationship
+- **Jupiter in Purva Bhadra Pada 4** — Wise, philosophical partner; own-sign Jupiter
+- **Uranus in Uttarabhadra Pada 4** — Unconventional elements in partnership
+- **Effect:** Partnership is central to life (three bodies in 7th). Moon+Jupiter here make the partner a source of emotional wisdom; Jupiter in own sign is a strong marriage indicator. Moon and Jupiter are in different nakshatras (Revati / Purva Bhadra) — not a "Hasta double."
+
+### 8th House — Aries (Transformation, Longevity, Occult)
+- **Saturn in Ashwini Pada 3** — Debilitated Saturn; slow, headlong confrontations with transformation
+- **Effect:** Depth work is impulsive at first, then disciplined. Shares a sign with Saturn's debilitation — transformation lessons come through patience (Saturn) with Aries' urgency.
+
+### 9th House — Taurus (Father, Fortune, Dharma)
+- **Empty** — ruled by Venus (in 12th house)
+- **Effect:** Fortune and dharma expressed through creative/artistic or behind-the-scenes paths (Venus in 12th).
+
+### 10th House — Gemini (Career, Status, Public Image)
 - **Empty** — ruled by Mercury (in 12th house)
-- **Effect:** Marriage partner may be connected to foreign lands or spiritual pursuits. Communication in marriage is important.
+- **Effect:** Career may involve behind-the-scenes, spiritual, or healing professions. Public image is service-oriented.
 
-### 8th House — Cancer (Transformation, Longevity, Occult)
-- **Mars in Ashlesha Pada 4** — Debilitated Mars in transformative house. Intense emotional transformation through relationships. Potential for occult interests.
-- **Effect:** Deep emotional transformations. Sexual energy is intense but may be frustrated. Healing through emotional mastery.
-
-### 9th House — Leo (Father, Fortune, Dharma)
-- **Sun in Purva Phalguni Pada 2** — Creative fortune, artistic dharmic path
-- **Mercury in Magha Pada 2** — Ancestral wisdom, authoritative communication
-- **Effect:** Father figure is creative and authoritative. Fortune through artistic or creative pursuits. Dharma is connected to ancestral traditions.
-
-### 10th House — Virgo (Career, Status, Public Image)
-- **Empty** — ruled by Mercury (in 12th house)
-- **Effect:** Career may involve behind-the-scenes work, spiritual or healing professions. Public image is service-oriented.
-
-### 11th House — Libra (Gains, Friends, Aspirations)
-- **Empty** — ruled by Venus (in 1st house)
-- **Effect:** Gains come through personal charm and relationships. Friends are artistic and balanced.
+### 11th House — Cancer (Gains, Friends, Aspirations)
+- **Mars in Ashlesha Pada 1** — Debilitated Mars; intense, emotionally-charged gains and social drives
+- **Effect:** Ambitions are entwined with emotional currents. Friendships can be intense; channel Mars carefully in group settings.
 
 ### 12th House — Leo (Loss, Liberation, Foreign Lands)
-- **Sun in Purva Phalguni Pada 2** — Creative loss, spiritual liberation through art
+- **Sun in Purva Phalguni Pada 3** — Creative loss, spiritual liberation through art
 - **Mercury in Magha Pada 2** — Ancestral communication in isolation
-- **Effect:** Spiritual liberation through creative expression. Foreign connections likely. May work in isolation or behind-the-scenes.
+- **Venus in Magha Pada 3** — Charm expressed behind the scenes; artistic solitude
+- **Rahu in Magha Pada 2** — Ambition channeled through hidden or foreign arenas
+- **Effect:** Strong 12th-house emphasis — spiritual liberation through creative expression. Foreign connections likely. May work in isolation or behind-the-scenes.
 
 ---
 
 ## Nakshatra Analysis
 
-### Moon in Hasta (Pada 2) — The Skillful Hand
-- **Symbol:** Hand, fist, tool
-- **Deity:** Savitar (Solar creative force)
+### Moon in Revati (Pada 1) — The Star of Liberation
+- **Symbol:** Fish, drum, pair of fish
+- **Deity:** Pushan (Nourisher of the herd)
 - **Quality:** Sattvic
-- **Interpretation:** Craft-oriented, dexterous, practical. Emotions expressed through hands. Natural healer through touch. Same nakshatra as Kheireddine — sibling bond through shared nakshatra energy.
-- **Career:** Craftsmanship, healing, manual arts, teaching
+- **Interpretation:** Compassionate, adaptable, emotionally attuned to partners (Moon in 7th). Natural caretaker in relationship. NOT Hasta — Kheireddine's Moon is Uttara Ashadha; there is no shared-Moon-nakshatra bond with him (that claim was built on wrong positions).
+- **Career:** Healing, counseling, spiritual care, artistic pursuits
 
-### Venus in Uttara Phalguni (Pada 4) — The Patron's Star
-- **Symbol:** Back legs of bed, hammock
-- **Deity:** Aryaman (God of patronage)
-- **Quality:** Sattvic
-- **Interpretation:** Warm, generous, loyal. Attracts wealth through partnerships. Natural host and patron. Strong marriage indicators.
-- **Career:** Hospitality, partnerships, counseling, HR
+### Venus in Magha (Pada 3) — The Ancestral Throne
+- **Symbol:** Throne, palanquin
+- **Deity:** Pitris (Ancestors)
+- **Quality:** Rajasic
+- **Interpretation:** Warm, generous, loyal. Charm carries ancestral dignity. In Leo (inimical sign) but in the 12th — affection expressed privately or through creative solitude.
+- **Career:** Hospitality, partnerships, counseling, creative direction
 
-### Jupiter in Hasta (Pada 3) — The Skillful Hand
-- **Deity:** Savitar
-- **Quality:** Sattvic
-- **Interpretation:** Practical wisdom, teaching through demonstration. Moon+Jupiter conjunction creates Gaja Kesari Yoga — wisdom, respect, and prosperity.
-- **Career:** Teaching, healing, counseling, craftsmanship
+### Jupiter in Purva Bhadra (Pada 4) — The Fire Star
+- **Symbol:** Front legs of funeral cot
+- **Deity:** Aja Ekapada
+- **Quality:** Tamasic
+- **Interpretation:** Own-sign Jupiter in the 7th — philosophical wisdom expressed through partnership. Intense, transformational teacher-quality in relationships.
+- **Career:** Teaching, counseling, philosophy, spiritual guidance
 
-### Sun in Purva Phalguni (Pada 2) — The Creative Star
+### Sun in Purva Phalguni (Pada 3) — The Creative Star
 - **Symbol:** Front legs of bed, hammock
 - **Deity:** Bhaga (God of fortune)
 - **Quality:** Rajasic
-- **Interpretation:** Creative fortune, artistic expression. Generous and warm-hearted. Fortune through partnerships and creativity.
+- **Interpretation:** Creative fortune, artistic expression. Generous and warm-hearted. Fortune through partnerships and creativity — expressed in the 12th (behind the scenes).
 - **Career:** Arts, entertainment, hospitality, creative direction
 
 ### Mercury in Magha (Pada 2) — The Ancestral Throne
 - **Symbol:** Throne, palanquin
 - **Deity:** Pitris (Ancestors)
 - **Quality:** Rajasic
-- **Interpretation:** Authoritative communication, ancestral pride. Wisdom from honoring lineage. Same nakshatra as Kheireddine's Mercury — shared ancestral communication pattern.
+- **Interpretation:** Authoritative communication, ancestral pride. Wisdom from honoring lineage. NOT shared with Kheireddine — his Mercury is in Chitra (Libra); Ikram's is Magha (Leo).
 - **Career:** Leadership, ancestral traditions, government
 
-### Mars in Ashlesha (Pada 4) — The Embracing Serpent
+### Mars in Ashlesha (Pada 1) — The Embracing Serpent
 - **Deity:** Nagas
 - **Quality:** Tamasic
-- **Interpretation:** Debilitated Mars in emotional water sign. Frustrated energy, potential for passive-aggressive behavior. Transformation through emotional mastery.
+- **Interpretation:** Debilitated Mars in emotional water sign, in the 11th house of gains and community. Frustrated energy, potential for passive-aggressive behavior in group settings. Transformation through emotional mastery.
 - **Career:** Healing arts, emotional intelligence work, therapy
 
-### Saturn in Uttarabhadra (Pada 2) — The Universal Star
-- **Symbol:** Front legs of funeral cot
-- **Deity:** Ahir Budhnya (Serpent of the deep)
-- **Quality:** Sattvic
-- **Interpretation:** Spiritual depth, universal compassion. Discipline through spiritual practice. Strong marriage indicator (Saturn in 7th).
-- **Career:** Spirituality, social work, humanitarian efforts, healing
+### Saturn in Ashwini (Pada 3) — The Horse's Head
+- **Symbol:** Horse's head
+- **Deity:** The Ashvins (Twin healers)
+- **Quality:** Tamasic
+- **Interpretation:** Debilitated Saturn — discipline and patience are life lessons, especially in transformation (8th house). Healing potential through the Ashvins once maturity arrives.
+- **Career:** Healing, crisis recovery, spiritual discipline
 
 ---
 
 ## Key Chart Patterns
 
-### 1. Triple 1st House Stellium (Moon + Venus + Jupiter)
-Three planets in the 1st house create a powerful personal presence:
-- **Moon** — Emotional sensitivity and nurturing
-- **Venus** — Charm, beauty, and artistic expression
-- **Jupiter** — Wisdom, teaching, and expansion
-- **Combined effect:** Natural teacher and healer. Magnetic personality. Practical wisdom. Gaja Kesari Yoga (Moon+Jupiter) brings respect and prosperity.
+### 1. Empty 1st House, Loaded 7th and 12th
+Identity (1st) is quiet and analytical; life weight sits in relationship (7th: Moon + Jupiter + Uranus) and the hidden/creative 12th (Sun + Mercury + Venus + Rahu):
+- **Relationship-centered** — Emotions and wisdom are lived through partnership
+- **Behind-the-scenes** — Real self-expression happens in private or foreign arenas
+- **Balance point:** Growth comes through others (7th) and solitude (12th), not self-assertion
 
-### 2. Hasta Double (Moon + Jupiter)
-Both Moon and Jupiter in Hasta nakshatra:
-- **Shared energy** — Craft-oriented, skillful, practical
-- **Gaja Kesari Yoga** — Elephant quality (wisdom, respect, longevity)
-- **Healing ability** — Natural through hands (touch therapy, massage, Reiki)
-- **Teaching gift** — Can explain complex things simply
+### 2. Moon + Jupiter in Pisces (7th House)
+Both Moon and Jupiter sit in Pisces in the partnership house:
+- **Emotional wisdom** — Partner is a source of guidance; nurturance through relationship
+- **Kendra from Moon** — Jupiter stands in a kendra (1st) from the Moon, so the Gaja Kesari *condition* holds — but the old "Moon+Jupiter in Hasta double" claim is wrong: Moon is Revati, Jupiter is Purva Bhadra
+- **Teaching gift** — Can explain complex things simply, especially in one-to-one settings
 
-### 3. Ashlesha Mars (Debilitated)
-Mars in the serpentine nakshatra in 8th house:
-- **Emotional intensity** — Deep transformations through relationships
-- **Frustrated energy** — Passive-aggressive tendencies
-- **Healing potential** — Can transform others through emotional intelligence
-- **Warning:** May attract intense or controlling partners
+### 3. Debilitated Mars (11th House) + Debilitated Saturn (8th House)
+Two debilitation placements:
+- **Emotional intensity in groups** — Mars in Ashlesha in 11th
+- **Patience lessons in transformation** — Saturn in Ashwini in 8th
+- **Healing potential** — Both can transform others through emotional intelligence once matured
+- **Warning:** May attract intense social circles; power struggles around shared resources
 
-### 4. 7th House Saturn (Strong)
-Saturn in own sign (Pisces) in 7th house:
-- **Mature marriage** — Partner is responsible, spiritual, possibly older
-- **Delayed but stable** — Marriage may come later but lasts
-- **Spiritual partnership** — Both grow through the relationship
-- **Karmic lesson** — Learning patience and commitment
+### 4. Strong Own-Sign Jupiter in 7th
+Jupiter in own sign (Pisces) in 7th house:
+- **Wise partnership** — Partner is responsible, philosophical, growth-oriented
+- **Spiritual relationship** — Both grow through the relationship
+- **Marriage indicator** — Own-sign Jupiter in 7th is one of the chart's strongest commitment markers
+- **Karmic lesson** — Learning to receive wisdom through partnership
 
 ---
 
 ## Personality Profile
 
 ### Strengths
-1. **Natural teacher** — Moon+Jupiter in Hasta creates teaching gift
-2. **Magnetic personality** — Triple stellium in 1st house
-3. **Practical wisdom** — Hasta nakshatra gives hands-on intelligence
-4. **Loyal partner** — Venus in Uttara Phalguni creates loyalty
-5. **Spiritual depth** — Saturn in 7th brings spiritual maturity
+1. **Relationship wisdom** — Moon+Jupiter in 7th gives emotional intelligence in partnerships
+2. **Analytical identity** — Virgo rising (ASC 8°50' UP P4) gives precision and loyalty
+3. **Creative solitude** — 12th-house Venus+Sun support artistic inner life
+4. **Loyal partner** — Venus in Magha creates dignified devotion
+5. **Growth through partnership** — Own-sign Jupiter in 7th brings philosophical mateship
 
 ### Challenges
-1. **Emotional frustration** — Debilitated Mars in 8th house
-2. **Home instability** — Rahu+Neptune in 4th house (unconventional home)
+1. **Emotional frustration** — Debilitated Mars in 11th (community tensions)
+2. **Patience lessons** — Debilitated Saturn in 8th (transformation takes time)
 3. **Hidden communication** — Mercury in 12th house (private thoughts)
-4. **Perfectionism** — Virgo stellium can be overly critical
+4. **Perfectionism** — Virgo rising can be overly critical
 5. **Family wealth issues** — Pluto+Chiron in 2nd house
 
 ### Career Indicators
-- **Strong 1st house** — Personal charisma, teaching, healing
-- **9th house Sun+Mercury** — Creative fortune, ancestral wisdom
-- **12th house emphasis** — Behind-the-scenes work, spiritual professions
+- **Virgo rising, Mercury in 12th** — Service, analysis, behind-the-scenes work
+- **12th house emphasis** — Spiritual professions, foreign-linked or isolated work
+- **7th house Moon+Jupiter** — Counseling, partnership-based professions
 - **Best careers:** Teaching, healing arts, counseling, hospitality, creative direction, spiritual guidance
 
 ### Relationship Indicators
-- **D9 Gemini Ascendant** — Marriage characterized by communication
-- **Saturn in 7th** — Mature, spiritual partner
-- **Venus in Uttara Phalguni** — Loyal, generous in love
+- **Saturn in 8th (debilitated)** — Transformation through patience, not old-age-partner tropes
+- **Own-sign Jupiter in 7th** — Wise, growth-oriented partner (strongest indicator)
+- **Moon in 7th** — Emotions lived through relationship; responsive partner
+- **Venus in Magha** — Loyal, dignified in love
 - **Mars in Ashlesha** — Intense sexual energy, need for emotional safety
 - **Best partner traits:** Responsible, spiritual, communicative, patient
 
@@ -276,48 +280,45 @@ Saturn in own sign (Pisces) in 7th house:
 
 | Factor | Kamel | Ikram | Synthesis |
 |--------|-------|-------|-----------|
-| Sun Sign | Aquarius 22° | Leo 21° | Opposition — complementary egos |
-| Moon Sign | Scorpio 5° | Virgo 15° | Water-Earth — emotional understanding |
-| Rising | Gemini 21° | Virgo 28° | Both analytical, communication-oriented |
-| Mercury | Aquarius 27° | Leo 6° | Opposition — different communication styles |
-| Venus | Capricorn 27° | Virgo 6° | Trine — shared practical love language |
-| Mars | Pisces 8° | Cancer 22° | Trine — emotional cooperation |
-| Jupiter | Aquarius 18° | Virgo 18° | Square — different growth paths |
-| Saturn | Aries 17° | Pisces 6° | Quincunx — adjustment needed |
-| Rahu | Sagittarius 25° | Aquarius 18° | Trine — similar life directions |
+| Sun Sign | Aquarius 22°26' | Leo 21°36' | Opposition (0°50') — complementary egos |
+| Moon Sign | Virgo 5°50' | Pisces 16°47' | No major aspect (orb too wide) — emotional worlds are quite different |
+| Rising | Gemini 21°31' | Virgo 8°50' | Both Mercury-ruled — analytical, communication-oriented |
+| Mercury | Aquarius 4°40' | Leo 6°31' | Opposition (1°51') — different communication styles |
+| Venus | Aries 6°43' | Leo 8°00' | Trine (1°17') — shared warm, expressive love language |
+| Mars | Aquarius 22°01' | Cancer 17°58' | Quincunx (4°03') — different action styles, adjustment needed |
+| Jupiter | Sagittarius 18°50' | Pisces 0°15' | No major aspect — growth paths simply differ |
+| Saturn | Pisces 2°17' | Aries 9°19' | No major aspect — no shared discipline signature |
+| Rahu | Virgo 25°10' | Leo 6°38' | No major aspect — separate life-direction axes |
 
 ### Key Synastry Themes
 
-1. **Sun Opposition** — Kamel's Aquarius Sun opposes Ikram's Leo Sun. This creates complementary energy — Kamel is humanitarian and detached, Ikram is creative and warm. They balance each other but may clash on ego matters.
+1. **Sun Opposition** — Kamel's Aquarius Sun opposes Ikram's Leo Sun (orb 0°50' — tight). Complementary energy: Kamel is humanitarian and detached, Ikram is creative and warm. They balance each other but may clash on ego matters.
 
-2. **Mercury Opposition** — Kamel's Aquarius Mercury (innovative, detached) opposes Ikram's Leo Mercury (dramatic, authoritative). Different communication styles — Kamel is analytical, Ikram is expressive. Can learn from each other.
+2. **Mercury Opposition** — Kamel's Aquarius Mercury (innovative, detached) opposes Ikram's Leo Mercury (dramatic, authoritative), orb 1°51'. Different communication styles — Kamel is analytical, Ikram is expressive. Can learn from each other.
 
-3. **Venus Trine** — Kamel's Capricorn Venus (practical, structured) trines Ikram's Virgo Venus (practical, detailed). Both value stability and practicality in love. Easy emotional rapport.
+3. **Venus Trine** — Kamel's Aries Venus (direct, adventurous) trines Ikram's Leo Venus (warm, generous), orb 1°17'. Both love with enthusiasm and playfulness. Easy romantic/familial rapport.
 
-4. **Mars Trine** — Kamel's Pisces Mars (spiritual action) trines Ikram's Cancer Mars (emotional action). Both approach action through feelings. Good for cooperative projects.
-
-5. **Jupiter Square** — Kamel's Aquarius Jupiter (expansion through innovation) squares Ikram's Virgo Jupiter (expansion through service). Different growth paths — Kamel seeks freedom, Ikram seeks perfection. Can create tension but also growth.
+4. **Mars Quincunx** — Kamel's Aquarius Mars (detached, cause-driven) quincunx Ikram's Cancer Mars (emotional, protective), orb 4°03'. Different approaches to action — needs conscious adjustment rather than flowing cooperation (the old "Mars trine" was built on wrong positions).
 
 ### Sibling Dynamics
 
 - **Age Gap:** Ikram is 2 years younger (born 1998 vs Kamel 1996)
 - **Role:** Ikram as younger sister carries Venusian energy (charm, creativity)
-- **Kamel's Moon in Scorpio** — Deep emotional bond, protective
-- **Ikram's Moon in Virgo** — Practical, analytical approach to sibling relationship
-- **Shared nakshatra:** Both have Moon in Hasta — craft-oriented, skillful minds
-- **D3 Analysis:** Both have strong Virgo energy — shared practical intelligence
+- **Kamel's Moon in Virgo (Uttara Phalguni)** — Grounded emotional bond; practical care
+- **Ikram's Moon in Pisces (Revati, 7th)** — Emotionally reactive and partner-oriented
+- **Shared ruling planet:** Both risings are Mercury-ruled (Gemini/Virgo) — shared analytical style; there is NO shared-Moon-nakshatra (old "both Moon in Hasta" claim is retracted)
+- **Shared nakshatra threads that do hold:** none claimed beyond Mercury-ruled ascendants <!-- TRIAGE: no engine-verified nakshatra share between Kamel and Ikram -->
 
 ### Potential Challenges
 1. Sun opposition — Ego clashes
 2. Mercury opposition — Communication misunderstandings
-3. Jupiter square — Different growth philosophies
-4. Saturn quincunx — Different approaches to discipline
+3. Mars quincunx — Different action styles (old "Jupiter square / Saturn quincunx / Rahu trine" retracted — no such aspects between these positions)
 
 ### Potential Strengths
-1. Venus trine — Easy emotional rapport
-2. Mars trine — Emotional cooperation
-3. Shared Hasta Moon — Craft-oriented bond
-4. Rahu trine — Similar life directions
+1. Venus trine — Warm mutual affection
+2. Mercury-ruled ascendants — Analytical rapport
+3. Sun opposition — Complementary egos when acknowledged
+4. (Old "shared Hasta Moon" and "Rahu trine" strengths retracted)
 
 ---
 
@@ -325,24 +326,26 @@ Saturn in own sign (Pisces) in 7th house:
 
 ### Position in Family
 - **Birth Order:** Second child (2 years younger than Kamel)
-- **Sibling Role:** Creative, charming younger sister (Venus in 1st)
-- **Marital Status:** Married (Saturn in 7th indicates mature marriage)
+- **Sibling Role:** Creative, charming younger sister (Venus in 12th Magha, private warmth)
+- **Marital Status:** Married (7th-house Moon+Jupiter+Uranus indicate partnership as life center)
 
 ### Key Family Themes
-1. **Triple 1st house stellium** — Strong personal presence, may overshadow siblings
-2. **12th house Sun+Mercury** — Spiritual or behind-the-scenes family role
-3. **7th house Saturn** — Marriage is a major life theme
-4. **4th house Rahu+Neptune** — Unconventional home life, possible foreign connections
+1. **Relationship-centered** — Moon+Jupiter+Uranus in 7th: partnership shapes the family role
+2. **12th house Sun+Mercury+Venus+Rahu** — Spiritual or behind-the-scenes family role
+3. **7th/8th house emphasis** — Marriage and transformation are major life themes
+4. **Analytical identity** — Virgo rising keeps her precise and service-minded
 
 ### Potential Family Issues
-- Home life instability (Rahu+Neptune in 4th)
+- Intensity in community/friendship circles (debilitated Mars in 11th)
+- Slow-maturing transformation lessons (debilitated Saturn in 8th)
 - Family wealth transformation (Pluto in 2nd)
-- Emotional frustration in relationships (Mars in Ashlesha)
 - Hidden family patterns (Lilith in 2nd)
 
 ---
 
 ## Vimshottari Dasha Periods
+
+<!-- TRIAGE: Venus Mahadasha dates below are from the old (pre-engine) analysis and are NOT in the truth table. Verify against engine-computed Vimshottari before relying on sub-period dates. -->
 
 ### Current Dasha: Venus Mahadasha (Sep 2008 — Sep 2028)
 
@@ -378,20 +381,20 @@ Ikram is currently in her **Venus Mahadasha** — a 20-year period ruled by the 
 
 ### Dharma (Life Purpose)
 - **Sun in Purva Phalguni** — Creative fortune, artistic dharmic path
-- **Jupiter in Hasta** — Teaching through practical demonstration
-- **Saturn in Uttarabhadra** — Spiritual depth, universal compassion
+- **Jupiter in Purva Bhadra (own sign, 7th)** — Teaching and wisdom through partnership
+- **Moon in Revati (7th)** — Compassionate care as spiritual practice
 
 ### Karma (Lessons)
-- **Mars in Ashlesha** — Mastering emotional frustration
-- **Rahu in 4th** — Finding unconventional home/spiritual roots
+- **Mars in Ashlesha (11th)** — Mastering emotional frustration in groups
+- **Saturn in Ashwini (8th)** — Patience through transformation
 - **Mercury in 12th** — Finding voice through isolation
 
 ### Spiritual Practices Suitable
-1. **Yoga** — Virgo stellium + Hasta = physical practice
-2. **Art therapy** — Venus in Uttara Phalguni + Purva Phalguni Sun
-3. **Healing arts** — Moon+Jupiter in Hasta = natural healer
+1. **Yoga** — Virgo rising = physical precision in practice
+2. **Art therapy** — Venus in Magha + Purva Phalguni Sun
+3. **Counseling** — Moon+Jupiter in 7th = wisdom through one-to-one
 4. **Meditation** — Mercury in 12th = contemplative practice
-5. **Teaching** — Jupiter in Hasta = practical wisdom sharing
+5. **Teaching** — Own-sign Jupiter in 7th = practical wisdom shared in dialogue
 
 ---
 
@@ -407,12 +410,11 @@ Ikram is currently in her **Venus Mahadasha** — a 20-year period ruled by the 
 
 ## Research Notes
 
-- **Ephemeris Source:** astro-seek.com September 1998 ephemeris
+- **Ephemeris Source:** sweph (Swiss Ephemeris) + Lahiri ayanamsa via project engine (`frontend/data/family.json`)
 - **Ayanamsa:** Lahiri (Chitrapaksha) — standard for Vedic astrology
 - **House System:** Whole Sign (Parashara)
-- **Divisional Charts:** D3 (Drekkana), D9 (Navamsa) calculated manually
-- **Dasha System:** Vimshottari (120-year cycle)
-- **Special Yoga:** Gaja Kesari Yoga (Moon+Jupiter in Hasta)
+- **Dasha System:** Vimshottari (120-year cycle) — dates not engine-verified
+- **Retracted Yoga:** "Gaja Kesari Yoga (Moon+Jupiter in Hasta)" — Moon and Jupiter are both in Pisces but different nakshatras (Revati / Purva Bhadra); the kendra-from-Moon condition still holds
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Rahu/Ketu Nuances, Fixed Stars, Egyptian Terms, Decans, Derivative Houses, Planetary Joy, Antiscia**
 > **Last Updated:** 2026-10-06
-> **Individuals:** Kamel, Kheireddine, Zohra, Father, Ikram (est.), Ghofran (est.), Sara (est.)
+> **Individuals:** Kamel, Kheireddine, Zohra, Father, Ikram, Ghofran, Sara *(dates confirmed 2026-10-06; Oumkeltoum Rahu section absent from Part 1 — see engine notes in sibling files)*
 
 > ⚠️ **CORRECTION 2026-10-06:** Kamel's Moon = **Virgo 5°50' Uttara Phalguni H4** (Version A said Scorpio 5°50' — the "6°23'" value was the buggy Python engine). All Kamel "Moon Scorpio 5°/22°", "Venus Capricorn 6°", "Mars Aries 18°", "Saturn Aquarius 2°" aspect/derivative-house/antiscia rows, and "Double Scorpio / Moon Spica" notes below = Version A, pending re-derivation (todo 3). Kamel's dasha lines in this file are already Version B. Zohra/Father/other-members' placements pending todo-3 triage.
 
@@ -171,7 +171,7 @@
 
 ### Rahu/Ketu Dasha Timing
 
-**Current Rahu Dasha:** Ended (was ~2005-2023)
+**Current Rahu Dasha:** ~~Ended (was ~2005-2023)~~ **2014-10-23 → 2032-10-22 — IN PROGRESS** *(engine)*
 **Current Mahadasha (Version B):** Kamel in Venus bhukti of Rahu Mahadasha (2026-05->2029-05); Jupiter Mahadasha begins 2032-10-22; Ketu Mahadasha 2084-2091 (not 2028-2035).
 **Key Transition (Version B):** Venus bhukti (current, 2026-05->2029-05) -> Jupiter Mahadasha 2032-10-22; Mercury Mahadasha is 2067-2084, Ketu Mahadasha 2084-2091 (not 2028).
 
@@ -187,10 +187,12 @@
 
 ## KHEIREDDINE — Rahu/Ketu Deep Analysis
 
-**Rahu:** Libra 15°55', House 12, Nakshatra Swati Pada 3
-**Ketu:** Aries 15°55', House 6, Nakshatra Bharani Pada 3
+**Rahu:** ~~Libra 15°55', House 12, Nakshatra Swati Pada 3~~ **Sagittarius 1°20', House 10, Mula Pada 1** *(engine 2026-10-06)*
+**Ketu:** ~~Aries 15°55', House 6, Nakshatra Bharani Pada 3~~ **Gemini 1°20', House 4, Mrigashira Pada 3** *(engine 2026-10-06)*
 
-### Rahu in Libra — The Karmic Obsession
+<!-- TRIAGE: the "Rahu in Libra" narrative below (through the Shadow Side list) = Version A — engine says Sagittarius; re-derive themes from Sagittarius/Mula before citing. -->
+
+### ~~Rahu in Libra~~ Rahu in Sagittarius — The Karmic Obsession
 
 **What Kheireddine is DRAWN TO:**
 - Partnerships, collaboration, balance
@@ -240,59 +242,47 @@
 - Ability to start things
 - Warrior spirit
 
-### Rahu/Ketu Axis — Libra/Aries
+### Rahu/Ketu Axis — ~~Libra/Aries~~ **Sagittarius/Gemini** *(engine 2026-10-06)*
 
-**The Core Tension:**
-- Rahu says: "Learn partnership, balance, cooperation"
-- Ketu says: "You already know how to be independent, assert, lead"
-- **The Balance:** Use warrior energy (Ketu) to fight FOR justice (Rahu), not for ego
+**The Core Tension (engine-corrected):**
+- Rahu says: "Seek truth, expand, master philosophy" *(Sagittarius)*
+- Ketu says: "You already know how to think, sort, communicate" *(Gemini)*
+- ~~Use warrior energy (Ketu) to fight FOR justice~~ — retracted with the axis
 
-**Kheireddine's Karmic Path:**
-1. LEARN to cooperate and compromise (Rahu Libra)
-2. USE warrior energy (Ketu Aries) for JUST causes
-3. AVOID codependency (Rahu shadow)
-4. AVOID selfishness (Ketu shadow)
-5. INTEGRATE: Warrior-diplomat — fight for harmony
+**Kheireddine's Karmic Path (corrected):**
+1. LEARN to seek truth across distance/boundaries (Rahu Sagittarius)
+2. USE communication mastery (Ketu Gemini) in service of wisdom
+3. ~~AVOID codependency (Rahu shadow)~~ → AVOID dogmatism and over-claiming (Rahu shadow)
+4. ~~AVOID selfishness (Ketu shadow)~~ → AVOID scattered superficiality (Ketu shadow)
+5. ~~INTEGRATE: Warrior-diplomat — fight for harmony~~ → **INTEGRATE: truth-teller — depth with precision** *(shares this axis with Zohra)*
 
-### Rahu/Ketu Nakshatra — Swati/Bharani
+### Rahu/Ketu Nakshatra — ~~Swati/Bharani~~ **Mula / Mrigashira** *(engine)*
 
-**Rahu in Swati (Pada 3):**
-- Swati = "The Independent Star" — ruled by Rahu itself!
-- Pada 3 = Gemini navamsha — communication, duality
-- **Karmic Pattern:** Past-life independent soul seeking balance
-- **This Life:** Must learn to RELY on others
-- **Gift:** Extraordinary independence, ability to stand alone
-
-**Ketu in Bharani (Pada 3):**
-- Bharani = "The Bearer" — ruled by Venus
-- Pada 3 = Gemini navamsha — communication, duality
-- **Karmic Pattern:** Past-life martyr/bearer of burdens
-- **This Life:** Must RELEASE the need to carry everything alone
-- **Gift:** Ability to endure, transform, and rebirth
+**Rahu in Mula (Sagittarius 1°20', Pada 1):**
+- Mula = "The Root" — ruled by Ketu; research, cutting to foundations
+- **Karmic Pattern:** obsessive digging for first causes
+- **This Life:** Must follow truth to the root
+- ~~"Rahu in Swati (Pada 3) / Ketu in Bharani"~~ — **retracted (Version A)**
 
 ### Rahu/Ketu House Placement
 
-**Rahu in 12th House (Libra):**
-- Karmic obsession with SPIRITUALITY, SUBCONSCIOUS, ISOLATION
-- Must find partnerships in SPIRITUAL contexts
-- Foreign lands, retreats, ashrams are karmic
-- Hidden enemies, self-undoing through relationships
-- Dream life is karmically significant
+**Rahu in 10th House (Sagittarius)** *(corrected from "12th House (Libra)"; engine: Pisces ASC)*
+- Karmic obsession with CAREER, public standing, authority
+- Must find truth through vocation
+- Foreign/public reach through work
 
-**Ketu in 6th House (Aries):**
-- Past-life mastery of HEALTH, DAILY WORK, SERVICE
-- Must RELEASE attachment to routine and service
-- Health issues may arise (Ketu = dissolution)
-- Enemies are known — can be overcome
-- Work should be SPIRITUAL, not mundane
+**Ketu in 4th House (Gemini)** *(corrected from "6th House (Aries)")*
+- Past-life mastery of HOME, roots, emotional security
+- Must RELEASE over-analysis at home
+- Home/thought split needs conscious repair
 
 ### Rahu/Ketu Dasha Timing
 
-**Current Rahu Dasha:** ~2010-2028
+**Current Rahu Dasha: 2014-02-09 → 2032-02-10** *(engine — corrected from "~2010-2028")*
 **Key Theme:** Kheireddine is IN Rahu Dasha — maximum karmic activation
 **What This Means:**
 - Everything Rahu represents is AMPLIFIED
-- Partnerships, balance, beauty are OBSESSIVE themes
+- ~~Partnerships, balance, beauty~~ → truth-seeking, vocation, foreign reach
 - Foreign connections are STRONG
 - Must be careful of Rahu shadow (manipulation, illusion)
 
@@ -300,10 +290,12 @@
 
 ## ZOHRA (MOTHER) — Rahu/Ketu Deep Analysis
 
-**Rahu:** Leo 5°56', Nakshatra Magha Pada 1
-**Ketu:** Aquarius 5°56', Nakshatra Dhanishta Pada 4
+**Rahu:** ~~Leo 5°56', Nakshatra Magha Pada 1~~ **Sagittarius 25°23', House 12, Purva Ashadha Pada 4** *(engine 2026-10-06)*
+**Ketu:** ~~Aquarius 5°56', Nakshatra Dhanishta Pada 4~~ **Gemini 25°23', House 6, Punarvasu Pada 2** *(engine 2026-10-06)*
 
-### Rahu in Leo — The Karmic Obsession
+<!-- TRIAGE: the Leo/Aquarius narrative below (Rahu-in-Leo, Ketu-in-Aquarius, Magha/Dhanishta, house list) = Version A — re-derive from Sagittarius/Gemini before citing. -->
+
+### ~~Rahu in Leo~~ Rahu in Sagittarius — The Karmic Obsession
 
 **What Zohra is DRAWN TO:**
 - Self-expression, creativity
@@ -336,19 +328,19 @@
 - Aloofness, coldness
 - Living in the head, not the heart
 
-### Rahu/Ketu Axis — Leo/Aquarius
+### Rahu/Ketu Axis — ~~Leo/Aquarius~~ **Sagittarius/Gemini** *(engine; shared with Kheireddine)*
 
-**The Core Tension:**
-- Rahu says: "Be the star, shine, create, lead"
-- Ketu says: "You already know how to serve, innovate, detach"
-- **The Balance:** Use humanitarian vision (Ketu) to inspire others (Rahu)
+**The Core Tension (corrected):**
+- Rahu says: "Seek truth, expand, teach" *(Sagittarius)*
+- Ketu says: "You already know how to think and communicate" *(Gemini)*
+- ~~Use humanitarian vision (Ketu) to inspire others (Rahu)~~ — retracted with the axis
 
-**Zohra's Karmic Path:**
-1. LEARN to be seen and recognized (Rahu Leo)
-2. USE innovation for community good (Ketu Aquarius)
-3. AVOID ego inflation (Rahu shadow)
-4. AVOID emotional detachment (Ketu shadow)
-5. INTEGRATE: Creative humanitarian — shine for others, not self
+**Zohra's Karmic Path (corrected):**
+1. LEARN to seek truth across horizons (Rahu Sagittarius)
+2. USE communication mastery (Ketu Gemini) for wisdom
+3. AVOID dogmatism / over-claiming (Rahu shadow)
+4. AVOID scattered superficiality (Ketu shadow)
+5. ~~INTEGRATE: Creative humanitarian~~ → **INTEGRATE: truth-teller — wisdom with precision**
 
 ### Rahu/Ketu Nakshatra — Magha/Dhanishta
 
@@ -384,10 +376,12 @@
 
 ## FATHER — Rahu/Ketu Deep Analysis
 
-**Rahu:** Leo 24°37', Nakshatra Purva Phalguni Pada 2
-**Ketu:** Aquarius 24°37', Nakshatra Purva Bhadra Pada 4
+**Rahu:** ~~Leo 24°37', Nakshatra Purva Phalguni Pada 2~~ **Leo 11°17', House 3, Magha Pada 4** *(engine, provisional chart)*
+**Ketu:** ~~Aquarius 24°37', Nakshatra Purva Bhadra Pada 4~~ **Aquarius 11°17', House 9, Shatabhisha Pada 2** *(engine, provisional chart)*
 
-### Rahu in Leo — The Karmic Obsession
+<!-- TRIAGE: narrative below keyed to PPh/PBhadra — engine nakshatras are Magha/Shatabhisha; re-derive. -->
+
+### Rahu in Leo — The Karmic Obsession *(sign correct; degree/nakshatra corrected above)*
 
 **What Father is DRAWN TO:**
 - Self-expression, creativity
@@ -409,7 +403,7 @@
 
 ### Rahu/Ketu Axis — Leo/Aquarius
 
-**Same axis as Zohra!** This is significant.
+~~**Same axis as Zohra!** This is significant.~~ — **RETRACTED: Zohra = Sagittarius/Gemini. Father's axis is shared with Ikram (Leo 6°38').**
 
 **Father's Karmic Path:**
 1. LEARN to be seen as a spiritual authority (Rahu Leo)
@@ -458,41 +452,36 @@
 
 ---
 
-## IKRAM (ESTIMATED) — Rahu/Ketu Analysis
+## IKRAM — Rahu/Ketu Analysis
 
-**Estimated Rahu:** Virgo (if Virgo rising, Rahu in 1st or 12th)
-**Estimated Ketu:** Pisces (opposite Rahu)
+**Estimated Rahu:** ~~Virgo (if Virgo rising, Rahu in 1st or 12th)~~ **Leo 6°38' Magha** *(engine 2026-10-06)*
+**Estimated Ketu:** ~~Pisces (opposite Rahu)~~ **Aquarius 6°38'** *(engine)*
 
-### If Rahu in Virgo / Ketu in Pisces (Same as Kamel!)
+### ~~If Rahu in Virgo / Ketu in Pisces (Same as Kamel!)~~ — RETRACTED
 
-**Pattern:** Ikram may share Kamel's karmic axis
-- Must learn practical service (Rahu Virgo)
-- Must release escapism (Ketu Pisces)
-- Gift: Spiritual intuition guiding practical work
+**Pattern:** ~~Ikram may share Kamel's karmic axis~~ **retracted: Ikram's axis is Leo/Aquarius — shared with Father (Leo 11°17'), not Kamel.**
+- ~~Must learn practical service (Rahu Virgo)~~ → learn self-expression/innovation (Rahu Leo)
+- ~~Must release escapism (Ketu Pisces)~~ → release detachment (Ketu Aquarius)
+- ~~Gift: Spiritual intuition guiding practical work~~ → gift: creative humanitarian energy
 
-### If Rahu in Libra / Ketu in Aries (If different axis)
+~~### If Rahu in Libra / Ketu in Aries (If different axis)~~ — superseded: axis is known (Leo/Aquarius); old "Would share Kheireddine's karmic axis" is also wrong (Kheir = Sagittarius/Gemini now).
 
-**Pattern:** Would share Kheireddine's karmic axis
-- Must learn partnership (Rahu Libra)
-- Must release selfishness (Ketu Aries)
-- Gift: Warrior-diplomat energy
-
-**Note:** Without birth data, we cannot confirm. But family patterns suggest strong Virgo/Pisces or Libra/Aries themes.
+**Note:** ~~Without birth data, we cannot confirm. But family patterns suggest strong Virgo/Pisces or Libra/Aries themes.~~ **Birth data now known (1998-09-08); axis = Leo/Aquarius.**
 
 ---
 
-## GHOFRAN (ESTIMATED) — Rahu/Ketu Analysis
+## GHOFRAN — Rahu/Ketu Analysis
 
-**Estimated Rahu:** Virgo (if Virgo rising)
-**Estimated Ketu:** Pisces (opposite Rahu)
+**Estimated Rahu:** ~~Virgo (if Virgo rising)~~ **Pisces 12°22'** *(engine — mirrors Kamel, polarity-flipped)*
+**Estimated Ketu:** ~~Pisces (opposite Rahu)~~ **Virgo 12°22' Hasta** *(engine — genuine Hasta Sun/Ketu axis)*
 
-**Same analysis as Ikram** — family karmic pattern likely continues.
+~~**Same analysis as Ikram** — family karmic pattern likely continues.~~ **retracted: Ghofran's axis mirrors Kamel's (Virgo/Pisces), not Ikram's.**
 
 ---
 
-## SARA (DATA NEEDED) — Rahu/Ketu Analysis
+## SARA — Rahu/Ketu Analysis
 
-**Cannot calculate without birth data.**
+~~**Cannot calculate without birth data.**~~ **Now computed: Rahu Aries 16°15' / Ketu Libra 16°15'** *(engine; date itself uncertain — May 24 vs Jun 17)*
 
 ---
 
@@ -502,30 +491,33 @@
 
 | Member | Rahu | Ketu | Axis |
 |--------|------|------|------|
-| Kamel | Virgo 25° | Pisces 25° | Virgo/Pisces |
-| Kheireddine | Libra 15° | Aries 15° | Libra/Aries |
-| Zohra | Leo 5° | Aquarius 5° | Leo/Aquarius |
-| Father | Leo 24° | Aquarius 24° | Leo/Aquarius |
-| Ikram | Virgo (est.) | Pisces (est.) | Virgo/Pisces |
-| Ghofran | Virgo (est.) | Pisces (est.) | Virgo/Pisces |
+| Kamel | Virgo 25°10' | Pisces 25°10' | Virgo/Pisces ✓ |
+| Kheireddine | ~~Libra 15°~~ **Sagittarius 1°20'** | ~~Aries 15°~~ **Gemini 1°20'** | ~~Libra/Aries~~ **Sagittarius/Gemini** |
+| Zohra | ~~Leo 5°~~ **Sagittarius 25°23'** | ~~Aquarius 5°~~ **Gemini 25°23'** | ~~Leo/Aquarius~~ **Sagittarius/Gemini** |
+| Father | ~~Leo 24°~~ **Leo 11°17'** *(prov.)* | ~~Aquarius 24°~~ **Aquarius 11°17'** | Leo/Aquarius ✓ |
+| Ikram | ~~Virgo (est.)~~ **Leo 6°38'** | ~~Pisces (est.)~~ **Aquarius 6°38'** | ~~Virgo/Pisces~~ **Leo/Aquarius** |
+| Ghofran | ~~Virgo (est.)~~ **Pisces 12°22'** | ~~Pisces (est.)~~ **Virgo 12°22'** | ~~Virgo/Pisces~~ **Pisces/Virgo** |
+| Oumkeltoum | *(missing from table)* **Libra 25°54'** | **Aries 25°54'** | **Libra/Aries** |
+| Sara | *(missing from table)* **Aries 16°15'** | **Libra 16°15'** | **Aries/Libra** |
 
-### Three Karmic Clusters
+### ~~Three~~ Five Karmic Clusters (corrected 2026-10-06)
 
-**Cluster 1: Leo/Aquarius (Zohra + Father)**
-- BOTH must learn to shine (Leo) while serving humanity (Aquarius)
-- They share the SAME karmic lesson
-- Their marriage is a karmic vehicle for mutual growth
+**Cluster 1: Leo/Aquarius (Father + Ikram)**
+- ~~Zohra + Father~~ — **retracted: Zohra = Sagittarius/Gemini; membership is Father + Ikram**
+- Learn self-expression (Leo) while serving humanity (Aquarius)
 - **Family Gift:** Creative humanitarian energy
 
-**Cluster 2: Virgo/Pisces (Kamel + Ikram + Ghofran)**
-- ALL must learn practical service (Virgo) while honoring spiritual intuition (Pisces)
-- Three siblings share the SAME karmic lesson
-- **Family Gift:** Spiritual service — practical work guided by divine intuition
+**Cluster 2: Virgo/Pisces (Kamel + Ghofran — polarity-flipped)**
+- Kamel Rahu Virgo/Ketu Pisces; Ghofran Rahu Pisces/Ketu Virgo
+- ~~Ikram~~ — removed (Leo/Aquarius); ~~"Three siblings share the SAME karmic lesson"~~ → **retracted: two, mirrored polarity**
 
-**Cluster 3: Libra/Aries (Kheireddine)**
-- Kheireddine stands ALONE on this axis
-- Must learn partnership (Libra) while honoring independence (Aries)
-- **Family Gift:** Warrior-diplomat — fights for family harmony
+**Cluster 3: Sagittarius/Gemini (Zohra + Kheireddine)**
+- ~~Kheireddine stands ALONE on Libra/Aries~~ — **retracted: Kheir shares Sagittarius/Gemini with Zohra; his old axis belonged to Oumkeltoum/Sara's family group**
+- Learn truth-seeking (Sagittarius) while mastering detail (Gemini)
+
+**Cluster 4: Aries/Libra (Oumkeltoum + Sara)**
+- Oumkeltoum Libra/Aries; Sara Aries/Libra (polarity-flipped)
+- Learn independence balanced with partnership
 
 ### The Family Karmic Story
 
@@ -537,34 +529,34 @@ LEO/AQUARIUS AXIS (Parents)
     │
     └── Father: Rahu Leo (shine) + Ketu Aquarius (serve humanity)
         "I must be SEEN for my wisdom"
+        │   (Zohra is NOT Leo/Aquarius — engine: Sagittarius 25°23' / Gemini 25°23')
         │
-        ├── VIRGO/PISCES AXIS (Children)
+        ├── VIRGO/PISCES AXIS (Children — corrected membership)
         │   │
         │   ├── Kamel: Rahu Virgo (serve) + Ketu Pisces (transcend)
         │   │   "I must be PRACTICAL in my spiritual service"
         │   │
-        │   ├── Ikram (est.): Rahu Virgo + Ketu Pisces
-        │   │   "I must HEAL through practical work"
+        │   ├── ~~Ikram (est.): Rahu Virgo + Ketu Pisces~~ **Ikram: Rahu Leo 6°38' + Ketu Aquarius — moved to Leo/Aquarius cluster**
         │   │
-        │   └── Ghofran (est.): Rahu Virgo + Ketu Pisces
+        │   └── Ghofran: Rahu Pisces (transcend) + Ketu Virgo (serve) — polarity-flipped mirror of Kamel
         │       "I must FORGIVE through practical service"
         │
-        └── LIBRA/ARIES AXIS (Eldest Son)
+        └── ~~LIBRA/ARIES AXIS (Eldest Son)~~ **SAGITTARIUS/GEMINI (Kheireddine — shares it with Zohra)**
             │
-            └── Kheireddine: Rahu Libra (partner) + Ketu Aries (fight)
-                "I must COOPERATE while staying strong"
+            └── ~~Kheireddine: Rahu Libra (partner) + Ketu Aries (fight)~~ **Rahu Sagittarius 1°20' + Ketu Gemini 1°20'**
+                ~~"I must COOPERATE while staying strong"~~ "I must SEEK TRUTH while mastering detail"
 ```
 
-### The Family Karmic Mission
+### The Family Karmic Mission (corrected 2026-10-06)
 
-1. **Parents (Leo/Aquarius):** SHINE for humanity — create, teach, lead
-2. **Eldest Son (Libra/Aries):** FIGHT for harmony — warrior-diplomat
-3. **Younger Children (Virgo/Pisces):** SERVE with spirit — practical mystics
+1. ~~**Parents (Leo/Aquarius):** SHINE for humanity — create, teach, lead~~ — Father Leo/Aquarius; **Zohra Sagittarius/Gemini (seek truth)**
+2. ~~**Eldest Son (Libra/Aries):** FIGHT for harmony — warrior-diplomat~~ — **Kheir Sagittarius/Gemini**
+3. ~~**Younger Children (Virgo/Pisces):** SERVE with spirit — practical mystics~~ — Kamel + Ghofran (Virgo/Pisces, mirrored); **Ikram Leo/Aquarius**
 
-**The Complete Cycle:**
-- Parents create the VISION (Leo/Aquarius)
-- Eldest son PROTECTS it (Libra/Aries)
-- Younger children BUILD it (Virgo/Pisces)
+**The Complete Cycle (retracted pending rebuild):**
+- ~~Parents create the VISION (Leo/Aquarius)~~ — mixed axes now
+- ~~Eldest son PROTECTS it (Libra/Aries)~~ — axis wrong
+- ~~Younger children BUILD it (Virgo/Pisces)~~ — Ikram excluded
 
 ---
 
@@ -879,51 +871,53 @@ Each planet has a house where it "rejoices" — where it's most comfortable and 
 
 | Planet | Actual House | Joy House | Alignment |
 |--------|-------------|-----------|-----------|
-| Sun | 1st | 9th | Mismatch — Sun in 1st, joys in 9th |
-| Moon | 5th | 3rd | Mismatch — Moon in 5th, joys in 3rd |
-| Jupiter | 8th | 11th | Mismatch — Jupiter in 8th, joys in 11th |
+| Sun | ~~1st~~ **7th** | 9th | Mismatch — Sun in 7th (engine: Pisces ASC), joys in 9th |
+| Moon | ~~5th~~ **11th** | 3rd | Mismatch — Moon in 11th, joys in 3rd |
+| Jupiter | ~~8th~~ **7th** | 11th | Mismatch — Jupiter in 7th, joys in 11th |
 
 **Kheireddine's Joy Profile:**
-- **Sun in 1st, not 9th:** Kheireddine's identity is in self-expression, not teaching. But he MUST teach — it's just not natural for him.
-- **Jupiter in 8th, not 11th:** Jupiter's joy is 11th (community). Kheireddine's Jupiter is in 8th — wisdom through transformation, not community.
+- **Sun in 7th, not 9th:** *(corrected from "1st")* identity through partnerships, not teaching
+- **Jupiter in 7th, not 11th:** wisdom through relationships, not community
 
 ### ZOHRA — Planetary Joy
 
 | Planet | Actual House | Joy House | Alignment |
 |--------|-------------|-----------|-----------|
-| Sun | 10th | 9th | CLOSE — Sun in 10th, joys in 9th |
-| Moon | 10th | 3rd | Mismatch — Moon in 10th, joys in 3rd |
-| Jupiter | 10th | 11th | Mismatch — Jupiter in 10th, joys in 11th |
+| Sun | ~~10th~~ **11th** | 9th | Mismatch — Sun in 11th (engine: Capricorn ASC → Scorpio = 11th) |
+| Moon | ~~10th~~ **9th** | 3rd | Mismatch — Moon in 9th, joys in 3rd |
+| Jupiter | ~~10th~~ **12th** | 11th | Mismatch — Jupiter in 12th, joys in 11th |
 
 **Zohra's Joy Profile:**
-- **Sun in 10th, CLOSE to 9th:** Zohra's identity is in career, close to teaching. Her public life IS her teaching.
-- **Jupiter in 10th, not 11th:** Jupiter's joy is 11th (community). Zohra's Jupiter is in 10th — wisdom through career, not community.
+- ~~**Sun in 10th, CLOSE to 9th:**~~ **retracted: engine Sun = 11th house — no "close to joy" story**
+- ~~**Jupiter in 10th, not 11th:**~~ **Jupiter is 12th house — wisdom through solitude/withdrawal, not community**
 
 ### FATHER — Planetary Joy
 
 | Planet | Actual House | Joy House | Alignment |
 |--------|-------------|-----------|-----------|
-| Sun | 9th | 9th | PERFECT — Sun joys in 9th! |
-| Jupiter | 9th | 11th | Mismatch — Jupiter in 9th, joys in 11th |
+| Sun | ~~9th~~ **10th** | 9th | Mismatch — Sun in 10th (engine: Gemini ASC → Pisces = 10th) |
+| Jupiter | ~~9th~~ **8th** | 11th | Mismatch — Jupiter in 8th, joys in 11th |
 
 **Father's Joy Profile:**
-- **Sun in 9th house = Sun's JOY!** Like Kamel, Father's identity finds JOY in philosophy, teaching, travel. This is INHERITED — Father passes this joy to Kamel.
-- **Jupiter in 9th, not 11th:** Father's wisdom is in teaching (9th), not community (11th).
+- ~~**Sun in 9th house = Sun's JOY!** Like Kamel, Father's identity finds JOY in philosophy, teaching, travel. This is INHERITED — Father passes this joy to Kamel.~~ — **RETRACTED: Father's Sun is 10th house Revati — no joy, no inheritance. Only Kamel has the Sun's Joy.**
+- ~~**Jupiter in 9th, not 11th:** Father's wisdom is in teaching (9th), not community (11th).~~ — **Jupiter is 8th house Capricorn (debilitated) — wisdom through shared resources/depth, not teaching.**
 
 ### Family Planetary Joy Pattern
 
 | Member | Sun Joy? | Jupiter Joy? | Interpretation |
 |--------|----------|--------------|----------------|
 | Kamel | YES (9th) | No (7th) | Teaching IS identity; partnerships carry wisdom |
-| Kheireddine | No (1st) | No (8th) | Self-expression is identity; transformation carries wisdom |
-| Zohra | CLOSE (10th) | No (10th) | Career IS identity; career carries wisdom |
-| Father | YES (9th) | No (9th) | Teaching IS identity; teaching carries wisdom |
+| Kheireddine | No (7th) *(corrected from "1st")* | No (7th) | Partnerships carry identity and wisdom |
+| Zohra | No (11th) *(corrected from "CLOSE 10th")* | No (12th) | Community identity; solitude wisdom |
+| Father | ~~YES (9th)~~ **No (10th)** | No (8th) | Work/standing identity; depth carries wisdom |
 
-**Pattern:** Father and Kamel share Sun's Joy in 9th. This is a DIRECT INHERITANCE — Father's teaching identity passes to Kamel.
+**Pattern:** ~~Father and Kamel share Sun's Joy in 9th. This is a DIRECT INHERITANCE — Father's teaching identity passes to Kamel.~~ — **RETRACTED (2026-10-06): no shared joy; Kamel Sun = 9th house Purva Bhadra, Father Sun = 10th house Revati.**
 
 ---
 
 ## PART 7: ANTISCIA
+
+<!-- TRIAGE (2026-10-06): antiscia are NOT engine-computed. All tables/claims in this part rest on Version-A positions (Kamel's Moon/Venus/Mars rows per top banner; other members' positions corrected elsewhere in this file) — unverified, pending rebuild. -->
 
 ### What Antiscia Are
 
@@ -1011,105 +1005,106 @@ Antiscia are "mirror points" across the Cancer-Capricorn axis (0° Cancer to 0°
 
 | Technique | Finding | Confirmation |
 |-----------|---------|--------------|
-| Rahu/Ketu | Libra/Aries axis | Partnership balanced with independence |
-| Fixed Stars | Sun near Regulus, Jupiter near Antares | Royal success but danger with power |
-| Egyptian Terms | Sun in Venus-term | Identity through beauty |
-| Decans | Sun in Mercury-decan | Identity through communication |
-| Planetary Joy | Sun in 1st (not 9th) | Self-expression, not teaching |
-| Antiscia | Sun-Moon aligned | Identity-emotions secretly aligned |
+| Rahu/Ketu | ~~Libra/Aries axis~~ **Sagittarius/Gemini** *(engine)* | ~~Partnership balanced with independence~~ Truth-seeking with mastery of detail |
+| Fixed Stars | Sun near Regulus, Jupiter near Antares | *TRIAGE: not engine-verified* |
+| Egyptian Terms | Sun in Venus-term | *TRIAGE: not engine-verified* |
+| Decans | Sun in Mercury-decan | *TRIAGE: not engine-verified* |
+| Planetary Joy | Sun in ~~1st~~ **7th** (not 9th) *(engine: Pisces ASC)* | Partnerships, not self-expression |
+| Antiscia | Sun-Moon aligned | *TRIAGE: not engine-verified* |
 
 **KHEIREDDINE'S COMPLETE PROFILE:**
-- **Identity:** Self-expression through beauty (Sun Venus-term, Regulus)
-- **Drive:** Warrior-diplomat (Ketu Aries, Rahu Libra)
-- **Wisdom:** Through transformation (Jupiter in 8th, near Antares)
-- **Danger:** Power can destroy (Antares conjunction)
-- **Karma:** Partnership balanced with independence (Libra/Aries axis)
-- **Secret:** Identity and emotions secretly aligned (antiscia)
+- **Identity:** Self-expression through beauty ~~(Sun Venus-term, Regulus)~~ — *terms/stars TRIAGE*
+- ~~**Drive:** Warrior-diplomat (Ketu Aries, Rahu Libra)~~ — **retracted: Ketu Gemini, Rahu Sagittarius**
+- ~~**Wisdom:** Through transformation (Jupiter in 8th, near Antares)~~ — **Jupiter is House 7 (Virgo) from Pisces ASC; Antares claim TRIAGE**
+- ~~**Danger:** Power can destroy (Antares conjunction)~~ — *TRIAGE: not engine-verified*
+- ~~**Karma:** Partnership balanced with independence (Libra/Aries axis)~~ — **retracted: Sagittarius/Gemini axis (shared with Zohra)**
+- **Secret:** Identity and emotions secretly aligned (antiscia) — *TRIAGE: not engine-verified*
 
 ### For ZOHRA — Complete Profile
 
 | Technique | Finding | Confirmation |
 |-----------|---------|--------------|
-| Rahu/Ketu | Leo/Aquarius axis | Creative humanitarian |
-| Fixed Stars | Moon near Spica | Extraordinary talent |
-| Egyptian Terms | Sun in Jupiter-term | Identity through wisdom |
-| Decans | Sun in Neptune-decan | Identity through spiritual vision |
-| Planetary Joy | Sun in 10th (close to 9th) | Career IS teaching |
-| Antiscia | Jupiter-Venus aligned | Love-wisdom aligned |
+| Rahu/Ketu | ~~Leo/Aquarius axis~~ **Sagittarius/Gemini** *(engine)* | ~~Creative humanitarian~~ Truth-seeking with mastery of detail |
+| Fixed Stars | Moon near Spica | *TRIAGE: not engine-verified* |
+| Egyptian Terms | Sun in Jupiter-term | *TRIAGE: not engine-verified* |
+| Decans | Sun in Neptune-decan | *TRIAGE: not engine-verified* |
+| Planetary Joy | Sun in ~~10th (close to 9th)~~ **11th** *(engine)* | ~~Career IS teaching~~ Community/contributions, not joy |
+| Antiscia | Jupiter-Venus aligned | *TRIAGE: not engine-verified* |
 
 **ZOHRA'S COMPLETE PROFILE:**
-- **Identity:** Creative humanitarian (Rahu Leo, Sun Jupiter-term)
-- **Emotions:** Deep transformation (Double Scorpio, Moon Spica)
-- **Wisdom:** Through discipline (Jupiter in Saturn-term)
-- **Love:** IS her teaching (Jupiter-Venus antiscia)
-- **Karma:** Shine for humanity (Leo/Aquarius axis)
-- **Secret:** Love and wisdom secretly aligned (antiscia)
+- **Identity:** ~~Creative humanitarian (Rahu Leo, Sun Jupiter-term)~~ **Seeker of truth (Rahu Sagittarius); terms TRIAGE**
+- **Emotions:** Deep transformation ~~(Double Scorpio, Moon Spica)~~ *(Moon = Virgo 28°11' Chitra per engine; "Double Scorpio"/Spica = V-A, pending per top banner)*
+- **Wisdom:** Through discipline (Jupiter in Saturn-term) — *TRIAGE*
+- **Love:** IS her teaching (Jupiter-Venus antiscia) — *TRIAGE*
+- ~~**Karma:** Shine for humanity (Leo/Aquarius axis)~~ — **retracted: Sagittarius/Gemini**
+- **Secret:** Love and wisdom secretly aligned (antiscia) — *TRIAGE*
 
 ### For FATHER — Complete Profile
 
 | Technique | Finding | Confirmation |
 |-----------|---------|--------------|
-| Rahu/Ketu | Leo/Aquarius axis | Creative humanitarian (same as Zohra) |
-| Fixed Stars | Sun near Regulus | Royal success |
-| Egyptian Terms | Sun in Saturn-term, Jupiter in Saturn-term | DOUBLE discipline |
-| Decans | Sun in Mars-decan, Jupiter in Mars-decan | DOUBLE courage |
-| Planetary Joy | Sun in 9th (JOY!) | Teaching IS identity |
-| Antiscia | Sun-Moon, Jupiter-Venus aligned | All major planets secretly aligned |
+| Rahu/Ketu | Leo/Aquarius axis | ~~Creative humanitarian (same as Zohra)~~ **retracted: Zohra = Sagittarius/Gemini — Father's axis is shared with Ikram, not Zohra** |
+| Fixed Stars | Sun near Regulus | *TRIAGE: not engine-verified* |
+| Egyptian Terms | Sun in Saturn-term, Jupiter in Saturn-term | *TRIAGE: not engine-verified* |
+| Decans | Sun in Mars-decan, Jupiter in Mars-decan | *TRIAGE: not engine-verified* |
+| Planetary Joy | ~~Sun in 9th (JOY!)~~ **Sun in 10th — no joy** *(engine)* | ~~Teaching IS identity~~ Work/standing IS identity |
+| Antiscia | Sun-Moon, Jupiter-Venus aligned | *TRIAGE: not engine-verified* |
 
 **FATHER'S COMPLETE PROFILE:**
-- **Identity:** Teaching IS his joy (Sun in 9th, JOY) — SAME as Kamel
-- **Discipline:** DOUBLE Saturn (Sun Saturn-term, Jupiter Saturn-term)
-- **Courage:** DOUBLE Mars (Sun Mars-decan, Jupiter Mars-decan)
-- **Wisdom:** Through action and discipline (Mars + Saturn)
-- **Karma:** Creative humanitarian (Leo/Aquarius axis) — SAME as Zohra
-- **Secret:** All major planets secretly aligned (antiscia) — SAME as Kamel
+- ~~**Identity:** Teaching IS his joy (Sun in 9th, JOY) — SAME as Kamel~~ — **RETRACTED: Sun 10th house Revati — different from Kamel in kind**
+- **Discipline:** DOUBLE Saturn (Sun Saturn-term, Jupiter Saturn-term) — *TRIAGE*
+- **Courage:** DOUBLE Mars (Sun Mars-decan, Jupiter Mars-decan) — *TRIAGE*
+- **Wisdom:** Through action and discipline (Mars + Saturn) — *TRIAGE*
+- ~~**Karma:** Creative humanitarian (Leo/Aquarius axis) — SAME as Zohra~~ — **Leo/Aquarius kept; "SAME as Zohra" retracted (Zohra = Sagittarius/Gemini); shared with Ikram**
+- **Secret:** All major planets secretly aligned (antiscia) — *TRIAGE*
 
 ---
 
 ## PART 9: FAMILY INHERITANCE PATTERNS
 
+<!-- TRIAGE (2026-10-06): fixed-star/Egyptian-term rows and all antiscia rows below are not engine-verified; axis and joy rows corrected inline. -->
+
 ### Direct Inheritances
 
 | Pattern | From | To | What It Means |
 |---------|------|----|---------------|
-| Sun's Joy in 9th | Father | Kamel | Teaching identity inherited |
-| Sun-Moon antiscia | Father | Kamel | Secret alignment inherited |
-| Jupiter-Venus antiscia | Father | Kamel + Zohra | Love-wisdom alignment shared |
-| Leo/Aquarius axis | Father + Zohra | — | Parents share karmic lesson |
-| Virgo/Pisces axis | Kamel | Ikram, Ghofran | Younger children share karma |
-| Mars in Mars-term | Kamel | Father (est.) | Self-reliant drive inherited |
-| Saturn in Saturn-term | Kamel | Father (est.) | Self-reliant discipline inherited |
+| ~~Sun's Joy in 9th~~ | Father | Kamel | **RETRACTED — Father Sun = 10th house; only Kamel has the joy** |
+| Sun-Moon antiscia | Father | Kamel | *TRIAGE — not engine-verified* |
+| Jupiter-Venus antiscia | Father | Kamel + Zohra | *TRIAGE — not engine-verified* |
+| ~~Leo/Aquarius axis~~ | Father + Zohra | — | **RETRACTED — Zohra = Sagittarius/Gemini; Leo/Aquarius shared Father + Ikram** |
+| ~~Virgo/Pisces axis~~ | Kamel | Ikram, Ghofran | **RETRACTED — Ikram = Leo/Aquarius; Ghofran keeps Virgo/Pisces (mirrored)** |
+| Mars in Mars-term | Kamel | Father (est.) | *TRIAGE — not engine-verified* |
+| Saturn in Saturn-term | Kamel | Father (est.) | *TRIAGE — not engine-verified* |
 
 ### The Family's Complete Karmic Blueprint
 
-**Layer 1: The Parents (Leo/Aquarius)**
-- Father: Sun in 9th (JOY) + Saturn-term + Mars-decan = DISCIPLINED COURAGE in teaching
-- Zohra: Sun in Jupiter-term + Neptune-decan = WISDOM through spiritual vision
-- **Together:** They create a family environment of DISCIPLINED SPIRITUALITY
+**Layer 1: The Parents**
+- Father: ~~Sun in 9th (JOY)~~ **Sun in 10th** + Saturn-term + Mars-decan *(terms/decans TRIAGE)* = ~~DISCIPLINED COURAGE in teaching~~ discipline in vocation
+- Zohra: Sun in Jupiter-term + Neptune-decan *(TRIAGE)* = WISDOM through spiritual vision *(pending)*
+- **Together:** ~~DISCIPLINED SPIRITUALITY~~ — pending rebuild (parents do not share an axis)
 
-**Layer 2: The Eldest Son (Libra/Aries)**
-- Kheireddine: Sun in Venus-term + Mercury-decan = BEAUTY through communication
-- Jupiter near Antares = DANGER with power
-- **Role:** The warrior-diplomat who PROTECTS the family's spiritual vision
+**Layer 2: The Eldest Son**
+- Kheireddine: Sun in Venus-term + Mercury-decan *(TRIAGE)* = BEAUTY through communication
+- ~~Jupiter near Antares = DANGER with power~~ — *TRIAGE: not engine-verified*
+- ~~**Role:** The warrior-diplomat who PROTECTS the family's spiritual vision~~ — retracted with Libra/Aries axis
 
-**Layer 3: The Younger Children (Virgo/Pisces)**
-- Kamel: Sun's Joy in 9th + Betelgeuse + Fomalhaut = EXTRAORDINARY spiritual teacher
-- Ikram (est.): Same Virgo/Pisces pattern
-- Ghofran (est.): Same Virgo/Pisces pattern
-- **Role:** The practical mystics who BUILD the family's spiritual legacy
+**Layer 3: The Younger Children**
+- Kamel: Sun's Joy in 9th + Betelgeuse + Fomalhaut *(stars TRIAGE)* = spiritual teacher
+- ~~Ikram (est.): Same Virgo/Pisces pattern~~ — **Ikram = Leo/Aquarius (not in this layer)**
+- Ghofran: Virgo/Pisces pattern *(polarity-flipped mirror of Kamel; genuine Hasta Ketu)*
+- **Role:** The practical mystics who BUILD the family's spiritual legacy *(Ikram excluded)*
 
 ### The Family's Hidden Story (Antiscia)
 
-**Father + Kamel share:**
-- Sun-Moon antiscia (identity-emotions aligned)
-- Jupiter-Venus antiscia (love-wisdom aligned)
-- Sun's Joy in 9th (teaching IS identity)
+<!-- TRIAGE: section below not engine-verified. -->
 
-**This means:** Father and Kamel are SECRETLY IDENTICAL in their deepest motivations. What appears different on the surface (Pisces vs Aquarius, 1961 vs 1996) is actually the SAME soul pattern.
+~~**Father + Kamel share:** Sun-Moon antiscia / Jupiter-Venus antiscia / Sun's Joy in 9th (teaching IS identity)~~ — **Joy item RETRACTED (Father = H10); antiscia items TRIAGE.**
 
-**The Reincarnation Hint:** Kamel may be Father's spiritual SUCCESSOR — carrying the same soul pattern into a new generation. Father seeks (Pisces), Kamel teaches (9th house Joy). Same mission, different vehicle.
+~~**This means:** Father and Kamel are SECRETLY IDENTICAL... SAME soul pattern.~~ — **retracted with the joy claim.**
+
+~~**The Reincarnation Hint:** Kamel may be Father's spiritual SUCCESSOR — ... Father seeks (Pisces), Kamel teaches (9th house Joy).~~ — **retracted: the shared-joy premise is false.**
 
 ---
 
-*Last Updated: July 27, 2026*
-*Next Review: When birth data for Ikram, Ghofran, Sara is collected*
+*Last Updated: 2026-10-06*
+*Next Review: todo-3 re-derivation of fixed-star/Egyptian-term/antiscia rows for all members*

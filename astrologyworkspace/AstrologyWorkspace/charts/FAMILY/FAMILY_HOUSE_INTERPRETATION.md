@@ -3,11 +3,14 @@
 > Generated: July 28, 2026
 > Based on: FAMILY_HOUSE_ANALYSIS.md (all 8 members)
 
+> ⚠️ **SUPERSEDED (2026-10-06):** This interpretation was derived from the V-A `FAMILY_HOUSE_ANALYSIS.md` dump, whose house placements conflict with the engine truth table everywhere. Wrong ascendants in the source: Kheireddine (Sag→**Pisces 5°43'**), Ghofran (Pisces→**Leo 16°47'**), Father (Libra→**Gemini 16°87'**), Oumkeltoum (Scorpio→**Libra 0°29'**), Ikram degree differs (Virgo 15°→**Virgo 8°50'**). Even matching-ASC members disagree (Kamel: engine Sun/Mercury/Mars Aquarius = **House 9** not 11; Moon+Rahu Virgo = **House 4** not 6; Jupiter Sagittarius = **House 7** not 9; Saturn+Ketu Pisces = **House 10** not 12). All member sections below = **Version A, pending rebuild**; "Forward Moves"/"2028 Warning"/"Rahu Mahadasha" items rest on wrong houses and dashas (Kheir Rahu MD to 2032-02-10; no 2028 Ketu/Rahu endings). Do not cite without re-deriving.
+
 ---
 
 ## KAMEL — House Deep Dive
 
 **ASC Gemini 21°31' | MC Pisces 6°48'**
+<!-- TRIAGE: ASC correct (engine); houses below = V-A (see top banner) — engine: Sun/Merc/Mars Aq H9, Venus Ari H11, Moon+Rahu Vir H4, Jup Sag H7, Sat+Ketu Pis H10. -->
 
 ### The Stellium Story: House 11 (4 planets)
 Sun, Mercury, Venus, Mars ALL in House 11. This is not a coincidence. Your entire identity, communication, love, and drive are channeled through **gains, friends, and fulfillment of desires**.
@@ -28,7 +31,7 @@ Sun, Mercury, Venus, Mars ALL in House 11. This is not a coincidence. Your entir
 ### The Real Pattern: Cadent Dominance
 **3 of 4 cadent houses populated** (3, 6, 9, 12). You are a LEARNER, not a doer:
 - House 3: 0 planets (but Aquarius cusp = unconventional communication)
-- House 6: Moon + Rahu (health, service, enemies — Moon debilitated here)
+- House 4: Moon + Rahu *(corrected: engine Moon+Rahu = Virgo = **House 4** from Gemini ASC — old "House 6, Moon debilitated here" retracted: Moon is not debilitated in Virgo; and House 4 is NOT empty, contra the list above)*
 - House 9: Jupiter (dharma, teaching, God — this is your salvation)
 - House 12: Saturn + Ketu (spirituality, loss, liberation — this is your transformation)
 
@@ -54,6 +57,7 @@ Jupiter in Sagittarius in House 9 = **dharma teacher**. This is the only planet 
 ## KHEIREDDINE — House Deep Dive
 
 **ASC Sagittarius 5° | MC Libra 10°**
+<!-- TRIAGE: ASC wrong — engine: Pisces 5°43'. Entire section = Version A (engine: Sun Vir H7, Moon Cap H11, Saturn Cap H11 — not H10). -->
 
 ### The Career Stellium: House 10 (3 planets)
 Moon, Jupiter, Saturn ALL in House 10. His entire emotional body (Moon), wisdom (Jupiter), and discipline (Saturn) are channeled through **career, karma, and public reputation**.
@@ -62,7 +66,7 @@ Moon, Jupiter, Saturn ALL in House 10. His entire emotional body (Moon), wisdom 
 - His career IS his identity. He cannot separate himself from his work.
 - Public reputation matters deeply — he needs recognition
 - Authority figures (Saturn) and nurturing (Moon) are both in career — he must lead through care
-- Jupiter in Capricorn in House 10 = debilitated wisdom in career — he must work HARDER than others for recognition
+- Jupiter in Capricorn *(dignity: debilitated ✓)* in ~~House 10~~ **House 11** *(engine: Pisces ASC → Capricorn = 11th house)* — debilitated wisdom in networks/gains — he must work HARDER than others for recognition
 
 ### The Communication Axis: House 3 (Mars + Ketu)
 Mars (action) + Ketu (dissolution) in House 3 (communication, siblings, courage):
@@ -88,13 +92,14 @@ Venus (love) + Rahu (obsession) in House 9 (dharma, philosophy, God):
 2. **Heal House 3** — Mars + Ketu in communication = speak less, listen more. Meditation on speech.
 3. **Serve through House 6** — Sun + Mercury in service. He heals through work. Daily routine is sacred.
 4. **Explore House 9** — Venus + Rahu demands truth-seeking. Travel, philosophy, beauty, art.
-5. **2028 Warning** — Rahu Mahadasha amplifies House 9 obsessions. He must channel this into teaching or it becomes confusion.
+5. **2028 Warning** — ~~Rahu Mahadasha amplifies House 9 obsessions~~ **Retracted: Kheireddine's Rahu MD runs 2014-02-09 → 2032-02-10 (Rahu-Venus 2025-08-15 → 2028-08-15) — nothing "begins/ends" in 2028; houses pending engine rebuild.**
 
 ---
 
 ## IKRAM — House Deep Dive
 
 **ASC Virgo 15° | MC Gemini 10°**
+<!-- TRIAGE: ASC degree wrong — engine: Virgo 8°50'. Section = Version A (engine Moon = Pisces 16°47' Revati H7, not 7.5° UB H12). -->
 
 ### The Balanced Distribution
 Unlike Kamel and Kheireddine, Ikram has planets scattered across 7 houses. No stellium. This means:
@@ -139,13 +144,14 @@ Moon in Pisces in House 12 = emotional dissolution, spiritual sensitivity:
 ## GHOFRAN — House Deep Dive
 
 **ASC Pisces 10° | MC Sagittarius 5°**
+<!-- TRIAGE: ASC wrong — engine: Leo 16°47' (born 2024-09-27). Entire section = Version A: engine Moon Cancer H12, Jupiter **Taurus** (not Cancer, not exalted) H10, Rahu Pisces H8 (not Aries H1). -->
 
 ### The Water-Cancer Story: House 4 (Moon + Jupiter)
 Moon (emotions) + Jupiter (expansion) in Cancer in House 4 = **HOME IS EVERYTHING**:
 - She is emotionally rooted in family
 - Home is her sanctuary
 - Mother is her guru
-- Jupiter in Cancer = EXALTED in House 4 = her greatest strength is family nurturing
+- ~~Jupiter in Cancer = EXALTED in House 4 = her greatest strength is family nurturing~~ — **retracted: engine Jupiter = Taurus 26°53' (10th house), not Cancer, not exalted; Moon+Jupiter-in-Cancer premise is Version A.**
 
 ### The Service Paradox: House 6 (Sun + Mercury)
 Sun (identity) + Mercury (communication) in Virgo in House 6:
@@ -162,23 +168,24 @@ Venus (love) + Ketu (dissolution) in Scorpio in House 8:
 - This is the hardest house placement — transformation through loss
 
 ### The Self-Identity: House 1 (Rahu)
-Rahu in Aries in House 1 = obsession with self, independence, identity:
-- She must BECOME herself (not just be Father's daughter)
-- Aries Rahu = warrior energy, but may be aggressive
-- Ketu in Scorpio in House 8 = past-life power, but also past-life death
+~~Rahu in Aries in House 1 = obsession with self, independence, identity~~ *(V-A — engine Rahu = **Pisces 12°22', House 8** from Leo ASC; retracted):*
+- ~~She must BECOME herself (not just be Father's daughter)~~ — house meaning pending rebuild
+- ~~Aries Rahu = warrior energy, but may be aggressive~~ — retracted with the position
+- ~~Ketu in Scorpio in House 8 = past-life power, but also past-life death~~ — **retracted: engine Ketu = Virgo 12°22' (House 2)**
 
 ### Forward Moves for GHOFRAN:
 1. **Nurture House 4** — Moon + Jupiter in Cancer = her power is family. Build domestic stability.
 2. **Serve through House 6** — Sun + Mercury in service. Her work must serve others.
 3. **Transform through House 8** — Venus + Ketu demands deep love transformation. She must release attachment.
-4. **Identity through House 1** — Rahu in Aries = become herself. Independent, assertive, pioneering.
-5. **2028 Warning** — Rahu Mahadasha will amplify House 1 obsessions. She must channel into self-development.
+4. ~~**Identity through House 1** — Rahu in Aries = become herself. Independent, assertive, pioneering.~~ — **retracted: Rahu is Pisces/House 8 (engine).**
+5. **2028 Warning** — ~~Rahu Mahadasha will amplify House 1 obsessions~~ **Retracted: Ghofran is in Saturn MD (2024-09 → 2042-09; Saturn-Saturn to 2029-05) — no Rahu Mahadasha at all.**
 
 ---
 
 ## SARA — House Deep Dive
 
 **ASC Taurus 20° | MC Aquarius 10°**
+<!-- TRIAGE: ASC ≈ engine (Taurus 19°06); houses below = V-A. Engine: Moon Cancer H3 (not Jupiter+Moon H4), Jupiter Leo **not exalted** H4, Mars/Saturn Gemini H11 (not Capricorn H10). Date itself uncertain (May 24 vs Jun 17). -->
 
 ### The Resource Story: House 2 (Sun + Mercury)
 Sun (identity) + Mercury (communication) in Taurus in House 2:
@@ -191,7 +198,7 @@ Sun (identity) + Mercury (communication) in Taurus in House 2:
 Moon (emotions) + Jupiter (expansion) in Cancer in House 4:
 - Same as Ghofran — HOME IS EVERYTHING
 - She is emotionally rooted in family
-- Jupiter in Cancer = exalted in House 4 = family is her greatest blessing
+- ~~Jupiter in Cancer = exalted in House 4 = family is her greatest blessing~~ — **retracted: engine Jupiter = Leo 15°55' (4th house from Taurus ASC — house right, but Leo is not exalted; Moon is Cancer 4°16 in House 3, not conjunct Jupiter).**
 - Moon in Pushya = nurturing, feeding, mothering energy
 
 ### The Career Story: House 10 (Mars + Saturn)
@@ -219,6 +226,7 @@ Venus (love) + Ketu (dissolution) in Aries in House 1:
 ## FATHER — House Deep Dive
 
 **ASC Libra 15° | MC Cancer 10°**
+<!-- TRIAGE: ASC wrong — engine (prov.): Gemini 16°87'. Section = Version A (engine: Sun Pis H10, Mars Gemini H1, Jupiter+Saturn Capricorn H8 — not Jupiter Aries H1 / Mars Cancer H4). -->
 
 ### The Community Stellium: House 11 (3 planets)
 Mercury (communication), Venus (love), Ketu (dissolution) in Aquarius in House 11:
@@ -266,6 +274,7 @@ Jupiter in Aries in House 1 = **WARRIOR-PHILOSOPHER**:
 ## ZOHRA — House Deep Dive
 
 **ASC Capricorn 15° | MC Scorpio 10°**
+<!-- TRIAGE: ASC ≈ engine (Cap 18°59 noon); positions/houses below = V-A (engine: Moon Vir H9 not H4, Jupiter Sagittarius **H12** / Saturn Taurus **H5** — not Jupiter+Saturn in Cancer H4). -->
 
 ### The Wisdom Stellium: House 9 (3 planets)
 Mercury (communication), Venus (love), Mars (action) in Sagittarius in House 9:
@@ -307,6 +316,7 @@ Rahu in Leo in House 5 = **OBSESSION WITH CREATIVITY**:
 ## OUMKELTOUM — House Deep Dive
 
 **ASC Scorpio 15° | MC Virgo 10°**
+<!-- TRIAGE: ASC wrong — engine: Libra 0°29' (born Aug 4, 1994). Section = Version A; engine houses: Sun Cancer H10, Moon Gemini H9, Jupiter Libra H1, Rahu/Ketu Libra/Aries H1/H7 (section's Jupiter+Rahu House 7 premise from wrong ASC). -->
 
 ### The Home Stellium: House 4 (Sun + Mercury)
 Sun (identity) + Mercury (communication) in Cancer in House 4:
@@ -353,6 +363,8 @@ Moon in Gemini in House 3 = **EMOTIONAL COMMUNICATION**:
 ---
 
 ## CROSS-FAMILY HOUSE PATTERNS
+
+<!-- TRIAGE: every aggregate below (House 11 = 11 planets, House 6 = 10 planets, etc.) is computed from the V-A dump with wrong ASCs — all counts are invalid pending re-aggregation from engine whole-sign houses. -->
 
 ### House 11 (11 planets) — The Network House
 Kamel, Father, Kheireddine, Ikram, Ghofran, Sara all have planets here. The family's DIRECTION is through:

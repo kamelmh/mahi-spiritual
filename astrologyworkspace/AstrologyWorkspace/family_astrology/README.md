@@ -1,8 +1,10 @@
 # Family Astrology System v2.0
 
 > **Smart Investigation System & Research Copilot**
-> **Last Updated:** 2026-07-28
+> **Last Updated:** 2026-10-06
 > **Status:** COMPLETE — All 8 members, accurate calculations
+
+> **Engine correction (2026-10-06):** The member table below is engine output, but two entries were wrong: Kheireddine's rising sign is **Pisces 5°43′** (not Virgo — verified against the family truth table), and the Father's Sun nakshatra is **Revati** (not Purva Bhadrapada, and therefore *not* the same nakshatra as Kamel's Aquarius Sun). Father's row is **provisional** (birth date unconfirmed; engine assumes 1961-03-31 noon).
 
 ---
 
@@ -56,11 +58,11 @@ python -m family_astrology.cli report family
 | Member | Birth | Sun | Moon | Key Feature |
 |--------|-------|-----|------|-------------|
 | **Kamel** | Mar 6, 1996, 14:00 | Aquarius 22° | Virgo 6° | Subject, Gemini Rising |
-| **Kheireddine** | Oct 4, 1992, 18:00 | Virgo 18° | Capricorn 1° | Brother, Virgo Rising |
+| **Kheireddine** | Oct 4, 1992, 18:00 | Virgo 18° | Capricorn 1° | Brother, **Pisces Rising** |
 | **Ikram** | Sep 8, 1998, 08:00 | Leo 22° | Pisces 17° | Sister, Virgo Rising |
 | **Ghofran** | Sep 27, 2024, ~05:00 | Virgo 10° | Cancer 9° | Half-sister |
 | **Zohra** | Dec 1, 1972, noon | Scorpio 16° | Virgo 29° | Mother |
-| **Father** | Mar 31, 1961, noon | Pisces 17° | Virgo 9° | Father (rectified) |
+| **Father** | Mar 31, 1961, noon | Pisces 17° | Virgo 9° | Father (**PROVISIONAL** — date unconfirmed) |
 | **Oumkeltoum** | Aug 4, 1994, noon | Cancer 18° | Gemini 13° | Step-mother (corrected) |
 | **Sara** | May 24, 2004, 06:30 | Taurus 10° | Cancer 5° | Oumkeltoum's sister |
 
@@ -83,9 +85,9 @@ python -m family_astrology.cli report family
 
 **Key Yoga:** Moon-Mercury Exchange (Moon in Gemini, Mercury in Cancer)
 
-### Father (March 31, 1961)
-- Confirmed via ephemeris: Sun Pisces 17°38' Purva Bhadra
-- Same nakshatra as Kamel's Sun — teaching fire inheritance
+### Father (March 31, 1961 — PROVISIONAL, date unconfirmed)
+- Engine position: Sun Pisces 17°11′ **Revati** (not Purva Bhadrapada)
+- ⚠️ **Retracted:** "Same nakshatra as Kamel's Sun" — Kamel's Sun is Aquarius/Purva Bhadrapada; the Father's is Pisces/Revati. No shared nakshatra.
 
 ---
 
@@ -136,7 +138,7 @@ python -m family_astrology.cli report family
 
 ---
 
-## Current Transits (July 28, 2026)
+## Transits (snapshot: July 28, 2026 — stale, not updated since)
 
 | Planet | Sign | Degree | Nakshatra |
 |--------|------|--------|-----------|

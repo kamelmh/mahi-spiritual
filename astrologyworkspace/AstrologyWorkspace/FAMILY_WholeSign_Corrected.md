@@ -2,7 +2,7 @@
 ## Based on MASTER_FAMILY_CALCULATIONS.md Positions
 ## Lahiri Ayanamsa | Whole Sign Houses
 
-> ⚠️ **CORRECTION 2026-10-06:** Kamel's section below corrected from Version A positions (Moon Scorpio H6, Venus Capricorn H8, Mars Aries H11, Saturn Aquarius H9) to engine values (Moon Virgo 5°50' UP H4, Venus Aries H11, Mars Aquarius H9, Saturn Pisces H10). Other members' sections = pending todo-3 triage.
+> ✅ **CORRECTION 2026-10-06 (final):** Triage complete. Kamel's section = engine values. All other members' tables below are **Version-A history only — superseded** by the engine (sweph + Lahiri, whole-sign; source: `frontend/data/family.json` / family truth table). Per-member corrected charts: `docs/family/*_CHART.md` in the mahi-spiritual repo. Data conflicts still open: **Oumkeltoum date (Aug 4 vs Aug 8)**, **Sara date (May 24 vs Jun 17)**, Father date unconfirmed (provisional 1961-03-31 noon), all birth *times* except Kamel's are estimates.
 
 ---
 
@@ -38,39 +38,43 @@
 
 ---
 
-## KHEIREDDINE (Virgo ASC 28°34')
+## KHEIREDDINE (Pisces ASC 5°43')
+
+> ✅ **Engine correction (2026-10-06):** rebuilt from `frontend/data/family.json` (sweph + Lahiri, whole-sign). Supersedes the old Virgo-ASC 28°34 table (cast from erroneous data). Birth time 18:00 still unverified. Canonical chart: `docs/family/KHEIREDDINE_CHART.md`.
 
 | Planet | Sign | Degree | House |
 |--------|------|--------|-------|
-| Sun | Libra | 17°19' | **2** |
-| Moon | Virgo | 21°52' | **1** |
-| Mercury | Leo | 1°00' | **12** |
-| Venus | Cancer | 17°07' | **11** |
-| Mars | Cancer | 17°51' | **11** |
-| Jupiter | Libra | 4°54' | **2** |
-| Saturn | Sagittarius | 18°14' | **4** |
-| Rahu | Capricorn | 1°26' | **5** |
-| Ketu | Cancer | 1°26' | **11** |
+| Sun | Virgo | 17°58' | **7** |
+| Moon | Capricorn | 0°20' | **11** |
+| Mercury | Libra | 2°04' | **8** |
+| Venus | Libra | 17°56' | **8** |
+| Mars | Gemini | 18°08' | **4** |
+| Jupiter | Virgo | 5°00' | **7** |
+| Saturn | Capricorn | 18°10' | **10** |
+| Rahu | Sagittarius | 1°20' | **10** |
+| Ketu | Gemini | 1°20' | **4** |
 
 **House Contents:**
-- H1 (Virgo): **Moon**
-- H2 (Libra): **Sun, Jupiter**
-- H3 (Leo): EMPTY
-- H4 (Sagittarius): **Saturn**
-- H5 (Capricorn): **Rahu**
-- H6 (Aquarius): EMPTY
-- H7 (Pisces): EMPTY
-- H8 (Aries): EMPTY
-- H9 (Taurus): EMPTY
-- H10 (Gemini): EMPTY
-- H11 (Cancer): **Venus, Mars, Ketu** ← STELLIUM
-- H12 (Leo): **Mercury**
+- H1 (Pisces): EMPTY (lagna; lord Jupiter in H7)
+- H2 (Aries): EMPTY
+- H3 (Taurus): EMPTY
+- H4 (Gemini): **Mars, Ketu**
+- H5 (Cancer): EMPTY
+- H6 (Leo): EMPTY
+- H7 (Virgo): **Sun, Jupiter**
+- H8 (Libra): **Mercury, Venus** (Venus own sign)
+- H9 (Scorpio): EMPTY
+- H10 (Sagittarius): **Saturn, Rahu** (+ Uranus, Neptune; MC 5°55')
+- H11 (Capricorn): **Moon**
+- H12 (Aquarius): EMPTY
 
-**Key Yogas:** Venus-Mars-Ketu stellium in H11 (gains), Sun-Jupiter in H2 (wealth), Moon in H1 (identity)
+**Key Yogas:** Sun-Jupiter in H7 (partnership axis), Saturn-Rahu in H10 (career/karma weight), Moon-Uranus-Neptune across the Sag–Cap cusp (engine yoga)
 
 ---
 
-## IKRAM (Virgo ASC 28°)
+## IKRAM (Virgo ASC 8°50')
+
+> ✅ **Engine correction (2026-10-06):** table below = Version-A history. Engine: ASC Virgo 8°50' UP P4 | Sun Leo 21°36' PPhalguni (H12) | **Moon Pisces 16°47' Revati (H7) — not Virgo** | Mercury Leo 6°31' | Venus Leo 8°00' | Mars Cancer 17°58' | Jupiter Pisces 0°15' | Saturn Aries 9°19' | Rahu Leo 6°38'. Canonical: `docs/family/IKRAM_CHART.md`.
 
 | Planet | Sign | Degree | House |
 |--------|------|--------|-------|
@@ -102,7 +106,9 @@
 
 ---
 
-## GHOFRAN (Virgo ASC ~23°)
+## GHOFRAN (Leo ASC 16°47')
+
+> ✅ **Engine correction (2026-10-06):** table below = Version-A history. Engine: ASC **Leo** 16°47' (not Virgo) | Sun Virgo 10°20' Hasta P1 (H2) | **Moon Cancer 8°31' Pushya (H12) — not Libra** | Mercury Virgo 7°19' | Venus Libra 10°44' | Mars Gemini 18°37' | Jupiter Taurus 26°53' | Saturn Aquarius 20°25' | Rahu Pisces 12°22' / Ketu Virgo 12°22' (Hasta). Dasha: **Saturn MD 2024-09→2042-09** (V-A "Rahu MD" mislabeled). Canonical: `docs/family/GHOFRAN_CHART.md`.
 
 | Planet | Sign | Degree | House |
 |--------|------|--------|-------|
@@ -134,7 +140,9 @@
 
 ---
 
-## ZOHRA (Pisces ASC — estimated)
+## ZOHRA (Capricorn ASC 18°59' — noon default)
+
+> ✅ **Engine correction (2026-10-06):** table below = Version-A history. Engine: ASC **Capricorn** 18°59' Shravana (not Pisces) | Sun Scorpio 15°53' Anuradha P4 | **Moon Virgo 28°11' Chitra (H9) — not Scorpio** | Mercury Scorpio 4°25' | Venus Libra 15°02' + Mars Libra 16°50' Swati (**NOT** Sagittarius stellium, **NOT** exalted) | Jupiter Sagittarius 17°27' own sign | Saturn Taurus 24°14' | Rahu Sagittarius 25°23' PAsh (not Leo/Hasta). Dasha: **Saturn MD 2011→2030**. Canonical: `docs/family/ZOHRA_CHART.md`.
 
 | Planet | Sign | Degree | House |
 |--------|------|--------|-------|
@@ -166,7 +174,9 @@
 
 ---
 
-## FATHER (Pisces ASC — estimated)
+## FATHER (Gemini ASC 16°52' — provisional, date unconfirmed)
+
+> ✅ **Engine correction (2026-10-06):** table below = Version-A history; birth **date unconfirmed** (provisional 1961-03-31 noon). Engine: ASC Gemini 16°52' Ardra (not Pisces) | Sun Pisces 17°11' Revati (H10 — not H1) | Moon Virgo 8°04' UP (H4 — not Taurus) | Mercury Aquarius 21°42' | Venus Aries 3°28' | **Mars Gemini 19°53' conj ASC** | Jupiter Capricorn 9°22' | **Saturn Capricorn 5°19' — not Gemini** | **Rahu Leo 11°17' Magha — not Virgo/24° Aquarius axis**. Canonical: `docs/family/FATHER_CHART.md`.
 
 | Planet | Sign | Degree | House |
 |--------|------|--------|-------|
@@ -198,7 +208,9 @@
 
 ---
 
-## OUMKELTOUM (Aries ASC — estimated)
+## OUMKELTOUM (date conflict — Aug 4 vs Aug 8)
+
+> ⚠️ **Triage (2026-10-06):** birth **date conflict unresolved** — Aug 4 1968 (`frontend/data/family.json`) vs Aug 8 (`docs/family/DATA_COLLECTION_GUIDE.md`). Table below = Version-A positions, NOT engine-verified. Engine chart exists for the Aug 4 input; Aries-ASC estimate unverified. Rebuild after the family confirms the date. Canonical: `docs/family/OUMKELTOUM_CHART.md`.
 
 | Planet | Sign | Degree | House |
 |--------|------|--------|-------|
@@ -230,7 +242,9 @@
 
 ---
 
-## SARA (Taurus ASC — estimated)
+## SARA (Taurus ASC 19°06' — date conflict May 24 vs Jun 17)
+
+> ⚠️ **Triage (2026-10-06):** birth **date conflict unresolved** — May 24 OR Jun 17 2004; table below reflects the May 24 input, everything shifts if Jun 17 is true. Engine (May 24): ASC Taurus 19°06' Rohini | Sun Taurus 9°28' Krittika | Moon Cancer 4°16' Pushya | Mercury Aries 15°48' | Venus Gemini 1°43' + Mars Gemini 16°46' + Saturn Gemini 17°28' (H2) | Jupiter Leo 15°55' | Rahu Aries 16°15'. Note: V-A "Mars Virgo Hasta" and "Rahu Aquarius" are wrong. Canonical: `docs/family/SARA_CHART.md`.
 
 | Planet | Sign | Degree | House |
 |--------|------|--------|-------|
@@ -264,16 +278,18 @@
 
 ## FAMILY SUMMARY — WHOLE SIGN
 
-| Member | ASC | Stellium | Key Theme |
+| Member | ASC | Stellium (engine) | Key Theme |
 |--------|-----|----------|-----------|
-| Kamel | Gemini | H9 (Sun, Merc, Sat) | Teaching dharma |
-| Kheireddine | Virgo | H11 (Ven, Mars, Ketu) | Gains through relationships |
-| Ikram | Virgo | H1 (Moon, Ven, Jup) + H12 (Sun, Merc, Ketu) | Identity + spirituality |
-| Ghofran | Virgo | None (Sat-Rahu H6) | Overcoming obstacles |
-| Zohra | Pisces | H10 (Ven, Mars, Jup) | Career mastery |
-| Father | Pisces | H1 (Sun, Merc, Jup) | Teaching identity |
-| Oumkeltoum | Aries | H4 (Ven, Mars, Jup) | Home transformation |
-| Sara | Taurus | H2 (Ven, Jup, Rahu) | Wealth and family |
+| Kamel | Gemini 21°31' | H9 (Sun, Merc, Mars) | Teaching dharma |
+| Kheireddine | Pisces 5°43' | H10 (Saturn, Rahu) + H8 (Merc, Venus) | Career karma + partnership axis (Sun-Jupiter H7) |
+| Ikram | Virgo 8°50' | H12 (Sun, Merc, Venus, Rahu) | Spirituality/outside-self |
+| Ghofran | Leo 16°47' | H2 (Sun, Merc) | Partnerships (Sat H7, Rahu H8) |
+| Zohra | Capricorn 18°59' | H10 (Venus, Mars) + H11 (Sun, Merc) | Career mastery |
+| Father | Gemini 16°52' (provisional) | none — Mars on ASC | Mars-on-rising initiative |
+| Oumkeltoum | TRIAGE | TRIAGE (date conflict Aug 4 vs Aug 8) | — |
+| Sara | Taurus 19°06' (May 24 input) | H2 (Venus, Mars, Saturn) | Wealth and family |
+
+*(Engine rebuild 2026-10-06 — replaces the Version-A stellium column.)*
 
 ---
 
@@ -281,16 +297,17 @@
 
 | Member | Accuracy | Notes |
 |--------|----------|-------|
-| Kamel | ACCURATE | Exact time from family |
-| Kheireddine | ACCURATE | Family records |
-| Ikram | ACCURATE | Family records |
-| Ghofran | APPROXIMATE | Dawn estimate, needs hospital records |
-| Zohra | NOON DEFAULT | Needs rectification |
-| Father | RECTIFIED DATE | Year confirmed, time estimated |
-| Oumkeltoum | NOON DEFAULT | Needs rectification |
-| Sara | ACCURATE | Exact time from family |
+| Kamel | ACCURATE | Exact time from family (14:00 CET) |
+| Kheireddine | DATE OK, TIME ESTIMATE | Born Oct 4 1992; 18:00 unverified (engine ASC Pisces 5°43') |
+| Ikram | DATE OK, TIME ESTIMATE | Born Sep 8 1998; engine ASC Virgo 8°50' from assumed time |
+| Ghofran | APPROXIMATE | Born Sep 27 2024; time estimate, engine ASC Leo 16°47' |
+| Zohra | NOON DEFAULT | Needs rectification (engine ASC Capricorn 18°59') |
+| Father | DATE UNCONFIRMED | Provisional 1961-03-31 noon (engine ASC Gemini 16°52') |
+| Oumkeltoum | DATE CONFLICT | Aug 4 vs Aug 8 unresolved; noon default |
+| Sara | DATE CONFLICT | May 24 OR Jun 17 2004 unresolved (engine = May 24 06:30) |
 
 ---
 
 Source: MASTER_FAMILY_CALCULATIONS.md (Lahiri ayanamsa, Whole Sign houses)
 Generated: 2026-07-31
+Corrected: 2026-10-06 (engine triage — Kamel + Kheireddine tables rebuilt; all other tables marked superseded)
