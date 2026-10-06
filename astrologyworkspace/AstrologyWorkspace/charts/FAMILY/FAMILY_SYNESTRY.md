@@ -1,8 +1,12 @@
 # Family Synastry Analysis
 
 > **Deep integration of family charts, personality mapping, and Quranic belief system**
-> **Last Updated:** 2026-07-27
+> **Last Updated:** 2026-10-06
 > **Status:** Initial framework — birth data needed for Ikram, Ghofran, Sara
+
+> ⚠️ **CORRECTION 2026-10-06:** Kamel's corrected chart per engine = **Moon Virgo 5°50' Uttara Phalguni H4, Venus Aries, Mars Aquarius, Jupiter Purva Ashadha, Saturn Pisces** (Version A said Moon Scorpio/Anuradha, Venus Capricorn, Mars/Saturn Bharani, Jupiter Jyeshta). Bond claims below built on those V-A placements are marked superseded and pending re-derivation (todo 3). Also pending todo-3 triage: other members' rows conflict with engine (e.g. engine Father Sun Revati / Moon Uttara Phalguni — this file says Purva Bhadra / Rohini; engine Kheireddine Moon Uttara Ashadha — says Dhanishta). Kheireddine dasha: Rahu Maha 2014-02-09 → 2032-02-10 (not the Mercury framing used in older notes).
+
+---
 
 ---
 
@@ -54,15 +58,15 @@
 | Planet | Sidereal | Nakshatra |
 |--------|----------|-----------|
 | Sun | 22°26' Aqu | Purva Bhadra |
-| Moon | 5°50' Sco | Anuradha |
+| Moon | 5°50' Vir | Uttara Phalguni |
 | Mercury | 4°39' Aqu | Dhanishta |
-| Venus | 6°41' Cap | Uttara Ashadha |
-| Mars | 18°33' Ari | Bharani |
-| Jupiter | 27°20' Sco | Jyeshta |
-| Saturn | 17°35' Ari | Bharani |
+| Venus | 6°42' Ari | Ashwini |
+| Mars | 22°01' Aqu | Purva Bhadra |
+| Jupiter | 18°50' Sag | Purva Ashadha |
+| Saturn | 2°16' Pis | Purva Bhadra |
 | Rahu | 25°15' Vir | Chitra |
 
-**Core Pattern:** Gemini rising + Punarvasu Moon = storyteller, teacher, messenger. Purva Bhadra Sun = spiritual seeker. Anuradha Moon = devotion through transformation. Bharani Mars-Saturn = karmic burden, transformation through pain.
+**Core Pattern:** Gemini rising (Punarvasu ASC) + Virgo Uttara Phalguni Moon = precise, duty-minded communicator; service through analysis, home as base (H4). Purva Bhadra Sun = spiritual seeker. *(Corrected 2026-10-06: V-A said "Punarvasu Moon / Anuradha Moon = devotion through transformation / Bharani Mars-Saturn = karmic burden" — Mars is Aquarius and Saturn is Pisces in the engine; those bond claims below are marked superseded.)*
 
 ---
 
@@ -73,7 +77,7 @@
 **Key Connections:**
 1. **Zohra Moon (Jyeshta) ↔ Kheireddine Jupiter (Jyeshta)** — Same nakshatra! Mother's emotional core is in the same nakshatra as Kheireddine's Jupiter. This means Kheireddine's wisdom and spiritual growth (Jupiter) is deeply connected to his mother's emotional patterns (Moon). She is his spiritual teacher through emotional experience.
 
-2. **Zohra Sun (Anuradha) ↔ Kamel Moon (Anuradha)** — Mother's Sun in the same nakshatra as Kamel's Moon! This means Kamel's emotional nature (Moon) mirrors his mother's core identity (Sun). He carries her devotion and transformation in his emotional body.
+2. **Zohra Sun (Anuradha) ↔ Kamel Moon** — *(superseded 2026-10-06: Kamel Moon = Virgo Uttara Phalguni, not Anuradha — mother-son shared-nakshatra claim dead; engine instead shows **Kamel Moon UP = Father Moon UP** as the real same-nakshatra Moon bond, pending interpretation)* Mother's Sun in Anuradha; Kamel's emotional nature no longer mirrors it by nakshatra.
 
 3. **Zohra Jupiter (Sagittarius) ↔ Kheireddine Mars (Aries)** — Trine aspect (fire signs). Mother's wisdom supports Kheireddine's drive and ambition. Natural support for action.
 
@@ -87,17 +91,17 @@
 ### Zohra ↔ Kamel (Mother → Son)
 
 **Key Connections:**
-1. **Zohra Sun (Anuradha) ↔ Kamel Moon (Anuradha)** — Direct nakshatra bond. Kamel's emotional body is tuned to his mother's core identity. He feels her devotion, her transformation, her loyalty as his own emotions.
+1. **Zohra Sun (Anuradha) ↔ Kamel Moon** — *(superseded 2026-10-06: Kamel Moon = Virgo UP, not Anuradha — direct nakshatra bond dead; interpretation pending re-derivation.)*
 
-2. **Zohra Moon (Jyeshta) ↔ Kamel Jupiter (Jyeshta)** — Same as Kheireddine! Both brothers share this mother connection through Jupiter in Jyeshta. Mother's emotional depth feeds both their spiritual wisdom.
+2. **Zohra Moon (Jyeshta) ↔ Kamel Jupiter** — *(superseded 2026-10-06: Kamel Jupiter = Sagittarius Purva Ashadha, not Jyeshta — shared-Jyeshtha mother connection dead for Kamel; Kheireddine's side pending todo-3 triage.)*
 
-3. **Zohra Mars (Sagittarius) ↔ Kamel Mars (Aries)** — Square aspect (fire signs). Mother's Mars squares Kamel's Mars. This can create friction in how they assert themselves — she is more philosophical, he is more impulsive. But squares also create growth through tension.
+3. **Zohra Mars (Sagittarius) ↔ Kamel Mars (Aquarius)** — *(corrected 2026-10-06: engine Kamel Mars = Aquarius 22°01' — this is a **sextile**, not the V-A square.)* Tension/friction claim from the V-A square is superseded; easy cooperative flow between their assertiveness styles.
 
 4. **Zohra Jupiter (Sagittarius) ↔ Kamel Sun (Aquarius)** — Trine. Mother's wisdom supports Kamel's identity and self-expression. Natural support for his unconventional path.
 
 **Quranic Mapping:**
-- Zohra Anuradha + Kamel Anuradha Moon = Surah Ad-Duha (93) — "Your Lord has not abandoned you, nor has He become hateful"
-- This bond ensures Kamel never feels emotionally abandoned — mother's devotion is his emotional anchor
+- ~~Zohra Anuradha + Kamel Anuradha Moon = Surah Ad-Duha (93)~~ *(superseded 2026-10-06: Kamel Moon = Virgo UP — mapping pending re-derivation; Zohra's Anuradha Sun alone still stands)*
+- ~~This bond ensures Kamel never feels emotionally abandoned~~ *(V-A framing — pending re-derivation)*
 
 ### Father ↔ Kheireddine (Father → Son)
 
@@ -121,13 +125,13 @@
 
 2. **Father Jupiter (Purva Bhadra) ↔ Kamel Sun (Purva Bhadra)** — Father's Jupiter and Sun both in Purva Bhadra. Father is doubly a spiritual teacher for Kamel.
 
-3. **Father Moon (Rohini) ↔ Kamel Moon (Anuradha)** — Opposite nakshatras (Taurus vs Scorpio axis). Father's nurturing (Rohini) meets Kamel's emotional intensity (Anuradha). They understand each other through opposition — complementary emotional styles.
+3. **Father Moon (Rohini) ↔ Kamel Moon** — *(superseded/corrected 2026-10-06: engine shows **Father Moon = Virgo 8°07' Uttara Phalguni** and **Kamel Moon = Virgo 5°50' UP** — same nakshatra, 2.2° apart! The V-A "Rohini vs Scorpio Taurus-axis opposition" framing is dead. The real bond: identical Moon nakshatra — father-son emotional match, pending interpretation (todo 3).)*
 
-4. **Father Venus (Bharani) ↔ Kamel Mars-Saturn (Bharani)** — Father's Venus (love, beauty) in the same nakshatra as Kamel's Mars-Saturn (drive, karma). Father's love is expressed through the same channel as Kamel's karmic burden. Father's love helps Kamel transform his karma.
+4. **Father Venus (Bharani) ↔ Kamel Mars-Saturn** — *(superseded 2026-10-06: engine Kamel Mars = Aquarius Purva Bhadra, Saturn = Pisces Purva Bhadra — neither is in Bharani; "Father's love meets Kamel's karmic burden through Bharani" is dead. Father's Venus Bharani row pending todo-3 triage.)*
 
 **Quranic Mapping:**
-- Father Bharani Venus + Kamel Bharani Mars-Saturn = Surah Ash-Sharh (94) — "Indeed, with hardship comes ease"
-- Father's love (Venus) is the ease that comes with Kamel's hardship (Mars-Saturn)
+- ~~Father Bharani Venus + Kamel Bharani Mars-Saturn = Surah Ash-Sharh (94)~~ *(superseded 2026-10-06)*
+- ~~Father's love (Venus) is the ease that comes with Kamel's hardship (Mars-Saturn)~~ *(V-A framing — pending re-derivation)*
 
 ---
 
@@ -140,9 +144,9 @@
 
 2. **Kheireddine Mars (Krittika) ↔ Father Mars (Krittika)** — Both share Father's Mars nakshatra. Father's drive and ambition lives in both brothers.
 
-3. **Kheireddine Jupiter (Jyeshta) ↔ Kamel Jupiter (Jyeshta)** — Same nakshatra! Both have Jupiter in Jyeshta — deep wisdom, transformation, spiritual power. They share the same spiritual teacher archetype.
+3. **Kheireddine Jupiter ↔ Kamel Jupiter** — *(superseded 2026-10-06: engine Kamel Jupiter = Sagittarius 18°50' Purva Ashadha, NOT Jyeshta — shared-Jyeshtha wisdom-channel claim dead for Kamel; Kheireddine's Jupiter (engine: Virgo 5°00' UP) pending todo-3 triage. Note: engine actually puts **Kheireddine Jupiter UP 5°00' conjunct Kamel Moon UP 5°50'** — a real near-exact bond, pending interpretation.)*
 
-4. **Kheireddine Venus (P.Phalguni) ↔ Kamel Moon (Anuradha)** — Venus and Moon in adjacent nakshatras. Kheireddine's love and creativity supports Kamel's emotional depth.
+4. **Kheireddine Venus (P.Phalguni) ↔ Kamel Moon** — *(superseded 2026-10-06: Kamel Moon = Virgo UP, not Anuradha — adjacency claim dead; pending re-derivation.)*
 
 5. **Kheireddine Rahu (Swati) ↔ Kamel Rahu (Chitra)** — Both Rahu in Libra-Virgo axis. Both seeking balance, beauty, and craftsmanship in different ways.
 
@@ -193,8 +197,8 @@
 | **Jyeshta** | Kheireddine (Jupiter), Kamel (Jupiter), Mother (Moon) | Both brothers share Jupiter here. Mother's emotional depth feeds their wisdom. |
 | **Dhanishta** | Kheireddine (Moon), Kamel (Mercury) | Emotional-communication bridge between brothers. |
 | **Rohini** | Mother (Saturn), Father (Moon) | Father's emotions shaped by mother's discipline. |
-| **Anuradha** | Mother (Sun), Kamel (Moon) | Kamel carries mother's devotion in his emotional body. |
-| **Bharani** | Father (Venus), Kamel (Mars, Saturn) | Father's love meets Kamel's karmic burden. |
+| **Anuradha** | Mother (Sun) | Kamel's Moon removed — corrected to Virgo Uttara Phalguni (2026-10-06). Mother-son Anuradha bond superseded; engine shows **Kamel Moon UP = Father Moon UP** instead (pending interpretation). |
+| **Bharani** | Father (Venus) | Father's love channel. *(Corrected 2026-10-06: Kamel's Mars/Saturn moved out — engine Mars Aquarius Purva Bhadra, Saturn Pisces Purva Bhadra.)* |
 | **Krittika** | Kheireddine (Mars), Father (Mars) | Father's drive lives in both. |
 
 ---
@@ -216,7 +220,7 @@
 3. **The Writer (Al-Qalam 68:1-4)** — Kamel
    - Purva Bhadra Sun = "Nun. By the pen and what they inscribe"
    - His destiny IS writing — the pen is his tool
-   - Connected to his Anuradha Moon (devotion through writing)
+   - Connected to his Moon *(corrected 2026-10-06: Virgo Uttara Phalguni, not Anuradha — "devotion through writing" link pending re-derivation)*
 
 4. **The Helper (Ad-Duha 93)** — Zohra (Mother)
    - Anuradha Sun = devotion through transformation
@@ -231,7 +235,7 @@ The Mahi family carries a specific Quranic mission:
 2. **Teach wisdom** (Kheireddine-Jyeshta + Kamel-Jyeshta)
 3. **Write it down** (Kamel's Al-Qalam connection)
 4. **Protect the family** (Zohra's Raj Yoga)
-5. **Transform through devotion** (Zohra's Anuradha + Kamel's Anuradha Moon)
+5. **Transform through devotion** (Zohra's Anuradha + Kamel's Anuradha Moon → *corrected 2026-10-06: Kamel Moon = Virgo UP — superseded, pending re-derivation*)
 
 This is not random — it is a **family-level Quranic blueprint**. The father seeks, the mother protects, the eldest brother teaches, the youngest brother writes. Together they complete the cycle: Seek → Protect → Teach → Write.
 
@@ -304,13 +308,13 @@ FATHER (Seeker) ──── ZOHRA (Protector)
     ├── KAMEL (Writer)
     │       │
     │       ├── Sun Purva Bhadra ←→ Father Sun Purva Bhadra
-    │       │   (Father's spiritual quest lives in him)
+    │       │   (Father's spiritual quest lives in him) *(Father's Sun row pending todo-3 triage — engine says Revati)*
     │       │
-    │       ├── Moon Anuradha ←→ Mother Sun Anuradha
-    │       │   (Mother's devotion lives in his emotions)
+    │       ├── Moon Uttara Phalguni ←→ Father Moon Uttara Phalguni
+    │       │   (Corrected 2026-10-06: same-nakshatra father-son Moon bond — was "Moon Anuradha ←→ Mother Sun Anuradha"; superseded, pending interpretation)
     │       │
-    │       └── Mars-Saturn Bharani ←→ Father Venus Bharani
-    │           (Father's love transforms his karma)
+    │       └── Mars/Saturn Purva Bhadra ←→ Father Venus Bharani
+    │           (V-A "Bharani transforms his karma" superseded 2026-10-06)
     │
     ├── IKRAM (Healer)
     │       └── Virgo rising (estimated) — practical service

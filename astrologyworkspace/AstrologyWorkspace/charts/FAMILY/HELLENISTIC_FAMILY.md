@@ -1,8 +1,10 @@
 # Hellenistic & Harmonic Techniques — Family-Wide Analysis
 
 > **Profections, LOTS, Sect, Receiving, D12 Harmonic for the Mahi Family**
-> **Last Updated:** 2026-07-27
+> **Last Updated:** 2026-10-06
 > **System:** Sidereal (Lahiri Ayanamsa), Whole Sign Houses
+
+> ⚠️ **CORRECTION 2026-10-06:** Kamel's Moon = **Virgo 5°50' Uttara Phalguni H4** (Version A said Scorpio 5°50' debilitated, 6th House). All Kamel claims below built on V-A placements — "Moon in Scorpio / 6th house", "Venus Capricorn", "Mars in Aries (exalted)", "Saturn in Aquarius (own sign)", "Sun/Mercury/Saturn Aquarius stellium" (Saturn is Pisces; Mars joins the stellium) — are pending re-derivation (todo 3). Zohra's Scorpio Sun/Moon rows remain valid; other members' rows pending todo-3 triage.
 
 ---
 

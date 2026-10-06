@@ -1,5 +1,7 @@
 # Yogas & Special Combinations Analysis
 
+> ⚠️ **CORRECTION 2026-10-06:** Kamel's natal per engine = **Moon Virgo 5°50' UP H4**, Venus Aries H11, Mars Aquarius H9, Saturn Pisces H10 (Version A said Moon Scorpio 6th, Venus Capricorn, Mars Aries, Saturn Aquarius). All "Moon in Scorpio (6th House)" / "Moon-Pluto conjunction" / Saturn-Aquarius yoga analyses below = Version A, pending re-derivation (todo 3). Canonical natal: `charts/FAMILY/MASTER_FAMILY_CALCULATIONS.md`.
+
 ## Major Yogas in Your Chart
 
 ### 1. Raja Yoga (Royal Combination)
@@ -288,11 +290,12 @@
 
 ---
 
-### 3. Moon-Pluto Conjunction (6th House)
-**Moon**: Scorpio 5°50'
-**Pluto**: Scorpio 9°18'
+### 3. ~~Moon-Pluto Conjunction (6th House)~~ *(superseded 2026-10-06)*
+**Moon**: Virgo 5°50' (H4) — engine-corrected; V-A said "Scorpio 5°50'"
+**Pluto**: Scorpio 9°18' (H6) — unchanged
+**Note**: No conjunction — Moon (Virgo) and Pluto (Scorpio) are ~2.7 signs apart. Interpretation below = Version A, pending re-derivation.
 
-**Interpretation**:
+**Interpretation** *(V-A)*:
 - Emotional intensity and transformation
 - Healing through emotional depth
 - Psychological insight

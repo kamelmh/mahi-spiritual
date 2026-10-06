@@ -14,10 +14,10 @@
 | **AmK** (AmatyaKaraka) | Mars | 22°01' | Aquarius | Purva Bhadra | 9 | Career, Service |
 | **BK** (BhratriKaraka) | Jupiter | 18°50' | Sagittarius | Purva Ashadha | 7 | Siblings, Teachers |
 | **MK** (MatruKaraka) | Venus | 6°42' | Aries | Ashwini | 11 | Mother, Emotions |
-| **PiK** (PitruKaraka) | Moon | 5°50' | Scorpio | Anuradha | 4 | Father, Ancestors |
+| **PiK** (PitruKaraka) | Moon | 5°50' | Virgo | Uttara Phalguni | 4 | Father, Ancestors |
 | **PuK** (PutraKaraka) | Rahu | 25°09' | Virgo | Chitra | 4 | Children, Creativity |
 | **GK** (GnatiKaraka) | Mercury | 4°39' | Aquarius | Dhanishta | 9 | Relatives, Competition |
-| **DK** (DaraKaraka) | Saturn | 2°16' | Aquarius | Dhanishta | 10 | Spouse, Partnership |
+| **DK** (DaraKaraka) | Saturn | 2°16' | Pisces | Purva Bhadra | 10 | Spouse, Partnership |
 
 ---
 
@@ -97,21 +97,23 @@
 
 ---
 
-### 5. PiK (PitruKaraka) = Moon at 5°50' Scorpio
+### 5. PiK (PitruKaraka) = Moon at 5°50' Virgo
 **Father/Ancestors Indicator**
 
-**Meaning**: Your father or spiritual lineage is represented by **emotional transformation and devotion**.
+**Meaning**: Your father or spiritual lineage is represented by **devotion through duty and service** *(corrected 2026-10-06 — V-A said "emotional transformation and devotion" from Scorpio/Anuradha)*.
 
 **Key Insights**:
-- **Sign**: Scorpio - Transformation, depth, occult
-- **Degree**: 5° - Freedom, change, versatility
-- **Nakshatra**: Anuradha - Devotion, friendship, spiritual discipline
+- **Sign**: Virgo - Analysis, service, refinement *(corrected from Scorpio)*
+- **Degree**: 5° - Harmony, relationships, balance
+- **Nakshatra**: Uttara Phalguni - Purpose, order, patronage *(corrected from Anuradha)*
 - **House**: 4th - Home, inner peace, emotional foundation
 
 **Soul Message**:
-> "Your spiritual lineage carries deep emotional transformation. Your father represents devoted emotional depth."
+> "Your spiritual lineage runs through steady service and rightful order. Your father represents disciplined, duty-bound care."
 
-**Ancestral Gift**: You inherited the ability to transform emotions into spiritual wisdom.
+**Ancestral Gift**: You inherited the ability to bring order and healing through consistent service.
+
+> *Interpretive passages elsewhere still describe the V-A Scorpio/Anuradha Moon — pending re-derivation (todo 3).*
 
 ---
 
@@ -204,7 +206,7 @@
 ### 3. PiK-MK Relationship (Moon-Venus)
 **The Emotional Foundation**
 
-**Meaning**: Your emotional lineage (Moon) and emotional expression (Venus) are in different signs but both water/fire energy.
+**Meaning**: Your emotional lineage (Moon) and emotional expression (Venus) are in different signs and elements — Moon in Virgo (earth), Venus in Aries (fire). *(corrected 2026-10-06 — V-A said "both water/fire energy")*
 
 **Implications**:
 - **Emotional transformation** through healing relationships
@@ -263,7 +265,7 @@
 ---
 
 ### 3. Emotional Transformation
-**Current State**: Moon-Pluto intensity can be overwhelming
+**Current State**: Pluto's Anuradha intensity can be overwhelming *(corrected: Moon is Virgo UP — no Moon-Pluto conjunction)*
 **Required Change**: Transform emotions into wisdom
 **How**: Daily emotional processing, therapy, healing work
 

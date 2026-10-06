@@ -1,11 +1,23 @@
 ======================================================================
-  FAMILY ASTROLOGY — COMPLETE HOUSE & PLANET ANALYSIS
+  FAMILY ASTROLOGY ï¿½ COMPLETE HOUSE & PLANET ANALYSIS
   Using VERIFIED positions from MASTER_FAMILY_CALCULATIONS.md
   Placidus House System | Lahiri Ayanamsa | El Bayadh, Algeria
 ======================================================================
 
+  *** CORRECTION 2026-10-06 â€” DO NOT USE THE TABLES BELOW ***
+  This file's house/ASC data is invalid: it claims ASC Capricorn 4deg 37'
+  for Kamel, but the verified ascendant is Gemini 21deg 31' (Punarvasu).
+  Planet rows are also a mixed Version-A/intermediate set (Moon Scorpio,
+  Venus Capricorn, Mars Aries). Canonical Kamel natal:
+    - charts/FAMILY/MASTER_FAMILY_CALCULATIONS.md (corrected table)
+    - 01_Birth_Chart_Analysis.md
+    - frontend/data/family.json (engine)
+  Kamel Moon corrected: Virgo 5deg 50' Uttara Phalguni pada 3, Whole-Sign H4.
+  Rows below retained as historical artifact only.
 ======================================================================
-  KAMEL — COMPLETE HOUSE & PLANET ANALYSIS
+
+======================================================================
+  KAMEL ï¿½ COMPLETE HOUSE & PLANET ANALYSIS
 ======================================================================
   Birth: 1996-03-06 14:00
   Time Accuracy: ACCURATE - Exact time from family
@@ -75,7 +87,7 @@
   Empty: H5, H6, H7, H8, H9, H11, H12
 
 ======================================================================
-  KHEIREDDINE — COMPLETE HOUSE & PLANET ANALYSIS
+  KHEIREDDINE ï¿½ COMPLETE HOUSE & PLANET ANALYSIS
 ======================================================================
   Birth: 1992-10-04 18:00
   Time Accuracy: ACCURATE - Family records
@@ -145,7 +157,7 @@
   Empty: H4, H5, H6, H7, H9, H12
 
 ======================================================================
-  IKRAM — COMPLETE HOUSE & PLANET ANALYSIS
+  IKRAM ï¿½ COMPLETE HOUSE & PLANET ANALYSIS
 ======================================================================
   Birth: 1998-09-08 08:00
   Time Accuracy: ACCURATE - Family records
@@ -216,7 +228,7 @@
   Empty: H1, H2, H3, H5, H6, H7, H11, H12
 
 ======================================================================
-  GHOFRAN — COMPLETE HOUSE & PLANET ANALYSIS
+  GHOFRAN ï¿½ COMPLETE HOUSE & PLANET ANALYSIS
 ======================================================================
   Birth: 2024-09-27 05:00
   Time Accuracy: APPROXIMATE - Dawn estimate, needs hospital records
@@ -285,7 +297,7 @@
   Empty: H3, H4, H5, H11, H12
 
 ======================================================================
-  ZOHRA — COMPLETE HOUSE & PLANET ANALYSIS
+  ZOHRA ï¿½ COMPLETE HOUSE & PLANET ANALYSIS
 ======================================================================
   Birth: 1972-12-01 12:00
   Time Accuracy: NOON DEFAULT - Needs rectification
@@ -354,7 +366,7 @@
   Empty: H1, H3, H5, H7, H11
 
 ======================================================================
-  FATHER — COMPLETE HOUSE & PLANET ANALYSIS
+  FATHER ï¿½ COMPLETE HOUSE & PLANET ANALYSIS
 ======================================================================
   Birth: 1961-03-31 12:00
   Time Accuracy: RECTIFIED DATE - Year confirmed, time estimated (noon)
@@ -423,7 +435,7 @@
   Empty: H2, H3, H4, H6, H7, H11, H12
 
 ======================================================================
-  OUMKELTOUM — COMPLETE HOUSE & PLANET ANALYSIS
+  OUMKELTOUM ï¿½ COMPLETE HOUSE & PLANET ANALYSIS
 ======================================================================
   Birth: 1994-08-04 12:00
   Time Accuracy: NOON DEFAULT - Needs rectification
@@ -493,7 +505,7 @@
   Empty: H1, H2, H3, H6, H7, H9, H12
 
 ======================================================================
-  SARA — COMPLETE HOUSE & PLANET ANALYSIS
+  SARA ï¿½ COMPLETE HOUSE & PLANET ANALYSIS
 ======================================================================
   Birth: 2004-05-24 06:30
   Time Accuracy: ACCURATE - Exact time from family

@@ -63,14 +63,16 @@
 | Planet | Sign | Degree | House | Nakshatra | Pada |
 |--------|------|--------|-------|-----------|------|
 | Sun | Aquarius | 22°26' | 9 | Purva Bhadra | 1 |
-| Moon | Scorpio | 5°50' | 6 | Anuradha | 2 |
+| Moon | Virgo | 5°50' | 4 | Uttara Phalguni | 3 |
 | Mercury | Aquarius | 4°39' | 9 | Dhanishta | 4 |
-| Venus | Capricorn | 6°41' | 8 | Uttara Ashadha | 4 |
-| Mars | Aries | 18°33' | 11 | Bharani | 3 |
+| Venus | Aries | 6°42' | 11 | Ashwini | 3 |
+| Mars | Aquarius | 22°01' | 9 | Purva Bhadra | 1 |
 | Jupiter | Sagittarius | 18°50' | 7 | Purva Ashadha | 2 |
-| Saturn | Aquarius | 2°16' | 9 | Dhanishta | 4 |
+| Saturn | Pisces | 2°16' | 10 | Purva Bhadra | 4 |
 | Rahu | Virgo | 25°15' | 4 | Chitra | 1 |
 | Ketu | Pisces | 25°15' | 10 | Revati | 3 |
+
+> *Corrected 2026-10-06 from Version A rows (Moon Scorpio/Anuradha H6, Venus Capricorn, Mars Aries Bharani, Saturn Aquarius Dhanishta). Engine source: `frontend/data/family.json`.*
 
 ### 2. ANNUAL PROFECTIONS
 
@@ -106,12 +108,12 @@
 
 **Lot of Fortune:** Cancer 16°16' (4th House)
 - Lord: Moon (rules Cancer)
-- Moon placement: Scorpio 5°50' (6th House)
+- Moon placement: Virgo 5°50' (4th House) *(corrected 2026-10-06 — V-A said Scorpio 6th)*
 - Interpretation: Physical fortune tied to home, emotional security
 
 **Lot of Spirit:** Aquarius 14°27' (9th House)
 - Lord: Saturn (rules Aquarius)
-- Saturn placement: Aquarius 2°16' (9th House)
+- Saturn placement: Pisces 2°16' (10th House) *(corrected 2026-10-06 — V-A said Aquarius 9th)*
 - Interpretation: Career purpose through philosophy, teaching, writing
 
 ### 5. ZODIACAL RELEASING
@@ -147,15 +149,15 @@
 | Sun | Diurnal | Strong |
 | Moon | Nocturnal | Weaker |
 | Jupiter | Diurnal | Strong + Exalted |
-| Saturn | Diurnal | Strong + in Aquarius |
-| Mars | Nocturnal | Weaker + Exalted |
-| Venus | Nocturnal | Weaker + in Capricorn |
+| Saturn | Diurnal | Strong + in Pisces *(corrected — V-A said Aquarius)* |
+| Mars | Nocturnal | Weaker + in Aquarius (neutral) *(corrected — V-A said "Exalted" in Aries)* |
+| Venus | Nocturnal | Weaker + in Aries *(corrected — V-A said Capricorn)* |
 | Mercury | Neutral | Balanced |
 
 ### 8. RECEIVING
 
 - Mercury receives Jupiter: Mercury in Aquarius receives Jupiter's wisdom
-- Saturn receives Mercury: Both in Aquarius — mutual reception
+- Saturn receives Mercury: ~~Both in Aquarius — mutual reception~~ *(corrected 2026-10-06: Saturn is Pisces, Mercury Aquarius — no mutual reception)*
 
 ### 9. RAHU/KETU ANALYSIS
 
@@ -181,6 +183,8 @@
 | Ketu | Fomalhaut | 1°06' | Spiritual vision |
 
 ### 11. EGYPTIAN TERMS
+
+> ⚠️ Positions in the Egyptian Terms and Decans tables below = Version A (Moon Scorpio, Venus Capricorn, Mars Aries, Saturn Aquarius). Corrected positions are in §1 — terms/decan rulerships pending recalculation (todo 3).
 
 | Planet | Position | Term Ruler | Interpretation |
 |--------|----------|------------|----------------|
@@ -238,12 +242,14 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ### 17. VIMSHOTTARI DASHA
 
-**Current:** Mercury Mahadasha (2011-2028)
-**Upcoming (Version B):** Jupiter Mahadasha for both — Kamel 2032-10-22->2048, Kheireddine 2031-11->2047-11; Ketu Mahadasha 2084-10-22 (Kamel) / ~2083-11 (Kheireddine).
+**Current:** Rahu Mahadasha (2014-10-23 → 2032-10-22), Venus Bhukti (2026-05-12 → 2029-05-12) *(Version A said "Mercury Mahadasha 2011-2028" — reconciled to Version B / `dasha.json`)*
+**Upcoming (Version B):** Jupiter Mahadasha for both — Kamel 2032-10-22→2048-10-22, Kheireddine 2032-02-10→2048-02-10; Ketu Mahadasha 2084-10-22 (Kamel) / 2084-02 (Kheireddine).
 
 ---
 
 ## KHEIREDDINE — MASTER CALCULATION
+
+> ⚠️ **PENDING TRIAGE (2026-10-06):** The natal tables in this section conflict with the engine (engine: ASC Pisces, Moon Capricorn 0°20' Uttara Ashadha, etc.). Kamel's tables above are corrected; Kheireddine's = todo-3 triage. His dasha is corrected: **Rahu Maha 2014-02-09 → 2032-02-10** (see §17 note above).
 
 **Birth:** October 4, 1992, 18:00 (unverified), El Bayadh, Algeria
 **Ascendant:** Virgo 28°34' (Hasta Nakshatra)

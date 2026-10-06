@@ -296,7 +296,7 @@ Father (Traditional) → Kamel (Innovative) → Future Students (Global)
 **Your ideal partner:**
 - Wisdom-oriented (Jupiter influence)
 - Supportive of teaching mission
-- Emotionally stable (balance your Moon in Scorpio)
+- Emotionally stable (balance your Moon in Virgo — *corrected from Scorpio; UP Moon wants order and quiet service*)
 - Possibly foreign or unconventional (7th house Jupiter)
 
 **Timing:**
@@ -310,9 +310,8 @@ Father (Traditional) → Kamel (Innovative) → Future Students (Global)
 
 ### Vulnerable Areas (Based on Chart)
 
-**1. Emotional Health (Moon in Scorpio, 6th house)**
-- Deep emotional intensity
-- Tendency toward obsession
+**1. Emotional Health (Moon in Virgo, 4th house)** *(corrected 2026-10-06 — V-A said Scorpio 6th)*
+- V-A Scorpio-Moon wording below (intensity/obsession) = pending re-derivation (todo 3)
 - **Recommendation:** Regular meditation, journaling, emotional processing
 
 **2. Physical Health (Mars debilitated)**

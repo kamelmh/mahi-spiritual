@@ -5,7 +5,7 @@
 | Planet | Nakshatra | Pada | Lord | Deity | Purpose | Theme |
 |--------|-----------|------|------|-------|---------|-------|
 | Sun | Purva Bhadra | 1 | Jupiter | Aja Ekapada | Dharma | Spiritual fire, transformation |
-| Moon | Anuradha | 2 | Saturn | Mitra | Dharma | Devotion, friendship |
+| Moon | Uttara Phalguni | 3 | Sun | Aryaman | Dharma | Purpose, order, prosperity |
 | Mercury | Dhanishta | 4 | Mars | Ashta-Vasus | Artha | Wealth, music, timing |
 | Venus | Ashwini | 3 | Ketu | Ashwini Kumaras | Dharma | Healing, speed, innovation |
 | Mars | Purva Bhadra | 1 | Jupiter | Aja Ekapada | Dharma | Spiritual warrior |
@@ -59,7 +59,7 @@
 
 ---
 
-### 2. Anuradha (Moon & Pluto) - Pada 2
+### 2. Anuradha (Pluto) - Pada 2
 **Lord**: Saturn | **Deity**: Mitra (friendship god) | **Purpose**: Dharma
 
 **Meaning**: "Following Radha" - the star of devotion and friendship
@@ -89,10 +89,26 @@
 - Difficulty with boundaries
 - Emotional intensity
 
-**Your Placement**: Moon and Pluto conjunction here
-- **Interpretation**: Your emotional nature (Moon) and transformative power (Pluto) are merged in devotion
-- **Emotional Pattern**: Deep emotional bonds, transformative relationships
-- **Healing Gift**: You can transform others through emotional connection
+**Your Placement**: Pluto here (9°18' Scorpio)
+- **Corrected 2026-10-06:** Version A put your Moon in Anuradha — engine + Astro-Seek PDF confirm the Moon is in Virgo **Uttara Phalguni** (see below). Pluto alone occupies Anuradha; the V-A "Moon-Pluto conjunction" is superseded.
+
+---
+
+### 2b. Uttara Phalguni (Moon) - Pada 3  *(corrected placement)*
+**Lord**: Sun | **Deity**: Aryaman (god of unions/order) | **Purpose**: Dharma
+
+**Meaning**: "The latter half of the front legs of the bed" - the star of patronage, contracts, and rightful order
+
+**Key Themes**:
+- Purpose and prosperity through discipline
+- Healthy boundaries and legitimate desire
+- Service, duty, and structure
+- Patronage — giving and receiving through proper channels
+
+**Your Placement**: Moon at 5°50' Virgo (H4)
+- **Interpretation**: Emotional nature expresses through analysis, service, and order — home (H4) is the base from which you serve
+- **Pattern**: Duty-minded emotional style; devotion shows up as consistent care, not intensity
+- **Note:** Interpretive passages elsewhere in this workspace still describe the V-A Scorpio/Anuradha Moon — pending re-derivation (todo 3)
 
 ---
 
@@ -324,10 +340,10 @@
 
 ## Nakshatra Combinations (Yogas)
 
-### 1. Purva Bhadra + Anuradha (Sun/Mars + Moon/Pluto)
-**Theme**: Spiritual warrior meets devoted healer
-**Career**: Spiritual teaching through emotional transformation
-**Gift**: Ability to transform others through fire and water
+### 1. Purva Bhadra + Anuradha (Sun/Mars + Pluto) *(Moon corrected to Virgo Uttara Phalguni)*
+**Theme**: Spiritual warrior meets transformative devotion (Pluto alone — V-A Moon-Pluto conjunction superseded)
+**Career**: Spiritual teaching through transformation
+**Gift**: Ability to transform through fire (Sun/Mars) and water (Pluto)
 
 ### 2. Dhanishta + Ashwini (Mercury/Saturn + Venus)
 **Theme**: Wealth meets healing
@@ -387,7 +403,7 @@
    - Strong philosophical/technological foundation
    - Career through higher knowledge
 
-2. **Water-Fire Balance**: Moon/Pluto (water) + Sun/Mars (fire)
+2. **Water-Fire Balance**: Pluto (water) + Sun/Mars (fire) *(Moon corrected to Virgo UP — no longer paired with Pluto)*
    - Emotional transformation through spiritual fire
    - Healing gift through emotional depth
 

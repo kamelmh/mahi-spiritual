@@ -1,8 +1,10 @@
 # DEEPER FAMILY INSIGHTS — Advanced Techniques & Patterns
 
 > **Beyond the basics: Advanced Hellenistic, Vedic, and Harmonic techniques**
-> **Last Updated:** 2026-07-27
+> **Last Updated:** 2026-10-06
 > **Purpose:** Understand each member through relationship dynamics, timing, and karmic patterns
+
+> ⚠️ **CORRECTION 2026-10-06:** Kamel's Moon = **Virgo 5°50' Uttara Phalguni H4** (Version A said Scorpio/Anuradha H6). Kamel's rows in the aspect tables below (Moon Scorpio 5°, Venus Capricorn 6°, Mars Aries 18°, Saturn Aquarius 2°), the lineage note ("Kamel … Scorpio Moon"), and any Hasta-for-Kamel claims = Version A, pending re-derivation (todo 3). The Hasta-children table row and the 2028-2032 dasha section were corrected 2026-10-06.
 
 ---
 
@@ -32,14 +34,14 @@ Zohra has **Rahu in Hasta Nakshatra** in the **5th house (children)**. This is t
 - Rahu = karmic expansion, the unconventional
 - Hasta = skillful hands, craft, practical intelligence
 - 5th house = children, creativity, intelligence
-- **Result:** All four children receive Hasta nakshatra energy
+- **Result:** All four children receive Hasta nakshatra energy *(engine contradicts for Kamel — Moon is Virgo Uttara Phalguni, not Hasta; siblings' Moon placements pending todo-3 triage)*
 
 ### The Hasta Children
 
 | Child | Hasta Placement | Planet | House | Expression |
 |-------|-----------------|--------|-------|------------|
 | Kheireddine | Hasta Pada 2 | Moon | 1st | Emotions through hands |
-| Kamel | Hasta (Anuradha) | Moon | 6th | Service through craft |
+| Kamel | ~~Hasta (Anuradha)~~ Uttara Phalguni | Moon | 4th | Service through duty/analysis *(corrected 2026-10-06 — engine: Moon Virgo 5°50' UP, H4; not Hasta/Anuradha, not 6th)* |
 | Ikram | Hasta Pada 2 | Moon + Jupiter | 1st | Teaching through hands |
 | Ghofran | Hasta Pada 1 | Sun | 1st | Identity through craft |
 
@@ -48,7 +50,7 @@ Zohra has **Rahu in Hasta Nakshatra** in the **5th house (children)**. This is t
 ### The Family Craft
 
 All four Zohra-children share:
-- **Moon in Hasta** — Emotional expression through hands
+- **Moon in Hasta** — Emotional expression through hands *(engine: Kamel's Moon is Uttara Phalguni — row corrected above; siblings pending todo-3 triage)*
 - **Practical intelligence** — They learn by doing
 - **Craft orientation** — Writing, teaching, building
 - **Healing ability** — Natural through touch and presence
@@ -321,19 +323,18 @@ Kamel has Mercury in Aquarius (NOT Leo) — innovative communication:
 | Date | Member | Transition | Significance |
 |------|--------|------------|--------------|
 | Sep 2026 | Ikram | Venus-Sun → Venus-Moon | Shift from identity to emotions |
-| Oct 2028 | Kheireddine | Mercury Mahadasha ends | End of 17-year communication cycle |
-| Oct 2028 | Kheireddine | Ketu Mahadasha begins ~2083-11 (Version B: Rahu Mahadasha until 2031-11; Ketu Maha 2083-11->2090-11) | Spiritual dissolution (Ketu theme) |
-| 2028 | Kamel | Mercury Mahadasha ends | End of 17-year communication cycle |
-| 2028 | Kamel | Jupiter Mahadasha begins 2032-10-22 (Version B) | Expansion/teaching (Jupiter); Ketu Mahadasha 2084 |
+| 2028-08-15 | Kheireddine | Rahu-Venus bhukti ends → Rahu-Sun bhukti | *(corrected 2026-10-06 — bhukti 2025-08-15 → 2028-08-15; V-A "Mercury-Ketu 2028" disproven)* |
+| 2032-02-10 | Kheireddine | Rahu Mahadasha ends (2014-02-09 → 2032-02-10) | End of 18-year Rahu cycle *(corrected — V-A said "Mercury ends Oct 2028")* |
+| 2029-05-12 | Kamel | Rahu-Venus bhukti ends | 3-year Venus sub-period closes *(corrected — V-A said "Mercury ends 2028")* |
+| 2032-10-22 | Kamel | Rahu Mahadasha ends (2014-10-23 → 2032-10-22) → Jupiter begins | End of 18-year Rahu cycle; Jupiter 2032-10-22→2048-10-22; Ketu Maha 2084-10-22 |
 | 2042 | Ghofran | Rahu Mahadasha ends | End of 18-year unconventional cycle |
 
-### The 2028 Transformation
+### The 2028-2032 Transitions *(corrected 2026-10-06)*
 
-**Version B (engine, 2026-08-15):** Neither Kamel nor Kheireddine enters Ketu Mahadasha in 2028. Kamel: Jupiter Mahadasha 2032-10-22->2048 (Venus bhukti current until 2029-05). Kheireddine: Rahu Mahadasha until 2031-11 (Venus bhukti 2025-06->2028-06, then Sun bhukti). Both hit Jupiter Mahadasha ~2031-2032; Ketu Mahadasha (dissolution) is 2084 (Kamel) / ~2083 (Kheireddine).
-- **Ketu = dissolution, spirituality, past-life**
-- Both brothers will undergo spiritual transformation simultaneously
-- This is a MAJOR family event
-- They may retreat from worldly pursuits together
+**Version B (engine, 2026-10-06):** Neither Kamel nor Kheireddine enters Ketu Mahadasha in 2028 — that V-A claim is disproven. Kamel: Rahu Maha until 2032-10-22, Venus bhukti current until 2029-05-12. Kheireddine: Rahu Maha 2014-02-09 → 2032-02-10, Venus bhukti 2025-08-15 → 2028-08-15 (then Sun bhukti). Both hit Jupiter Mahadasha within 8 months of each other in 2032; Ketu Mahadasha (dissolution) is 2084-10-22 (Kamel) / 2084-02 (Kheireddine).
+- **2028:** Kheireddine's Rahu-Venus bhukti closes (2028-08-15); Kamel's Venus bhukti runs to 2029-05-12 — relationship/creative themes, not dissolution
+- **2032:** both brothers enter Jupiter Mahadasha (Kheireddine 2032-02-10, Kamel 2032-10-22) — the real simultaneous family event is expansion/teaching, not Ketu dissolution
+- **Ketu = dissolution, spirituality, past-life** — for both brothers this is ~2084, not imminent
 
 ---
 

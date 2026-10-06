@@ -1,5 +1,7 @@
 # Research Notes & Cross-References
 
+> ⚠️ **CORRECTION 2026-10-06:** Kamel's Moon = **Virgo 5°50' Uttara Phalguni H4** (Version A said Scorpio/Anuradha). Moon-Pluto *conjunction* claims are superseded — Pluto alone is in Scorpio Anuradha (H6). Section headings below like "Moon in Scorpio / Moon-Pluto in 6th" and stellium wording ("Mercury-Saturn in Aquarius" — Saturn is now Pisces) = Version A, pending re-derivation (todo 3).
+
 ## Astrology Systems Comparison
 
 ### Sidereal vs. Tropical Astrology
@@ -9,12 +11,12 @@
 | Planet | Sidereal | Tropical | Interpretation Difference |
 |--------|----------|----------|---------------------------|
 | Sun | Aquarius 22°26' | Pisces 16°14' | Sidereal: innovation; Tropical: spirituality |
-| Moon | Scorpio 5°50' | Sagittarius 29°38' | Sidereal: depth; Tropical: expansion |
+| Moon | Virgo 5°50' | Virgo 29°38' | Sidereal: analysis, service; Tropical: refinement |
 | Mercury | Aquarius 4°39' | Pisces 28°27' | Sidereal: technology; Tropical: intuition |
-| Venus | Aries 6°42' | Taurus 20°30' | Sidereal: innovation; Tropical: stability |
+| Venus | Aries 6°42' | Taurus 0°30' | Sidereal: innovation; Tropical: stability |
 | Mars | Aquarius 22°01' | Pisces 15°49' | Sidereal: humanitarian; Tropical: spiritual |
 | Jupiter | Sagittarius 18°50' | Capricorn 12°38' | Sidereal: wisdom; Tropical: structure |
-| Saturn | Aquarius 2°16' | Pisces 26°04' | Sidereal: innovation; Tropical: spirituality |
+| Saturn | Pisces 2°16' | Pisces 26°04' | Sidereal: spirituality; Tropical: discipline |
 
 **Key Insight**: Sidereal astrology shows your philosophical/technological nature more clearly, while tropical would emphasize spiritual/mystical aspects.
 
@@ -76,7 +78,7 @@
 #### Your Connection
 - **Ketu in Revati**: Spiritual protection of others
 - **Jupiter in Purva Ashadha**: Invincible wisdom
-- **Moon-Pluto in Anuradha**: Emotional transformation
+- **Moon in Virgo UP / Pluto in Anuradha**: Emotional transformation *(corrected 2026-10-06 — V-A said "Moon-Pluto in Anuradha"; conjunction superseded)*
 
 #### Predictions
 1. **2026**: Awakening begins in technology/spirituality

@@ -2,6 +2,8 @@
 ## Based on MASTER_FAMILY_CALCULATIONS.md Positions
 ## Lahiri Ayanamsa | Whole Sign Houses
 
+> ⚠️ **CORRECTION 2026-10-06:** Kamel's section below corrected from Version A positions (Moon Scorpio H6, Venus Capricorn H8, Mars Aries H11, Saturn Aquarius H9) to engine values (Moon Virgo 5°50' UP H4, Venus Aries H11, Mars Aquarius H9, Saturn Pisces H10). Other members' sections = pending todo-3 triage.
+
 ---
 
 ## KAMEL (Gemini ASC 21°31')
@@ -9,12 +11,12 @@
 | Planet | Sign | Degree | House |
 |--------|------|--------|-------|
 | Sun | Aquarius | 22°26' | **9** |
-| Moon | Scorpio | 5°50' | **6** |
+| Moon | Virgo | 5°50' | **4** |
 | Mercury | Aquarius | 4°39' | **9** |
-| Venus | Capricorn | 6°41' | **8** |
-| Mars | Aries | 18°33' | **11** |
+| Venus | Aries | 6°42' | **11** |
+| Mars | Aquarius | 22°01' | **9** |
 | Jupiter | Sagittarius | 18°50' | **7** |
-| Saturn | Aquarius | 2°16' | **9** |
+| Saturn | Pisces | 2°16' | **10** |
 | Rahu | Virgo | 25°15' | **4** |
 | Ketu | Pisces | 25°15' | **10** |
 
@@ -22,17 +24,17 @@
 - H1 (Gemini): EMPTY
 - H2 (Cancer): EMPTY
 - H3 (Leo): EMPTY
-- H4 (Virgo): **Rahu**
+- H4 (Virgo): **Rahu, Moon**
 - H5 (Libra): EMPTY
-- H6 (Scorpio): **Moon**
+- H6 (Scorpio): EMPTY
 - H7 (Sagittarius): **Jupiter** ✓ own sign
-- H8 (Capricorn): **Venus**
-- H9 (Aquarius): **Sun, Mercury, Saturn** ← STELLIUM
-- H10 (Pisces): **Ketu**
-- H11 (Aries): **Mars** ✓ own sign
+- H8 (Capricorn): EMPTY
+- H9 (Aquarius): **Sun, Mercury, Mars** ← STELLIUM
+- H10 (Pisces): **Ketu, Saturn**
+- H11 (Aries): **Venus**
 - H12 (Taurus): EMPTY
 
-**Key Yogas:** Sun-Mercury-Saturn stellium in H9 (teaching dharma), Jupiter in own sign H7, Mars in own sign H11
+**Key Yogas:** Sun-Mercury-Mars stellium in H9 (teaching dharma), Jupiter in own sign H7, Saturn-Ketu in H10 (career/karmic weight), Rahu-Moon in H4 (home/roots amplification) *(corrected 2026-10-06 — V-A said "Sun-Mercury-Saturn stellium in H9 / Mars own sign H11")*
 
 ---
 

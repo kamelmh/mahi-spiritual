@@ -198,35 +198,35 @@
 
 ## Vimshottari Dasha Periods
 
-### Current Dasha: Mercury Mahadasha (Oct 2011 — Oct 2028)
+*Editor note (2026-10-06): dasha recomputed from engine Moon = Capricorn 0°20' Uttara Ashadha; natal tables elsewhere in this file predate that correction and are being reconciled.*
 
-Kheireddine is currently in his **Mercury Mahadasha** — a 17-year period ruled by the planet of communication, intellect, and commerce.
+### Current Dasha: Rahu Mahadasha (Feb 2014 — Feb 2032)
+
+Kheireddine is currently in his **Rahu Mahadasha** — an 18-year period (from 9 Feb 2014) ruled by the node of ambition, unconventional growth, and foreign/digital reach.
 
 | Sub-Period | Start | End | Theme |
 |-----------|-------|-----|-------|
-| Mercury-Mercury | Oct 2011 | Jun 2014 | Intellectual foundation |
-| Venus bhukti of Rahu (2025-06 -> 2028-06) | 2025-06-06 | 2028-06-06 | Version B: no Mercury-Ketu sub-bhukti in 2028; closes into Sun bhukti under Rahu Maha | Jun 2015 | Spiritual questioning |
-| Mercury-Venus | Jun 2015 | Aug 2017 | Relationships, creativity |
-| Mercury-Sun | Aug 2017 | Jul 2018 | Identity, leadership |
-| Mercury-Moon | Jul 2018 | Dec 2019 | Emotional processing |
-| Mercury-Mars | Dec 2019 | Nov 2020 | Action, energy, conflicts |
-| Mercury-Rahu | Nov 2020 | Jun 2023 | Unconventional pursuits, foreign connections |
-| Mercury-Jupiter | Jun 2023 | Sep 2025 | Expansion, wisdom, teaching |
-| **Mercury-Saturn** | **Sep 2025** | **May 2028** | **Discipline, structure, career building** |
-| Mercury-Ketu | May 2028 | May 2029 | Spiritual completion |
+| Rahu-Rahu | 2014-02-09 | 2016-10-21 | Growth, expansion, ambition |
+| Rahu-Jupiter | 2016-10-21 | 2019-03-17 | Expansion, wisdom, teaching |
+| Rahu-Saturn | 2019-03-17 | 2021-12-17 | Discipline, structure, career building |
+| Rahu-Mercury | 2021-12-17 | 2024-08-09 | Communication, intellect, planning |
+| Rahu-Ketu | 2024-08-09 | 2025-08-15 | Spiritual questioning, letting go |
+| **Rahu-Venus** | **2025-08-15** | **2028-08-15** | **Relationships, creativity, comfort, income (current)** |
+| Rahu-Sun | 2028-08-15 | 2029-09-07 | Identity, leadership, recognition |
+| Rahu-Moon | 2029-09-07 | 2031-02-01 | Emotional processing, home, family |
+| Rahu-Mars | 2031-02-01 | 2032-02-10 | Action, energy, drive |
 
-**Current Sub-Period (Jul 2026): Mercury-Saturn**
-- Theme: Building structure, career discipline, long-term planning
-- Saturn is strong in 4th house (Sagittarius) — home and emotional security become focal points
-- Potential for career changes or relocation related to home/family
+**Current Sub-Period: Rahu-Venus (through Aug 2028)**
+- Venus themes: relationships, creativity, comfort, income
+- Venus is the dasha lord's ally for material growth
 
 ### Key Dasha Transitions
 
 | Transition | Date | Significance |
 |-----------|------|--------------|
-| Mercury-Jupiter → Mercury-Saturn | Sep 2025 | Shift from expansion to structure |
-| Mercury Mahadasha ends | Oct 2028 | End of 17-year communication cycle |
-| Jupiter Mahadasha begins | 2031-11 | 16-year expansion/teaching (Kheireddine, Version B) |
+| Rahu-Venus begins | Aug 2025 | Shift into relationship, creativity, and income themes |
+| Rahu Mahadasha ends | Feb 2032 | End of 18-year Rahu cycle |
+| Jupiter Mahadasha begins | 2032 | 16-year expansion/teaching |
 
 ---
 

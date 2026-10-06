@@ -92,12 +92,12 @@ This workspace contains comprehensive sidereal astrology analysis based on your 
 | Planet | Sign | Degree | House | Nakshatra |
 |--------|------|--------|-------|-----------|
 | Sun | Aquarius | 22°26' | 9 | Purva Bhadra |
-| Moon | Scorpio | 5°50' | 4 | Anuradha |
+| Moon | Virgo | 5°50' | 4 | Uttara Phalguni |
 | Mercury | Aquarius | 4°39' | 9 | Dhanishta |
 | Venus | Aries | 6°42' | 11 | Ashwini |
 | Mars | Aquarius | 22°01' | 9 | Purva Bhadra |
 | Jupiter | Sagittarius | 18°50' | 7 | Purva Ashadha |
-| Saturn | Aquarius | 2°16' | 10 | Dhanishta |
+| Saturn | Pisces | 2°16' | 10 | Purva Bhadra |
 | Rahu | Virgo | 25°09' | 4 | Chitra |
 | Ketu | Pisces | 25°09' | 10 | Revati |
 

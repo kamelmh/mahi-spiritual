@@ -1,8 +1,10 @@
 # Deep Astrological Analysis — All Techniques, All Individuals
 
 > **Rahu/Ketu Nuances, Fixed Stars, Egyptian Terms, Decans, Derivative Houses, Planetary Joy, Antiscia**
-> **Last Updated:** 2026-07-27
+> **Last Updated:** 2026-10-06
 > **Individuals:** Kamel, Kheireddine, Zohra, Father, Ikram (est.), Ghofran (est.), Sara (est.)
+
+> ⚠️ **CORRECTION 2026-10-06:** Kamel's Moon = **Virgo 5°50' Uttara Phalguni H4** (Version A said Scorpio 5°50' — the "6°23'" value was the buggy Python engine). All Kamel "Moon Scorpio 5°/22°", "Venus Capricorn 6°", "Mars Aries 18°", "Saturn Aquarius 2°" aspect/derivative-house/antiscia rows, and "Double Scorpio / Moon Spica" notes below = Version A, pending re-derivation (todo 3). Kamel's dasha lines in this file are already Version B. Zohra/Father/other-members' placements pending todo-3 triage.
 
 ---
 

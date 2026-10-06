@@ -111,7 +111,7 @@
 ---
 
 ### Finding #7: Emotional Transformation Power
-**Evidence**: Moon + Pluto in Anuradha (devotion + transformation)
+**Evidence**: Pluto in Anuradha + Moon in Virgo Uttara Phalguni *(corrected 2026-10-06 — V-A said "Moon + Pluto in Anuradha"; Moon = Virgo UP H4, no conjunction. Interpretation pending re-derivation.)*
 
 **What It Means**:
 - Deep emotional transformation abilities
@@ -165,7 +165,7 @@
 ---
 
 ### Finding #10: Ancestral Healing Gift
-**Evidence**: Moon (PiK) in Scorpio (Anuradha) + Pluto conjunction
+**Evidence**: Moon (PiK) in Virgo 5°50' Uttara Phalguni *(corrected 2026-10-06 — V-A said "in Scorpio (Anuradha)"; Pluto in Scorpio Anuradha remains — interpretation pending re-derivation)*
 
 **What It Means**:
 - Inherited emotional transformation abilities

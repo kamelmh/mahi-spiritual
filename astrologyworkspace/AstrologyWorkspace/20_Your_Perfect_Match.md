@@ -217,8 +217,8 @@
 6. **FOREIGN or INTERNATIONAL** connections (9th house)
 
 **When**:
-- **Mercury Mahadasha** (2011-2028) - communication-based meeting
-- **Ketu Mahadasha** (2028-2035) - spiritual connection
+- **Rahu Mahadasha, Venus Bhukti** (2026-05-12 → 2029-05-12) - relationship-focused window under Rahu's intensity *(Version A said "Mercury Mahadasha 2011-2028 / Ketu 2028-2035" — dasha reconciled to Version B)*
+- **Jupiter Mahadasha** (2032-10-22 → 2048-10-22) - expansion, teaching, partnerships
 - **Jupiter transits** to 7th house - expansion in relationships
 - **Venus transits** to 7th house - love and beauty activated
 

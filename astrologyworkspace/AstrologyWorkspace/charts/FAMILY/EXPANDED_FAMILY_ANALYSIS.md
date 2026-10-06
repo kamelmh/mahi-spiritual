@@ -492,10 +492,10 @@ STEP-FAMILY (Father + Oumkeltoum)
 
 **The Family's Quranic Mission (Confirmed by All Techniques):**
 1. **Seek truth** (Father's Purva Bhadra → Kamel's Purva Bhadra)
-2. **Teach wisdom** (Kheireddine-Jyeshta + Kamel-Jyeshta)
+2. **Teach wisdom** (Kheireddine-Jyeshta + Kamel-Jyeshta → *corrected: Kamel Jupiter = Purva Ashadha — superseded 2026-10-06*)
 3. **Write it down** (Kamel's Al-Qalam connection)
 4. **Protect the family** (Zohra's Raj Yoga)
-5. **Transform through devotion** (Zohra's Anuradha + Kamel's Anuradha Moon)
+5. **Transform through devotion** (Zohra's Anuradha + Kamel's Anuradha Moon → *corrected: Kamel Moon = Virgo Uttara Phalguni H4 — Anuradha bond superseded 2026-10-06*)
 6. **Innovate for humanity** (Sara's Aquarius/Leo reversed axis)
 7. **Transform struggles into wisdom** (Oumkeltoum's Neecha Bhanga Raja Yoga)
 

@@ -1,5 +1,7 @@
 # Career Mapping & Life Correlations
 
+> ⚠️ **CORRECTION 2026-10-06:** Kamel's Moon = **Virgo 5°50' Uttara Phalguni H4** (engine + Astro-Seek PDF; Version A said Scorpio/Anuradha). Moon-Pluto *conjunction* claims are superseded — Pluto alone sits in Scorpio Anuradha (H6). Any "Moon-Pluto in Anuradha/6th" or "Moon in Scorpio" wording below = Version A, pending re-derivation (todo 3). Canonical natal: `charts/FAMILY/MASTER_FAMILY_CALCULATIONS.md`.
+
 ## Career Indicators Overview
 
 ### Primary Career Planets
@@ -75,7 +77,7 @@
 ### Path 3: Healing & Medicine (Tertiary)
 **Indicators**:
 - Venus in Ashwini - healing, medicine
-- Moon-Pluto in Anuradha - emotional transformation
+- Pluto in Anuradha - transformation through devotion *(Moon corrected to Virgo Uttara Phalguni H4 — V-A "Moon-Pluto in Anuradha" conjunction superseded)*
 - Ketu in Revati - spiritual protection
 - 6th House focus - health, service
 
@@ -197,7 +199,7 @@
 **Indicators**:
 - Jupiter (7th Lord) in Sagittarius (exalted)
 - Venus in Ashwini - quick love
-- Moon-Pluto in Anuradha - deep emotional bonds
+- Moon in Virgo (Uttara Phalguni) + Pluto in Anuradha - deep, steady emotional bonds *(corrected 2026-10-06 — V-A said "Moon-Pluto in Anuradha")*
 
 **Predictions**:
 - **2024-2026**: Relationship transformation

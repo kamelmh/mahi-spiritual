@@ -7,6 +7,21 @@ When finishing work, append an entry below.
 
 ## Recent Changes
 
+### 2026-10-06 — Version A→B docs cleanup (dasha + Kamel natal) across repo, frontend, and LifeWorkspace
+- **What:**
+  - **Corpus-wide removal of residual Version-A claims** in two areas: (1) *dasha/timing* — "Mercury Mahadasha 2011-2028 / Ketu 2028-2035" framing; (2) *Kamel natal cells* — Moon Scorpio/Anuradha→Virgo 5°50' UP H4, Venus Cap→Aries, Mars Aries→Aquarius, Saturn Aquarius→Pisces, Jupiter Jyeshta→Purva Ashadha. **Not touched:** Pluto-in-Anuradha claims (correct), correction-history notes (intentional), other members' natal data (todo-3 triage), D9 Moon-Aquarius cascade (todo 3).
+  - **`frontend/index.html` static dasha section rewritten:** 9-row timeline, Current Period box, transition box, nakshatra-fraction example, sequence, bhukti example, timing summary — all now match canonical `dasha.json` (Rahu 2014-10-23→2032-10-22, Venus bhukti 2026-05-12→2029-05-12, Jupiter 2032, Ketu 2084).
+  - **Repo docs:** banners and/or inline fixes in `README.md` (Moon/Saturn rows), `MASTER_FAMILY_CALCULATIONS.md` (Kamel natal table, dasha section, Lots, sect/receiving tables, terms/decans note, Kheireddine triage note), `FAMILY_WholeSign_Corrected.md` (Kamel table+house map+ yogas corrected), `02/04/05/06/07/08` core files, `20_Your_Perfect_Match.md`, `FAMILY_Houses_Verified.md` (DO-NOT-USE banner), `FAMILY_SYNESTRY.md` (superseded bond marks), `DEEPER/DEEP_ANALYSIS/HELLENISTIC/CORRECTED/EXPANDED/INSIGHTS` (correction banners or inline), `docs/family/KHEIREDDINE_CHART.md` (dasha mirrored to corrected dates: Rahu Maha 2014-02-09→2032-02-10, Venus bhukti 2025-08-15→2028-08-15).
+  - **LifeWorkspace Drive:** `family-astrology.md`, `PROMPT_ENGINEERING.md`, `spiritual.md` corrected; `FAMILY_ASTROLOGY_REPORT.md` Kamel-Hasta rows fixed (Moon = UP; Hasta table row removed); `12_Astrology/Family/FAMILY_SYNASTRY.md` fixed via subagent.
+  - **Verification greps (repo + Drive):** residual `Mercury Mahadasha|2011-2028|Moon Scorpio|Venus Capricorn|Mars Aries|Saturn Aquarius` hits are either annotated (superseded/bannered), other-natives (todo 3), legacy artifacts (`kamel_whole_sign.py`, `calculate_verified_houses.py`, `family_astrology_guide.html`, `astrodashboard/` — not deployed), or true transits ("Saturn in Aquarius 2020-2023").
+- **Files modified:** ~25 repo files (see above) + 4 Drive files; `UPDATES.md`.
+- **Tests:** docs-only changes — no test run required this entry; prior entry's 36/36 stands.
+- **Breaking changes:** None (static text/docs only; JSON data untouched).
+- **Follow-ups / alerts:**
+  1. **CI data divergence:** `.github/workflows/deploy.yml` still runs `python -m backend.generate` (CET→UT bug intact, no Python locally to fix `engine.py`) — production `family.json`/`chart.json`/`dasha.json` may differ from local Node-regenerated data. Fix options: patch `engine.py` in CI, or commit Node JSONs and drop the python step. `renderMissingData` verified safe either way.
+  2. **Todo-3 triage backlog:** other members' natal tables corpus-wide (Kheireddine engine ASC Pisces/Moon Cap UAsh vs docs ASC Virgo/Hasta; Father engine Sun Revati/Moon UP vs docs PBhadra/Rohini; Zohra engine Moon Chitra vs docs Jyeshta), D9 Moon-Aquarius cascade (files 12/13/14/19/18/23/24), interpretive re-derivation of bannered sections, `6°23'` sweep with engine.py fix (3-month dasha shift → Rahu 2015-01-19).
+  3. Newly noted: engine Kamel-Father shared **UP Moon** bond and Kheireddine Jupiter Vir 5° UP ≈ Kamel Moon UP — interpretation pending todo 3.
+
 ### 2026-10-06 — Family chart math ported to Node; family page render fixes; transits refreshed
 - **What:**
   - **`backend/regenerate-family.js`** (new): full Node+sweph port of `engine.py calculate_family_charts()` — regenerates `frontend/data/family.json` for all 8 members without Python. Same math as `regenerate-chart.js` (Moshier + Lahiri + Whole Sign houses from sidereal ASC) plus aspects (incl. Vedic special aspects), yogas (conjunction/exchange/neecha-bhanga), D9/D10, dignity, and new **`data_quality`** field per member (`confirmed`/`time_approximate`/`time_unknown`/`date_uncertain`/`date_unconfirmed`).
