@@ -27,7 +27,7 @@
     ├── GHOFRAN (Sep 27, 2024) — Daughter (Father + Oumkeltoum) *(was "Data needed")*
     │   [Half-sister to Kheireddine, Kamel, Ikram]
     │
-    └── SARA (May 24, 2004 — date uncertain: May 24 OR Jun 17) — Oumkeltoum's SISTER
+    └── SARA (May 24, 2004 — date confirmed May 24, 2004) — Oumkeltoum's SISTER
         [NOT Father's daughter — considered sibling to Kamel]
 
 ---
@@ -98,7 +98,7 @@
 
 ### Sara (Oumkeltoum's sister)
 
-**Chart:** May 24, 2004, 06:30 AM — ⚠️ date UNCERTAIN (May 24 OR Jun 17; positions assume May 24)
+**Chart:** May 24, 2004, 06:30 AM — ✅ date CONFIRMED May 24, 2004 (2026-10-06; positions = May 24)
 
 **Key Difference from Previous Analysis:**
 - Sara is NOT Father's daughter
@@ -347,7 +347,7 @@ STEP-FAMILY (Father + Oumkeltoum)
 | Father | Birth date unconfirmed (1961-03-31 assumed, noon) | ⚠️ Unconfirmed |
 | Zohra | Exact birth time (noon default used) | ⚠️ Default |
 | Kheireddine | Time approximate (18:00) | ✅ Chart computed (engine) |
-| Sara | Date uncertain: May 24 OR Jun 17 | ⚠️ Uncertain |
+| Sara | Date confirmed May 24, 2004 (2026-10-06) | ✅ Confirmed |
 
 ---
 

@@ -185,7 +185,7 @@ Venus (love) + Ketu (dissolution) in Scorpio in House 8:
 ## SARA — House Deep Dive
 
 **ASC Taurus 20° | MC Aquarius 10°**
-<!-- TRIAGE: ASC ≈ engine (Taurus 19°06); houses below = V-A. Engine: Moon Cancer H3 (not Jupiter+Moon H4), Jupiter Leo **not exalted** H4, Mars/Saturn Gemini H11 (not Capricorn H10). Date itself uncertain (May 24 vs Jun 17). -->
+<!-- TRIAGE: ASC ≈ engine (Taurus 19°06); houses below = V-A. Engine: Moon Cancer H3 (not Jupiter+Moon H4), Jupiter Leo **not exalted** H4, Mars/Saturn Gemini H11 (not Capricorn H10). Date confirmed May 24, 2004 (2026-10-06). -->
 
 ### The Resource Story: House 2 (Sun + Mercury)
 Sun (identity) + Mercury (communication) in Taurus in House 2:

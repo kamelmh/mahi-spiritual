@@ -13,7 +13,7 @@
 |-------|-------|
 | **Name** | Sara Djerjour (سارة جرجور) |
 | **Relation** | Oumkeltoum's sister (NOT Father's daughter) |
-| **Date of Birth** | **May 24, 2004** (assumed; Jun 17, 2004 also possible — see Birth Data Quality) |
+| **Date of Birth** | **May 24, 2004** — **date confirmed May 24, 2004** (2026-10-06) |
 | **Time of Birth** | 06:30 AM (confirmed) |
 | **Place of Birth** | El Bayadh, Algeria |
 | **Age Difference** | ~8 years younger than Kamel (1996) |
@@ -24,7 +24,7 @@
 
 ## VERSION A: May 24, 2004
 
-> **Note:** All positions in this section assume the **May 24, 2004** date (06:30 AM). If Jun 17 proves true, see Version B below.
+> **Note:** All positions in this section are the confirmed **May 24, 2004** date (06:30 AM). Version B below is retired (2026-10-06).
 
 <!-- TRIAGE: engine truth table (family.json, sweph + Lahiri) disagrees with several Version A rows below — Moon (engine: Cancer 4°16' Pushya), Mars (Gemini 16°46' Ardra), Jupiter (Leo 15°33'), Saturn (Gemini 17°17' Ardra), Rahu/Ketu (Aries/Libra 16°09'). Left unchanged pending scope decision; do not treat this table as engine-verified. -->
 
@@ -71,6 +71,8 @@
 ---
 
 ## VERSION B: June 17, 2004
+
+> ✅ **RETIRED (2026-10-06):** Sara's date is confirmed May 24, 2004 — Version B (Jun 17) is moot. Kept for history.
 
 ### Planetary Positions (Sidereal - Lahiri)
 
@@ -126,6 +128,9 @@
 | **Jupiter-Rahu conjunction** | Intense learning desire | Is Sara obsessed with knowledge? |
 
 ### VERSION B (Jun 17) - Key Indicators
+
+> ✅ **RETIRED (2026-10-06):** Sara's date is confirmed May 24, 2004 — Version B (Jun 17) is moot. Kept for history.
+
 | Feature | Description | Resonance Check |
 |---------|-------------|-----------------|
 | **Mars in Revati** | Spiritual, traveling soul | Is Sara spiritual/mystical? |
@@ -178,6 +183,9 @@ Neither version shows debilitated Mars (which is in Cancer). This breaks the fam
 - Sara is **material-focused** (Saturn in Rohini)
 
 ### Choose VERSION B (Jun 17) if:
+
+> ✅ **RETIRED (2026-10-06):** Sara's date is confirmed May 24, 2004 — Version B (Jun 17) is moot. Kept for history.
+
 - Sara is **goal-oriented and determined** (Moon in Vishakha)
 - Sara is **always searching/curious** (Sun in Mrigashira)
 - Sara has **4 planets in Taurus** (very grounded, material)
@@ -210,15 +218,15 @@ Neither version shows debilitated Mars (which is in Cancer). This breaks the fam
 
 | Factor | Rating | Note |
 |--------|--------|------|
-| Birth Date | ⚠️ UNCERTAIN | Two possible dates |
+| Birth Date | ✅ Confirmed | **Date confirmed May 24, 2004** (2026-10-06) |
 | Birth Time | ✅ Good | 06:30 AM confirmed |
-| House Placements | ⚠️ Partial | Time known, but date uncertain |
-| Planetary Positions | ⚠️ Partial | Two possible sets |
-| Nakshatra Assignments | ⚠️ Partial | Depends on correct date |
+| House Placements | ⚠️ Partial | Time and date confirmed |
+| Planetary Positions | ⚠️ Partial | One possible set (date confirmed) |
+| Nakshatra Assignments | ⚠️ Partial | Date confirmed May 24, 2004 |
 
 ---
 
-**Action Required:** Kamel - which version resonates more? Check the resonance indicators above and sense which chart feels right for Sara.
+**Resolved (2026-10-06):** Sara's date is confirmed May 24, 2004 — Version A is the only version in use. Version B kept for history.
 
 ---
 

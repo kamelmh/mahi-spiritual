@@ -481,7 +481,7 @@
 
 ## SARA — Rahu/Ketu Analysis
 
-~~**Cannot calculate without birth data.**~~ **Now computed: Rahu Aries 16°15' / Ketu Libra 16°15'** *(engine; date itself uncertain — May 24 vs Jun 17)*
+~~**Cannot calculate without birth data.**~~ **Now computed: Rahu Aries 16°15' / Ketu Libra 16°15'** *(engine; date confirmed May 24, 2004 — 2026-10-06)*
 
 ---
 

@@ -304,7 +304,7 @@ Kamel is the **fulcrum** of the family's karmic wheel:
 | Zohra | ❌ Limited | Noon chart, no birth time |
 | Father | ⚠️ Good | Rectified date, no birth time |
 | Oumkeltoum | ⚠️ Good | Corrected date, no birth time |
-| Sara | ⚠️ Time known | Date uncertain — May 24 OR Jun 17, 2004 *(corrected from "Confirmed date and time")* |
+| Sara | ✅ Good | Date confirmed May 24, 2004 (2026-10-06); chart computed |
 
 **Critical Next Step:** Collect exact birth times for Father, Zohra, and Oumkeltoum to enable house placement analysis.
 

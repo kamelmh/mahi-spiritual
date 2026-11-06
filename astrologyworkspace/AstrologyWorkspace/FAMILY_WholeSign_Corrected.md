@@ -2,7 +2,7 @@
 ## Based on MASTER_FAMILY_CALCULATIONS.md Positions
 ## Lahiri Ayanamsa | Whole Sign Houses
 
-> ✅ **CORRECTION 2026-10-06 (final):** Triage complete. Kamel's section = engine values. All other members' tables below are **Version-A history only — superseded** by the engine (sweph + Lahiri, whole-sign; source: `frontend/data/family.json` / family truth table). Per-member corrected charts: `docs/family/*_CHART.md` in the mahi-spiritual repo. Data conflicts still open: **Oumkeltoum date (Aug 4 vs Aug 8)**, **Sara date (May 24 vs Jun 17)**, Father date unconfirmed (provisional 1961-03-31 noon), all birth *times* except Kamel's are estimates.
+> ✅ **CORRECTION 2026-10-06 (final):** Triage complete. Kamel's section = engine values. All other members' tables below are **Version-A history only — superseded** by the engine (sweph + Lahiri, whole-sign; source: `frontend/data/family.json` / family truth table). Per-member corrected charts: `docs/family/*_CHART.md` in the mahi-spiritual repo. Data conflicts still open: **Oumkeltoum date (Aug 4 vs Aug 8)**, Father date unconfirmed (provisional 1961-03-31 noon), all birth *times* except Kamel's are estimates. ~~Sara date (May 24 vs Jun 17)~~ RESOLVED 2026-10-06 — May 24 confirmed.
 
 ---
 
@@ -242,9 +242,9 @@
 
 ---
 
-## SARA (Taurus ASC 19°06' — date conflict May 24 vs Jun 17)
+## SARA (Taurus ASC 19°06' — date confirmed May 24, 2004)
 
-> ⚠️ **Triage (2026-10-06):** birth **date conflict unresolved** — May 24 OR Jun 17 2004; table below reflects the May 24 input, everything shifts if Jun 17 is true. Engine (May 24): ASC Taurus 19°06' Rohini | Sun Taurus 9°28' Krittika | Moon Cancer 4°16' Pushya | Mercury Aries 15°48' | Venus Gemini 1°43' + Mars Gemini 16°46' + Saturn Gemini 17°28' (H2) | Jupiter Leo 15°55' | Rahu Aries 16°15'. Note: V-A "Mars Virgo Hasta" and "Rahu Aquarius" are wrong. Canonical: `docs/family/SARA_CHART.md`.
+> ✅ **Triage (2026-10-06):** birth **date CONFIRMED May 24, 2004** (2026-10-06) — Jun 17 retired; table below reflects the confirmed May 24 input. Engine (May 24): ASC Taurus 19°06' Rohini | Sun Taurus 9°28' Krittika | Moon Cancer 4°16' Pushya | Mercury Aries 15°48' | Venus Gemini 1°43' + Mars Gemini 16°46' + Saturn Gemini 17°28' (H2) | Jupiter Leo 15°55' | Rahu Aries 16°15'. Note: V-A "Mars Virgo Hasta" and "Rahu Aquarius" are wrong. Canonical: `docs/family/SARA_CHART.md`.
 
 | Planet | Sign | Degree | House |
 |--------|------|--------|-------|
@@ -304,7 +304,7 @@
 | Zohra | NOON DEFAULT | Needs rectification (engine ASC Capricorn 18°59') |
 | Father | DATE UNCONFIRMED | Provisional 1961-03-31 noon (engine ASC Gemini 16°52') |
 | Oumkeltoum | DATE CONFLICT | Aug 4 vs Aug 8 unresolved; noon default |
-| Sara | DATE CONFLICT | May 24 OR Jun 17 2004 unresolved (engine = May 24 06:30) |
+| Sara | DATE CONFIRMED | May 24, 2004 (confirmed 2026-10-06; engine = May 24 06:30) |
 
 ---
 

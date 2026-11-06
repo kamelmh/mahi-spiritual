@@ -167,7 +167,7 @@
 ======================================================================
   SARA
   ASC: Taurus 20.0° | MC: Aquarius 10.0°
-  <!-- TRIAGE: ASC ≈ engine (Taurus 19°06) but positions differ (engine: Moon Cancer 4°16, Mercury Ari 15°48, Venus Gem 1°43) and date itself uncertain (May 24 vs Jun 17). Table = Version A. -->
+  <!-- TRIAGE: ASC ≈ engine (Taurus 19°06) but positions differ (engine: Moon Cancer 4°16, Mercury Ari 15°48, Venus Gem 1°43) and date confirmed May 24, 2004 (2026-10-06). Table = Version A. -->
   Birth time: 06:30
 ======================================================================
 

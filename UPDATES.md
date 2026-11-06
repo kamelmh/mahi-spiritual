@@ -7,6 +7,15 @@ When finishing work, append an entry below.
 
 ## Recent Changes
 
+### 2026-10-06 — Sara birth date confirmed (May 24, 2004)
+- **What:**
+  - Sara's birth date conflict **RESOLVED — May 24, 2004 confirmed** (user-confirmed 2026-10-06); Jun 17, 2004 retired. All "date uncertain (May 24 OR Jun 17)" hedges, open-conflict table rows, and Next-Review notes cleared across repo, LifeWorkspace `12_Astrology/`, and `astrologyworkspace/`. Engine unchanged — it always used May 24 06:30 El Bayadh (ASC Taurus 19°06' etc. untouched). Version B (Jun 17) chart sections kept for history under `✅ RETIRED (2026-10-06)` banners, not deleted.
+- **Files:**
+  - Repo: `backend/regenerate-family.js` (Sara `data_quality: "date_uncertain"` → `"confirmed"`; enum comment unchanged), `docs/family/SARA_CHART.md`, `docs/family/DATA_COLLECTION_GUIDE.md`, `UPDATES.md`. `docs/BIRTH_DATA_VERIFICATION.md` checked — Sara already listed verified 2004-05-24, no edit. `frontend/js/family.js` untouched (generic unused mapping).
+  - Workspace: `FAMILY_WholeSign_Corrected.md` + 11 `charts/FAMILY/*` files (MASTER, INSIGHTS, HELLENISTIC, SYNESTRY, HOUSE_INTERPRETATION, HOUSE_ANALYSIS, EXPANDED, ENIGMATIC, DEEP_ANALYSIS, DEEPER, CORRECTED_EXPANDED).
+  - Drive: `12_Astrology/FAMILY_ASTROLOGY_FRAMEWORK.md`, `12_Astrology/Family/DATA_COLLECTION_GUIDE.md`, `12_Astrology/Family/SARA_CHART.md`, `12_Astrology/Family/FAMILY_TRUTH_TABLE.md`.
+- **Alerts for other projects:** Next open data conflicts are **Oumkeltoum date Aug 4 vs Aug 8** and **Father date unconfirmed** (provisional 1961-03-31 noon); remaining unconfirmed items are birth *times* (all except Kamel's).
+
 ### 2026-10-06 — Family triage completion: Kheireddine rebuild + LifeWorkspace/astrologyworkspace correction pass
 - **What:**
   - **Triage verdict:** the engine (`frontend/data/family.json`, sweph + Lahiri + whole-sign) is canonical for all 8 family members. Validation: Kamel control 11/11 vs Astro-Seek, independent moon-phase cross-check, dasha derivations verified. Astro-Seek's *moon-sign calendar column* has a ~2-day shift (its chart rows are fine).
@@ -17,7 +26,7 @@ When finishing work, append an entry below.
 - **Files modified:** 10 repo docs (see next entry), `docs/family/KHEIREDDINE_CHART.md`, 5 LifeWorkspace MD (+1 new), ~16 workspace MD.
 - **Tests:** docs-only; `family.json` / `dasha.json` untouched.
 - **Breaking changes:** None (markdown only).
-- **Alerts for other projects:** Claims now FALSE per engine — "all four siblings Hasta moons (p<0.1%)", "three Virgo risings", "Zohra Rahu in Hasta = family source", "shared Saturn-Gemini/Rahu-Virgo (Zohra↔Father)", "double exalted Mars", "Ghofran Rahu MD" (it's Saturn MD 2024-09→2042-09), "Saturn/Mercury mutual reception" (Kamel). Open data conflicts: Oumkeltoum date Aug 4 vs Aug 8; Sara date May 24 vs Jun 17; Father date unconfirmed; all non-Kamel birth times estimated. Not yet edited (flagged only): `charts/FAMILY/chart_*.json`, `family_astrology_guide.html`, `FAMILY_HOUSE_SUMMARY.txt`, root workspace files.
+- **Alerts for other projects:** Claims now FALSE per engine — "all four siblings Hasta moons (p<0.1%)", "three Virgo risings", "Zohra Rahu in Hasta = family source", "shared Saturn-Gemini/Rahu-Virgo (Zohra↔Father)", "double exalted Mars", "Ghofran Rahu MD" (it's Saturn MD 2024-09→2042-09), "Saturn/Mercury mutual reception" (Kamel). Open data conflicts: Oumkeltoum date Aug 4 vs Aug 8; ~~Sara date May 24 vs Jun 17~~ RESOLVED 2026-10-06 (May 24 confirmed); Father date unconfirmed; all non-Kamel birth times estimated. Not yet edited (flagged only): `charts/FAMILY/chart_*.json`, `family_astrology_guide.html`, `FAMILY_HOUSE_SUMMARY.txt`, root workspace files.
 
 ### 2026-10-06 — Family astrology docs corrected against engine truth table (docs/family/ + docs/)
 - **What:**

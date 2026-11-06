@@ -339,9 +339,9 @@
 
 ## SARA — Hellenistic Analysis
 
-**Birth:** ~~Data needed~~ **2004 — date uncertain (May 24 OR June 17)** *(engine family.json; flag both candidates)*
+**Birth:** ~~Data needed~~ **May 24, 2004 — date confirmed May 24, 2004 (2026-10-06)** *(engine family.json)*
 **Ascendant:** **Taurus 19°06' (Rohini)** *(engine, noon estimate)*
-**Current Age (2026):** **21 or 22** *(depends on which 2004 date is correct)*
+**Current Age (2026):** **22** *(born May 24, 2004 — confirmed 2026-10-06)*
 
 **Profection (age-dependent):**
 - **If age 21:** 10th House Profection (Pisces) — Time Lord: Jupiter
@@ -501,7 +501,7 @@ FATHER (Pisces Sun) ──── ZOHRA (Scorpio Sun)
     ├── GHOFRAN (Virgo Sun Hasta; Leo ASC)
     │       Service, forgiveness
     │
-    └── SARA (Taurus ASC — date uncertain, May 24 OR Jun 17 2004)
+    └── SARA (Taurus ASC — date confirmed May 24, 2004)
 ```
 
 **The Family Karma:**
@@ -593,4 +593,4 @@ Seek spirit → Transform through depth → Innovate through service ~~→ Act w
 ---
 
 *Last Updated: 2026-10-06 (engine correction pass — see top banner and inline retractions)*
-*Next Review: When Sara's birth date conflict (May 24 vs June 17, 2004) is resolved — Ikram (1998-09-08) and Ghofran (2024-09-27) data are now known* 
+*Next Review: ~~When Sara's birth date conflict (May 24 vs June 17, 2004) is resolved~~ ✅ DONE 2026-10-06 (May 24 confirmed) — next open conflicts: Oumkeltoum Aug 4 vs Aug 8, Father date unconfirmed; Ikram (1998-09-08) and Ghofran (2024-09-27) data are now known* 

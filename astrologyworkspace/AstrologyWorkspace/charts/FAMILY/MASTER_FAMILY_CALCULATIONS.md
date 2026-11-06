@@ -746,9 +746,9 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ## SARA — MASTER CALCULATION
 
-> ⚠️ **PENDING TRIAGE (2026-10-06):** Date uncertain (May 24 OR Jun 17, 2004 — positions below reflect May 24; if Jun 17 is true, everything shifts). The natal table below is Version A. Engine rows: ASC **Tau 19°06' Rohini** | Sun **Tau 9°28' Krittika H1** | Moon **Can 4°16' Pushya H3** | Mercury **Ari 15°48' Bharani H9** | Venus **Gem 1°43' Mrigashira H11** | Mars **Gem 16°46' Ardra H11** (NOT Virgo Hasta) | Jupiter **Leo 15°55' PPhalguni H4** | Saturn **Gem 17°28' Ardra H11** | Rahu **Ari 16°15' Bharani H9** / Ketu Lib (NOT Aquarius 23° — "Aquarius/Leo reversed axis" retracted).
+> ✅ **TRIAGE (2026-10-06):** Date **confirmed May 24, 2004** (2026-10-06 — Jun 17 retired; positions below reflect the confirmed May 24 date). The natal table below is Version A. Engine rows: ASC **Tau 19°06' Rohini** | Sun **Tau 9°28' Krittika H1** | Moon **Can 4°16' Pushya H3** | Mercury **Ari 15°48' Bharani H9** | Venus **Gem 1°43' Mrigashira H11** | Mars **Gem 16°46' Ardra H11** (NOT Virgo Hasta) | Jupiter **Leo 15°55' PPhalguni H4** | Saturn **Gem 17°28' Ardra H11** | Rahu **Ari 16°15' Bharani H9** / Ketu Lib (NOT Aquarius 23° — "Aquarius/Leo reversed axis" retracted).
 
-**Birth:** May 24, 2004, 06:30 AM *(date uncertain — May 24 OR Jun 17)*, El Bayadh, Algeria
+**Birth:** May 24, 2004, 06:30 AM *(date confirmed May 24, 2004 — 2026-10-06)*, El Bayadh, Algeria
 **Relationship:** Oumkeltoum's sister (NOT Father's daughter)
 **Age (2026):** 22 years old
 

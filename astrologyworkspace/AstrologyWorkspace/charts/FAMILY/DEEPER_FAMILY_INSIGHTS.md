@@ -232,7 +232,7 @@ Kamel has Mercury in Aquarius (NOT Leo) — innovative communication:
 
 **Key Dynamic:** three quincunxes (Sun, Mercury, Venus) = an adjustment-heavy bond; Moon + Mars squares = friction; Jupiter sextile = easy philosophical growth. The old "Mars trine / Jupiter opposition / Neecha Bhanga mirror" rows are retracted (see Transformation section).
 
-### Kamel ↔ Sara *(provisional — date uncertain: May 24 or Jun 17)*
+### Kamel ↔ Sara *(date confirmed May 24, 2004 — 2026-10-06)*
 
 | Factor | Kamel | Sara | Synthesis |
 |--------|-------|------|-----------|
@@ -291,7 +291,7 @@ Kamel has Mercury in Aquarius (NOT Leo) — innovative communication:
 | Zohra | Saturn | Rahu | Saturn MD 2011 → 2030; Rahu sub to late 2026, then Mercury *(old "Sun/Moon" retracted)* |
 | Father | — | — | *TRIAGE — provisional chart, old "Moon/Jupiter" retracted* |
 | Oumkeltoum | — | — | *TRIAGE — birth-date conflict, old "Venus/Saturn" retracted* |
-| Sara | — | — | *TRIAGE — date uncertain, old "Venus/Jupiter" retracted* |
+| Sara | — | — | *TRIAGE — date confirmed May 24, 2004 (2026-10-06); old "Venus/Jupiter" retracted* |
 
 ### Key Family Transitions (2026-2030)
 
@@ -389,7 +389,7 @@ CREATE THE VISION → PROTECT IT → BUILD IT → TRANSFORM IT → INNOVATE IT
 
 **Oumkeltoum's Line (New Family):**
 - Ghofran (2024) — Virgo Sun (Hasta), Leo ASC, Cancer Moon *(was "Virgo ASC")*
-- Sara (2004) — Taurus Sun, Taurus ASC, Gemini Mars (Ardra) *(was "Hasta Mars"; date uncertain)*
+- Sara (2004) — Taurus Sun, Taurus ASC, Gemini Mars (Ardra) *(was "Hasta Mars"; date confirmed May 24, 2004)*
 
 ### The Karmic Connections
 

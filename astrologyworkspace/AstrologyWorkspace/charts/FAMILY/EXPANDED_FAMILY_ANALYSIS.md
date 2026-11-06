@@ -2,7 +2,7 @@
 
 > **Complete Hellenistic techniques for the full Mahi family**
 > **Last Updated:** 2026-10-06
-> **Status:** ⚠️ **Engine correction (2026-10-06):** birth data for Oumkeltoum (Aug 4, 1994 — conflict with old "Aug 8" and "~1975-1980"), Ikram (1998-09-08) and Ghofran (2024-09-27) is now KNOWN and charts computed; Sara's date is **uncertain (May 24 OR Jun 17, 2004)** — not "confirmed". Retracted below: Oumkeltoum's "Mars debilitated + Jupiter exalted + Neecha Bhanga" (Mars Taurus, Jupiter Libra), Sara's "Aquarius/Leo reversed axis" (her Rahu = Aries 16°15'), Kheireddine's "Libra/Aries axis" (his = Sagittarius/Gemini), Zohra's "Leo/Aquarius + Rahu Leo 5°" (her Rahu = Sagittarius 25°23'), Ikram/Ghofran "Virgo/Pisces est." (Ikram = Leo/Aquarius, Ghofran = Pisces/Virgo), Father's "Rahu Leo 24°" (Rahu Leo 11°17'), and all "Jupiter exalted/time-lord" dignity claims. Antiscia/fixed-star tables = **TRIAGE**. V-A tables = superseded, pending re-derivation.
+> **Status:** ⚠️ **Engine correction (2026-10-06):** birth data for Oumkeltoum (Aug 4, 1994 — conflict with old "Aug 8" and "~1975-1980"), Ikram (1998-09-08) and Ghofran (2024-09-27) is now KNOWN and charts computed; Sara's date is **confirmed May 24, 2004** (2026-10-06). Retracted below: Oumkeltoum's "Mars debilitated + Jupiter exalted + Neecha Bhanga" (Mars Taurus, Jupiter Libra), Sara's "Aquarius/Leo reversed axis" (her Rahu = Aries 16°15'), Kheireddine's "Libra/Aries axis" (his = Sagittarius/Gemini), Zohra's "Leo/Aquarius + Rahu Leo 5°" (her Rahu = Sagittarius 25°23'), Ikram/Ghofran "Virgo/Pisces est." (Ikram = Leo/Aquarius, Ghofran = Pisces/Virgo), Father's "Rahu Leo 24°" (Rahu Leo 11°17'), and all "Jupiter exalted/time-lord" dignity claims. Antiscia/fixed-star tables = **TRIAGE**. V-A tables = superseded, pending re-derivation.
 
 ---
 
@@ -22,7 +22,7 @@
 | Member | Role | Birth | Status |
 |--------|------|-------|--------|
 | Oumkeltoum | Step-mother | **Aug 4, 1994** *(conflict: old file said Aug 8 / ~1975-1980 — flagged, not silently changed)* | Chart computed |
-| Sara | **Oumkeltoum's SISTER** (NOT daughter) | May 24, 2004, 06:30 AM *(date uncertain — May 24 OR Jun 17)* | Chart computed (date-sensitive) |
+| Sara | **Oumkeltoum's SISTER** (NOT daughter) | May 24, 2004, 06:30 AM *(date confirmed May 24, 2004 — 2026-10-06)* | Chart computed |
 
 ### Family Connections
 - **Father** is father to Kheireddine, Kamel, Ikram and Ghofran — **NOT Sara** (Sara is Oumkeltoum's sister)
@@ -35,7 +35,7 @@
 
 ## SAR — Complete Hellenistic Analysis
 
-**Birth:** May 24, 2004, 06:30 AM, El Bayadh, Algeria *(⚠️ date uncertain — May 24 OR Jun 17, 2004; re-verify)*
+**Birth:** May 24, 2004, 06:30 AM, El Bayadh, Algeria *(date confirmed May 24, 2004 — 2026-10-06)*
 **Age (2026):** 22 years old
 **Ascendant:** **Taurus 19°06' (whole-sign, engine 2026-10-06)** — ~~Estimated Taurus (sunrise chart) or Gemini~~
 
@@ -440,9 +440,9 @@ BIOLOGICAL PARENTS
 | Ghofran | Exact birth time (date = 2024-09-27) | ⚠️ Time missing |
 | Father | Month and day of birth (provisional Mar 31, 1961) | ❌ Missing |
 | Zohra | Exact birth time | ❌ Missing |
-| Sara | Date confirmation: May 24 vs Jun 17, 2004 | ⚠️ Conflict |
+| Sara | ~~Date confirmation: May 24 vs Jun 17, 2004~~ | ✅ Resolved — date confirmed May 24, 2004 (2026-10-06) |
 
 ---
 
 *Last Updated: 2026-10-06*
-*Next Review: On Father/Zohra time confirmation or Sara date confirmation*
+*Next Review: On Father/Zohra time confirmation (Sara date confirmed 2026-10-06 — May 24)*

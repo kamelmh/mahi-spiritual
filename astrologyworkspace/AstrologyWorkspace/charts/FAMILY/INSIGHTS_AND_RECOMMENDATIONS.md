@@ -351,7 +351,7 @@ Father (Traditional) → Kamel (Innovative) → Future Students (Global)
 1. **Ask family for missing data:**
    - Father's exact birth date (month/day) — chart is provisional
    - Oumkeltoum's date conflict: Aug 4 vs Aug 8, 1994
-   - Sara's date uncertainty: May 24 vs Jun 17, 2004
+   - ~~Sara's date uncertainty: May 24 vs Jun 17, 2004~~ ✅ Resolved — **date confirmed May 24, 2004** (2026-10-06)
    - Zohra's exact birth time (noon default used)
 
 2. **Start daily practice:**

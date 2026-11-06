@@ -2,7 +2,7 @@
 
 > **Deep integration of family charts, personality mapping, and Quranic belief system**
 > **Last Updated:** 2026-10-06
-> **Status:** Positions now covered by the engine correction banner below; **birth data is now KNOWN** for Ikram (1998-09-08), Ghofran (2024-09-27) and Sara (date uncertain May 24 / Jun 17, 2004) — their engine charts exist; this file's synastry rows are not yet rebuilt from them. Father's month/day remains unconfirmed; Zohra's birth time unknown (noon default).
+> **Status:** Positions now covered by the engine correction banner below; **birth data is now KNOWN** for Ikram (1998-09-08), Ghofran (2024-09-27) and Sara (date confirmed May 24, 2004 — 2026-10-06) — their engine charts exist; this file's synastry rows are not yet rebuilt from them. Father's month/day remains unconfirmed; Zohra's birth time unknown (noon default).
 
 > ⚠️ **CORRECTION 2026-10-06:** Kamel's corrected chart per engine = **Moon Virgo 5°50' Uttara Phalguni H4, Venus Aries, Mars Aquarius, Jupiter Purva Ashadha, Saturn Pisces** (Version A said Moon Scorpio/Anuradha, Venus Capricorn, Mars/Saturn Bharani, Jupiter Jyeshta). Bond claims below built on those V-A placements are marked superseded and pending re-derivation (todo 3). Also pending todo-3 triage: other members' rows conflict with engine (e.g. engine Father Sun Revati / Moon Uttara Phalguni — this file says Purva Bhadra / Rohini; engine Kheireddine Moon Uttara Ashadha — says Dhanishta). Kheireddine dasha: Rahu Maha 2014-02-09 → 2032-02-10 (not the Mercury framing used in older notes).
 
@@ -324,7 +324,7 @@ FATHER (Seeker) ──── ZOHRA (Protector)
     │       └── Leo rising (engine, 16°47) — old "Virgo rising (estimated)" dead
     │
     └── SARA (Future)
-            └── Taurus rising (engine, 19°06; date uncertain May 24/Jun 17)
+            └── Taurus rising (engine, 19°06; date confirmed May 24, 2004)
 ```
 
 ---
@@ -335,7 +335,7 @@ FATHER (Seeker) ──── ZOHRA (Protector)
 |--------|--------|--------|
 | Ikram | — | ✅ Date known (1998-09-08); engine chart computed *(noon default time)* |
 | Ghofran | — | ✅ Date known (2024-09-27); engine chart computed *(noon default time)* |
-| Sara | Date confirmation (May 24 vs Jun 17, 2004) | ⚠️ Chart computed but date uncertain |
+| Sara | — | ✅ Date confirmed May 24, 2004 (2026-10-06); engine chart computed |
 | Father | Month and day of birth | ❌ Missing (year only — chart provisional) |
 | Zohra | Exact birth time | ❌ Missing (noon chart used) |
 | Oumkeltoum | Date conflict (Aug 4 vs Aug 8, 1994) | ⚠️ Conflict flagged, not resolved |
@@ -344,7 +344,7 @@ FATHER (Seeker) ──── ZOHRA (Protector)
 
 ## Next Steps
 
-1. **Collect/confirm** Father (month/day), Zohra (birth time), Oumkeltoum and Sara date conflicts
+1. **Collect/confirm** Father (month/day), Zohra (birth time), Oumkeltoum date conflict (Sara's date confirmed May 24, 2004 — 2026-10-06)
 2. **Rebuild synastry tables** for all members from engine positions (this file's narrative rows are still largely Version A — see correction banner)
 3. **Deep synastry analysis** for Ikram/Ghofran/Sara (charts exist, aspects not yet written up here)
 4. **Dasha timing** — which family members are in which planetary periods
