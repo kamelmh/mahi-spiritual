@@ -54,21 +54,23 @@ But the chart reveals something deeper: **Sara is NOT Father's daughter**. She i
 | **Kheireddine** | Mars |
 | **Ghofran** | Mars |
 | **Father** | Mars |
-| **Oumkeltoum** | Moon |
+| ~~**Oumkeltoum**~~ | ~~Moon~~ *(removed 2026-11-06 — Moon is Leo 5°49' **Magha**, not Ardra)* |
 | **Sara** | Mars |
 | **Sara** | Saturn |
 
 **Enigma:** Ardra is ruled by **Rudra** — the storm god. It is the nakshatra of **tears, suffering, and transformation through destruction**. The symbol is the teardrop.
 
+> ⚠️ **Correction (2026-11-06):** Oumkeltoum's birth date moved Aug 4 → **Aug 8, 1994** (confirmed), which moves her Moon **Gemini 12°49' Ardra → Leo 5°49' Magha P2**. She is no longer an Ardra placement, so this insight drops from **6 placements to 5**, and the two bullets and the "Enigma" paragraph about her below are **retracted**. Her Mars also moved Taurus → **Gemini 0°42'** (still neutral, still not Ardra).
+
 **The Breakthrough:**
 - **Four family members** have Mars in Ardra — this is the family's **collective wound**
-- Oumkeltoum has her **Moon** in Ardra — her emotional nature IS suffering itself
+- ~~Oumkeltoum has her **Moon** in Ardra — her emotional nature IS suffering itself~~ **RETRACTED 2026-11-06 (Moon is Magha/Leo)**
 - Father's Mars in Ardra = **aggression through tears** (he cries when angry, or makes others cry)
 - Kheireddine's Mars in Ardra = **anger that destroys before it creates**
 - Ghofran's Mars in Ardra = **inherited wound** (Father's Mars pattern passed to daughter)
 - Sara's Mars + Saturn in Ardra = **double Ardra** — the deepest wound in the family
 
-**The Enigma:** Ardra Moon (Oumkeltoum) + Ardra Mars (Father) = **a marriage built on shared suffering**. They don't just tolerate each other's pain — they **need** it. This is not a healthy bond. It is a **karmic debt repayment** through mutual anguish.
+~~**The Enigma:** Ardra Moon (Oumkeltoum) + Ardra Mars (Father) = **a marriage built on shared suffering**. They don't just tolerate each other's pain — they **need** it. This is not a healthy bond. It is a **karmic debt repayment** through mutual anguish.~~ **RETRACTED 2026-11-06 — Oumkeltoum's Moon is Magha (Leo), not Ardra; the "shared Ardra" premise no longer exists.**
 
 **The Hidden Pattern:** Ardra is about the **rain after the storm**. The family's suffering is not punishment — it is **preparation**. The tears cleanse. The destruction makes way for rebuilding. But the family must **consciously choose** to move through the pain rather than repeating it.
 
@@ -103,7 +105,9 @@ But the chart reveals something deeper: **Sara is NOT Father's daughter**. She i
 
 ## BREAKTHROUGH INSIGHT #4: The Moon-Mercury Exchange — Oumkeltoum's Hidden Gift
 
-**Discovery:** Oumkeltoum has Moon in Gemini (Mercury's sign) and Mercury in Cancer (Moon's sign) — a **Parivartana Yoga** (sign exchange).
+> ❌ **RETRACTED (2026-11-06).** This insight was computed from the retired **Aug 4, 1994** date. With the confirmed date **Aug 8, 1994**, Oumkeltoum's Moon is **Leo 5°49' Magha P2**, not Gemini — so there is **no Moon–Mercury Parivartana** (Mercury is Cancer 16°52'). Everything below is Version-A history; the "emotional translator / missing piece" framing is void. Engine truth: `frontend/data/family.json`.
+
+**Discovery (SUPERSEDED):** Oumkeltoum has Moon in Gemini (Mercury's sign) and Mercury in Cancer (Moon's sign) — a **Parivartana Yoga** (sign exchange).
 
 **Enigma:** This yoga creates a **fusion of emotion and communication**. She thinks with her heart and speaks with feeling.
 

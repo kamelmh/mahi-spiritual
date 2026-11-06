@@ -36,7 +36,7 @@ def get_all_members():
         "GHOFRAN": {"year": 2024, "month": 9, "day": 27, "hour": 5, "minute": 0, "role": "Daughter (Father+Oumkeltoum)"},
         "ZOHRA": {"year": 1972, "month": 12, "day": 1, "hour": 12, "minute": 0, "role": "Mother"},
         "FATHER": {"year": 1961, "month": 3, "day": 31, "hour": 12, "minute": 0, "role": "Father"},
-        "OUMKELTOUM": {"year": 1994, "month": 8, "day": 4, "hour": 12, "minute": 0, "role": "Step-mother"},
+        "OUMKELTOUM": {"year": 1994, "month": 8, "day": 8, "hour": 12, "minute": 0, "role": "Step-mother"},
         "SARA": {"year": 2004, "month": 5, "day": 24, "hour": 6, "minute": 30, "role": "Oumkeltoum's sister"},
     }
 

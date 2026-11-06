@@ -145,7 +145,7 @@ Together, they form a triangle around Kamel's three biggest assets: emotions (Mo
 |--------|------|----------------|
 | Zohra (Mother) | 1972-12-01 | Mother chart is foundational for family synastry |
 | Father | 1961-03-31 | Father chart needed for father-wound analysis |
-| Oumkeltoum (Step-mother) | 1994-08-04 | Step-mother dynamics affect family patterns |
+| Oumkeltoum (Step-mother) | 1994-08-08 | Step-mother dynamics affect family patterns |
 
 ---
 

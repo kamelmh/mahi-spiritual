@@ -38,7 +38,7 @@
 
 **3. Transformation through crisis — RETRACTED**
 - ~~Kamel: Debilitated Mars + Exalted Jupiter~~ — Mars is Aquarius (neutral), Jupiter is Sagittarius (own sign)
-- ~~Oumkeltoum: Debilitated Mars + Exalted Jupiter~~ — Mars is Taurus, Jupiter is Libra
+- ~~Oumkeltoum: Debilitated Mars + Exalted Jupiter~~ — Mars is Gemini 0°42', Jupiter is Libra 12°59'
 - No shared Neecha Bhanga lesson exists in the charts
 
 ### The Family's Quranic Blueprint
@@ -350,7 +350,7 @@ Father (Traditional) → Kamel (Innovative) → Future Students (Global)
 
 1. **Ask family for missing data:**
    - Father's exact birth date (month/day) — chart is provisional
-   - Oumkeltoum's date conflict: Aug 4 vs Aug 8, 1994
+   - ~~Oumkeltoum's date conflict: Aug 4 vs Aug 8, 1994~~ ✅ Resolved — **date confirmed Aug 8, 1994** (2026-11-06); her Moon moved to Leo 5°49' Magha and Mars to Gemini 0°42'
    - ~~Sara's date uncertainty: May 24 vs Jun 17, 2004~~ ✅ Resolved — **date confirmed May 24, 2004** (2026-10-06)
    - Zohra's exact birth time (noon default used)
 

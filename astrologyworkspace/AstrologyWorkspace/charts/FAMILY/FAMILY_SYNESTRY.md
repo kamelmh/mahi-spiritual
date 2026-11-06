@@ -338,13 +338,13 @@ FATHER (Seeker) ──── ZOHRA (Protector)
 | Sara | — | ✅ Date confirmed May 24, 2004 (2026-10-06); engine chart computed |
 | Father | Month and day of birth | ❌ Missing (year only — chart provisional) |
 | Zohra | Exact birth time | ❌ Missing (noon chart used) |
-| Oumkeltoum | Date conflict (Aug 4 vs Aug 8, 1994) | ⚠️ Conflict flagged, not resolved |
+| Oumkeltoum | Date **confirmed Aug 8, 1994** (2026-11-06) | ✅ Resolved — Aug 4 retired; time still unknown |
 
 ---
 
 ## Next Steps
 
-1. **Collect/confirm** Father (month/day), Zohra (birth time), Oumkeltoum date conflict (Sara's date confirmed May 24, 2004 — 2026-10-06)
+1. **Collect/confirm** Father (month/day), Zohra (birth time), Oumkeltoum **birth time** (her date is now confirmed Aug 8, 1994 — 2026-11-06; Sara's date confirmed May 24, 2004 — 2026-10-06)
 2. **Rebuild synastry tables** for all members from engine positions (this file's narrative rows are still largely Version A — see correction banner)
 3. **Deep synastry analysis** for Ikram/Ghofran/Sara (charts exist, aspects not yet written up here)
 4. **Dasha timing** — which family members are in which planetary periods

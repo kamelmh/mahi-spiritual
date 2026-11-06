@@ -4,7 +4,7 @@
 > **Last Updated:** 2026-10-06
 > **Status:** Reconciled with the engine truth table (whole-sign houses, Lahiri, sweph)
 
-> ⚠️ **Engine correction (2026-10-06):** This file predated the verified engine charts. Retracted: the shared Virgo-rising / Hasta / Mercury-in-Magha sibling patterns (only Ikram rises Virgo; only Kheireddine has a Hasta Sun; only Ikram has Mercury in the 12th); the Father–Kamel shared "Purva Bhadra / Sun's joy in 9th" (Father's Sun = Pisces 17°11' Revati, 10th house, provisional chart); Sara's "Aquarius/Leo reversed axis" (her Rahu = Aries 16°15'); Zohra's Leo Rahu (hers = Sagittarius 25°23'); Kheireddine's "Libra/Aries axis" (his = Sagittarius/Gemini); the Oumkeltoum Neecha Bhanga (Mars Taurus, Jupiter Libra — neither debilitated nor exalted). Antiscia, fixed-star, and Egyptian-terms tables = **TRIAGE** (not engine-computed). Birth dates for Ikram (1998-09-08) and Ghofran (2024-09-27) are now known; Kheireddine's date in the old tree (Aug 24, 1994) was wrong — engine: **1992-10-04**; Oumkeltoum has a date conflict (Aug 4 vs Aug 8); Father's date remains unconfirmed.
+> ⚠️ **Engine correction (2026-10-06):** This file predated the verified engine charts. Retracted: the shared Virgo-rising / Hasta / Mercury-in-Magha sibling patterns (only Ikram rises Virgo; only Kheireddine has a Hasta Sun; only Ikram has Mercury in the 12th); the Father–Kamel shared "Purva Bhadra / Sun's joy in 9th" (Father's Sun = Pisces 17°11' Revati, 10th house, provisional chart); Sara's "Aquarius/Leo reversed axis" (her Rahu = Aries 16°15'); Zohra's Leo Rahu (hers = Sagittarius 25°23'); Kheireddine's "Libra/Aries axis" (his = Sagittarius/Gemini); the Oumkeltoum Neecha Bhanga (Mars **Gemini 0°42' Mrigashira**, Jupiter Libra — neither debilitated nor exalted). Antiscia, fixed-star, and Egyptian-terms tables = **TRIAGE** (not engine-computed). Birth dates for Ikram (1998-09-08) and Ghofran (2024-09-27) are now known; Kheireddine's date in the old tree (Aug 24, 1994) was wrong — engine: **1992-10-04**; ~~Oumkeltoum has a date conflict (Aug 4 vs Aug 8)~~ **RESOLVED 2026-11-06 — confirmed Aug 8, 1994**; Father's date remains unconfirmed. **2026-11-06 re-derivation note:** with the date moved Aug 4→Aug 8, Oumkeltoum's Moon moved **Gemini 12°49' Ardra → Leo 5°49' Magha** and Mars **Taurus 28°01' → Gemini 0°42'** — every Oumkeltoum Moon/Mars/Ardra claim below (incl. the Moon-Mercury Parivartana and the Father "shared suffering" Ardra bond) is now false and superseded.
 
 ---
 
@@ -22,7 +22,7 @@
 │
 │   [Zohra left — went to live with her family]
 │
-└── SECOND WIFE: OUMKELTOUM (Step-mother; Aug 4, 1994 — date conflict, see below)
+└── SECOND WIFE: OUMKELTOUM (Step-mother; Aug 8, 1994 — confirmed 2026-11-06)
     │
     ├── GHOFRAN (Sep 27, 2024) — Daughter (Father + Oumkeltoum) *(was "Data needed")*
     │   [Half-sister to Kheireddine, Kamel, Ikram]
@@ -66,7 +66,7 @@
 - NOT part of a Virgo-rising sibling pattern (her rising is Leo)
 
 **Retracted estimates:**
-- ~~"If Oumkeltoum has debilitated Mars + exalted Jupiter, Ghofran may inherit these patterns"~~ — Oumkeltoum has neither (Mars Taurus, Jupiter Libra)
+- ~~"If Oumkeltoum has debilitated Mars + exalted Jupiter, Ghofran may inherit these patterns"~~ — Oumkeltoum has neither (Mars Gemini 0°42', Jupiter Libra 12°59')
 - ~~"May share Oumkeltoum's Neecha Bhanga Raja Yoga"~~ — pattern does not exist
 - ~~"May share Father's teaching identity (Sun in 9th)"~~ — Ghofran's Sun is 2nd house, not 9th
 - ~~"May have different rising sign than Kheireddine, Kamel, Ikram"~~ — now confirmed: Leo rising (different from all three)
@@ -94,7 +94,7 @@
 
 **Karmic Pattern:**
 - Axis known: Libra/Aries — the exact mirror of Sara's (Aries/Libra); sisters on reversed nodes
-- ⚠️ Birth-date conflict: family.json + chart header say **Aug 4, 1994**; DATA_COLLECTION_GUIDE says **Aug 8** — flagged, not silently changed
+- ✅ Birth date **RESOLVED 2026-11-06: Aug 8, 1994 confirmed** — family.json and DATA_COLLECTION_GUIDE now agree (family.json regenerated on Aug 8; Aug 4 retired)
 
 ### Sara (Oumkeltoum's sister)
 
@@ -235,7 +235,7 @@ STEP-FAMILY (Father + Oumkeltoum)
 | Father | ~~YES (9th)~~ **10th** (Pisces) | 8th (Capricorn) | Work/standing IS identity *(provisional)* |
 | Ikram | 12th (Leo) | 7th (Pisces) | Hidden/withdrawn identity *(was not listed)* |
 | Sara | ~~No (12th)~~ **1st** (Taurus) | 4th (Leo) | Self-identity *(was wrong)* |
-| Oumkeltoum | ~~Unknown~~ **10th** (Cancer) | 1st (Libra) | Standing/role *(date conflict)* |
+| Oumkeltoum | ~~Unknown~~ **10th** (Cancer) | 1st (Libra) | Standing/role *(date confirmed 2026-11-06)* |
 | Ghofran | ~~Unknown~~ **2nd** (Virgo) | 10th (Taurus) | Resources/values *(time approximate)* |
 
 **Pattern:** ~~Father and Kamel share Sun's Joy in 9th~~ **only Kamel has the Sun in the 9th.** Sara's Sun is 1st house, not 12th — the "independent path via 12th house" reading is retracted (her independence is better shown by her separate Aries/Libra node axis).
@@ -305,10 +305,10 @@ STEP-FAMILY (Father + Oumkeltoum)
 5. **Disciplined Teaching:** Jupiter in Saturn-term across family *(TRIAGE — terms)*
 
 **Challenges:**
-1. ~~**Mars Debilitation:** Kamel + Oumkeltoum~~ **RETRACTED — Kamel's Mars is Aquarius (neutral), Oumkeltoum's is Taurus (neutral)**
+1. ~~**Mars Debilitation:** Kamel + Oumkeltoum~~ **RETRACTED — Kamel's Mars is Aquarius (neutral), Oumkeltoum's is Gemini 0°42' (neutral)**
 2. ~~**Saturn-Rahu:** Sara — intense karmic burden~~ **RETRACTED — Sara's Saturn is Gemini 17°28', Rahu Aries 16°15' (no conjunction)**
 3. **Antares Danger:** Kheireddine — power can destroy *(TRIAGE — fixed star)*
-4. ~~**Unknown Charts:** Oumkeltoum, Ghofran~~ **Charts now computed** (Oumkeltoum: date conflict; Ghofran: time approximate)
+4. ~~**Unknown Charts:** Oumkeltoum, Ghofran~~ **Charts now computed** (Oumkeltoum: date confirmed Aug 8 1994, time still missing; Ghofran: time approximate)
 
 **The Family's Quranic Mission (Corrected):**
 1. ~~**Seek truth** (Father's Purva Bhadra → Kamel's Purva Bhadra)~~ **RETRACTED — Father's Sun is Revati, not Purva Bhadra**
@@ -341,7 +341,7 @@ STEP-FAMILY (Father + Oumkeltoum)
 
 | Member | Needed | Status |
 |--------|--------|--------|
-| Oumkeltoum | Birth date conflict (Aug 4 vs Aug 8, 1994); time unknown (noon default) | ⚠️ Conflict |
+| Oumkeltoum | Date confirmed **Aug 8, 1994** (2026-11-06); time unknown (noon default) | ⚠️ Time missing |
 | Ghofran | Time approximate (~05:00) | ✅ Chart computed (engine) |
 | Ikram | Time approximate (08:00 CET) | ✅ Chart computed (engine) |
 | Father | Birth date unconfirmed (1961-03-31 assumed, noon) | ⚠️ Unconfirmed |
@@ -352,4 +352,4 @@ STEP-FAMILY (Father + Oumkeltoum)
 ---
 
 *Last Updated: 2026-10-06*
-*Next Review: When Father's birth date and Oumkeltoum's date conflict are resolved; re-derive antiscia/fixed-star/Egyptian-terms tables from engine positions if needed*
+*Next Review: When Father's birth date is confirmed; Oumkeltoum's date conflict is now RESOLVED (Aug 8, 1994 — 2026-11-06); re-derive antiscia/fixed-star/Egyptian-terms tables from engine positions if needed*

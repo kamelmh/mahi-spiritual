@@ -63,27 +63,29 @@ python -m family_astrology.cli report family
 | **Ghofran** | Sep 27, 2024, ~05:00 | Virgo 10° | Cancer 9° | Half-sister |
 | **Zohra** | Dec 1, 1972, noon | Scorpio 16° | Virgo 29° | Mother |
 | **Father** | Mar 31, 1961, noon | Pisces 17° | Virgo 9° | Father (**PROVISIONAL** — date unconfirmed) |
-| **Oumkeltoum** | Aug 4, 1994, noon | Cancer 18° | Gemini 13° | Step-mother (corrected) |
+| **Oumkeltoum** | Aug 8, 1994, noon | Cancer 21° | Leo 6° | Step-mother (date **confirmed 2026-11-06**) |
 | **Sara** | May 24, 2004, 06:30 | Taurus 10° | Cancer 5° | Oumkeltoum's sister |
 
 ---
 
 ## Key Corrections Made
 
-### Oumkeltoum (August 4, 1994)
+### Oumkeltoum (August 8, 1994)
 **Previous (WRONG) Positions:**
 - Sun: Pisces 21°18' ❌
 - Mars: Cancer 0°14' (debilitated) ❌
 - Jupiter: Cancer 12°47' (exalted) ❌
 
-**Corrected Positions (via skyfield):**
-- Sun: Cancer 18°06' Ashlesha ✓
-- Mars: Taurus 28°06' Mrigashira ✓ (NOT debilitated)
-- Jupiter: Libra 12°36' Swati ✓ (NOT exalted)
-- Venus: Virgo 2°54' Uttara Phalguni (debilitated)
-- Saturn: Aquarius 17°12' Shatabhisha (own sign!)
+> ✅ **Date confirmed Aug 8, 1994 (2026-11-06)** — the Aug 4 input used for the "Corrected Positions" below is retired. Authoritative rows are `frontend/data/family.json`: Sun **Cancer 21°53' Ashlesha P2 H10** · **Moon Leo 5°49' Magha P2 H11** (was Gemini/Ardra on Aug 4) · Mercury Cancer 16°52' · Venus Virgo 7°07' UP (debilitated) · **Mars Gemini 0°42' Mrigashira** · Jupiter Libra 12°59' Swati · Saturn Aquarius 16°59' (own, R) · Rahu Libra 25°41' / Ketu Aries 25°41' · ASC Libra 3°46' (noon, provisional).
 
-**Key Yoga:** Moon-Mercury Exchange (Moon in Gemini, Mercury in Cancer)
+**Corrected Positions (Aug 4 run — SUPERSEDED by the block above):**
+- Sun: Cancer 18°06' Ashlesha ✓ *(Aug 8: 21°53')*
+- Mars: Taurus 28°06' Mrigashira ✓ (NOT debilitated) *(Aug 8: Gemini 0°42')*
+- Jupiter: Libra 12°36' Swati ✓ (NOT exalted) *(Aug 8: 12°59')*
+- Venus: Virgo 2°54' Uttara Phalguni (debilitated) *(Aug 8: 7°07')*
+- Saturn: Aquarius 17°12' Shatabhisha (own sign!) *(Aug 8: 16°59' R)*
+
+**Key Yoga:** ~~Moon-Mercury Exchange (Moon in Gemini, Mercury in Cancer)~~ **RETRACTED 2026-11-06 — Moon is Leo, no exchange.** Now: Sun–Mercury conjunction in Cancer; Saturn in own sign; Venus debilitated in Virgo.
 
 ### Father (March 31, 1961 — PROVISIONAL, date unconfirmed)
 - Engine position: Sun Pisces 17°11′ **Revati** (not Purva Bhadrapada)

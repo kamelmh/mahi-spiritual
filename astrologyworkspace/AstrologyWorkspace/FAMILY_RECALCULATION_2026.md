@@ -17,7 +17,7 @@
 | **Ghofran** | Sep 27, 2024, ~05:00 | Approximate | **LOW** | Dawn estimate, needs hospital records |
 | **Zohra** | Dec 1, 1972, 12:00 noon | Default | **LOW** | Noon default — likely inaccurate, needs rectification |
 | **Father** | Mar 31, 1961, 12:00 noon | Rectified from year-only | **LOW** | Year confirmed, time estimated, needs rectification |
-| **Oumkeltoum** | Aug 4, 1994, 12:00 noon | Default | **LOW** | Noon default — likely inaccurate, needs rectification |
+| **Oumkeltoum** | Aug 8, 1994, 12:00 noon | Default | **LOW** | Noon default — likely inaccurate, needs rectification |
 | **Sara** | May 24, 2004, 06:30 AM | Family records | **HIGH** | Exact time remembered |
 
 ### Who Needs Rectification?
@@ -41,7 +41,7 @@ FATHER (1961)
     |   |-- KAMEL (Mar 6, 1996) — Son [SUBJECT]
     |   |-- IKRAM (Sep 8, 1998) — Daughter
     |
-    |-- SECOND WIFE: OUMKELTOUM (Step-mother, Aug 4, 1994)
+    |-- SECOND WIFE: OUMKELTOUM (Step-mother, Aug 8, 1994)
         |
         |-- GHOFRAN (Sep 27, 2024) — Daughter
         |
@@ -295,7 +295,7 @@ The year 1961 is confirmed. The time (noon) is estimated. Key life events for re
 
 ## OUMKELTOUM — COMPLETE CHART (RECALCULATED)
 
-**Birth:** August 4, 1994, 12:00 noon (DEFAULT — NEEDS RECTIFICATION)
+**Birth:** August 8, 1994, 12:00 noon (DEFAULT — NEEDS RECTIFICATION)
 **Age (2026):** 31 years old
 
 ### Planetary Positions (Sidereal)

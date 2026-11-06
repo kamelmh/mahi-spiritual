@@ -256,7 +256,7 @@
 
 **Interpretation (corrected):**
 - ~~8th house = transformation, shared resources, endings/rebirth~~ → **6th house = health, daily work, service**
-- ~~Mars in Taurus 28° (detriment) = challenging time lord~~ — **retracted: time lord is Venus; that Mars-in-Taurus belongs to Oumkeltoum. Engine Father Mars = Gemini 19°53'**
+- ~~Mars in Taurus 28° (detriment) = challenging time lord~~ — **retracted: time lord is Venus; that Mars-in-Taurus was the retired Aug-4 Oumkeltoum chart — her Aug-8 Mars = Gemini 0°42'. Engine Father Mars = Gemini 19°53'**
 - ~~This is a year of DEEP TRANSFORMATION, possibly through health or financial matters~~ → **year of health/daily-routine focus (6th house)**
 - ~~Mars debilitated = transformation comes through PATIENCE, not action~~ — retracted (Mars Gemini is peregrine, not debilitated)
 
@@ -593,4 +593,4 @@ Seek spirit → Transform through depth → Innovate through service ~~→ Act w
 ---
 
 *Last Updated: 2026-10-06 (engine correction pass — see top banner and inline retractions)*
-*Next Review: ~~When Sara's birth date conflict (May 24 vs June 17, 2004) is resolved~~ ✅ DONE 2026-10-06 (May 24 confirmed) — next open conflicts: Oumkeltoum Aug 4 vs Aug 8, Father date unconfirmed; Ikram (1998-09-08) and Ghofran (2024-09-27) data are now known* 
+*Next Review: ~~When Sara's birth date conflict (May 24 vs June 17, 2004) is resolved~~ ✅ DONE 2026-10-06 (May 24 confirmed) · ~~Oumkeltoum Aug 4 vs Aug 8~~ ✅ DONE 2026-11-06 (**Aug 8, 1994 confirmed**; Moon Gemini/Ardra → Leo/Magha, Mars Taurus → Gemini) — remaining open: Father date unconfirmed; Ikram (1998-09-08) and Ghofran (2024-09-27) data are now known*

@@ -433,7 +433,7 @@ The Mahi family's collective dharma is **to build a healing community**. They ar
 
 1. **Mother's chart** — Zohra's chart is now engine-built (see ZOHRA_CHART); birth time still unknown (noon default)
 2. **Father's chart** — Provisional engine chart exists (assumed 1961-03-31, date unconfirmed) — confirm the date to solidify the shared-UP Moon bond
-3. **Step-mother's chart** — Oumkeltoum's engine chart exists; birth date conflict (Aug 4 vs Aug 8) unresolved
+3. **Step-mother's chart** — Oumkeltoum's engine chart exists; birth date **confirmed Aug 8, 1994** (Aug 4 vs Aug 8 conflict RESOLVED 2026-11-06) — birth *time* still unknown (noon default), so ASC/houses remain provisional
 4. **Generational patterns** — Grandparents' charts would reveal ancestral karma
 5. **Family profession** — What do family members do for work? Would confirm career indicators
 

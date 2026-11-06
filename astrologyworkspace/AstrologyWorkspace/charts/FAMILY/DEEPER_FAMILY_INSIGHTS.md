@@ -116,7 +116,7 @@ Sara has Rahu in **Aries** (not Gemini, not Aquarius):
 
 ## THE TRANSFORMATION PATTERN — MARS/JUPITER
 
-> **Engine correction (2026-10-06):** The Neecha Bhanga Raja Yoga below is **retracted**. Engine positions: Kamel — Mars **Aquarius 22°01'** (neutral sign, not debilitated), Jupiter **Sagittarius 18°50'** (own sign, NOT exalted — exaltation is Cancer). Oumkeltoum — Mars **Taurus 28°01'**, Jupiter **Libra 12°35'** (neither debilitated nor exalted). Neither chart contains a debilitated Mars or an exalted Jupiter, so the claimed shared pattern does not exist.
+> **Engine correction (2026-10-06):** The Neecha Bhanga Raja Yoga below is **retracted**. Engine positions: Kamel — Mars **Aquarius 22°01'** (neutral sign, not debilitated), Jupiter **Sagittarius 18°50'** (own sign, NOT exalted — exaltation is Cancer). Oumkeltoum — Mars **Gemini 0°42'**, Jupiter **Libra 12°59'** (neither debilitated nor exalted). Neither chart contains a debilitated Mars or an exalted Jupiter, so the claimed shared pattern does not exist.
 
 **Retracted:** the Neecha Bhanga table, "emotional action (debilitated Mars in water signs)," "spiritual wisdom (exalted Jupiter)," "transformation through crisis (Neecha Bhanga)," the shared "teaching through suffering" lesson, and the "step-mother karmic mirror" (the premise that Oumkeltoum entered Kamel's life carrying the same karmic lesson).
 
@@ -218,7 +218,7 @@ Kamel has Mercury in Aquarius (NOT Leo) — innovative communication:
 
 **Key Dynamic:** Jupiter conjunction in Sagittarius = shared faith/wisdom signature (mother–son); Sun + Mercury squares = mental friction with growth. *Retracted:* the old "Mars sextile / Jupiter semi-sextile / Moon semi-sextile" rows.
 
-### Kamel ↔ Oumkeltoum *(provisional — birth date conflict)*
+### Kamel ↔ Oumkeltoum *(date confirmed Aug 8, 2026-11-06 — positions below may still be stale pending re-derivation)*
 
 | Factor | Kamel | Oumkeltoum | Synthesis |
 |--------|-------|------------|-----------|
@@ -290,7 +290,7 @@ Kamel has Mercury in Aquarius (NOT Leo) — innovative communication:
 | Ghofran | Saturn | Saturn | Saturn MD 2024-09 → 2042-09, sub to 2029-05 *(old "Rahu/Rahu" retracted)* |
 | Zohra | Saturn | Rahu | Saturn MD 2011 → 2030; Rahu sub to late 2026, then Mercury *(old "Sun/Moon" retracted)* |
 | Father | — | — | *TRIAGE — provisional chart, old "Moon/Jupiter" retracted* |
-| Oumkeltoum | — | — | *TRIAGE — birth-date conflict, old "Venus/Saturn" retracted* |
+| Oumkeltoum | — | — | *TRIAGE — date now confirmed Aug 8, 1994 (2026-11-06); Moon is Magha, so dasha must be re-derived (old "Venus/Saturn" retracted)* |
 | Sara | — | — | *TRIAGE — date confirmed May 24, 2004 (2026-10-06); old "Venus/Jupiter" retracted* |
 
 ### Key Family Transitions (2026-2030)
@@ -358,7 +358,7 @@ Rahu in Aquarius, Ketu in Leo — affecting:
 - Work IS worship
 
 **Lesson 3: Transformation through crisis — RETRACTED**
-- The Neecha Bhanga premise (Kamel + Oumkeltoum share debilitated Mars/exalted Jupiter) does not exist in the engine data *(Kamel Mars Aquarius, Jup Sagittarius own sign; Oum Mars Taurus, Jup Libra)*
+- The Neecha Bhanga premise (Kamel + Oumkeltoum share debilitated Mars/exalted Jupiter) does not exist in the engine data *(Kamel Mars Aquarius, Jup Sagittarius own sign; Oum Mars Gemini 0°42', Jup Libra 12°59')*
 - No engine-verified replacement pattern; this lesson stands only as a generic belief, not a family chart finding
 
 ### The Collective Karma

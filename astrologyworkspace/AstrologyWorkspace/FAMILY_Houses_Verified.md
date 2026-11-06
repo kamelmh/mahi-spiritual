@@ -437,7 +437,7 @@
 ======================================================================
   OUMKELTOUM � COMPLETE HOUSE & PLANET ANALYSIS
 ======================================================================
-  Birth: 1994-08-04 12:00
+  Birth: 1994-08-08 12:00
   Time Accuracy: NOON DEFAULT - Needs rectification
 
   ASC: Aries 13deg 08'

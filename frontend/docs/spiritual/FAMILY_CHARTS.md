@@ -15,7 +15,7 @@
 | Ghofran | Virgo 10.4° | Cancer 9.0° | Virgo 22.8° | Pisces 12.4° | Virgo 12.4° |
 | Zohra | Scorpio 15.9° | Virgo 28.7° | N/A | Sagittarius 25.4° | Gemini 25.4° |
 | Father | Pisces 17.2° | Virgo 8.6° | N/A | Leo 11.3° | Aquarius 11.3° |
-| Oumkeltoum | Cancer 18.1° | Gemini 13.4° | N/A | Libra 25.9° | Aries 25.9° |
+| Oumkeltoum | Cancer 21.9° | Leo 5.8° | N/A | Libra 25.7° | Aries 25.7° |
 | Sara | Taurus 9.5° | Cancer 4.8° | Gemini 27.0° | Aries 16.2° | Libra 16.2° |
 
 ---
@@ -197,21 +197,21 @@
 ---
 
 ### OUMKELTOUM
-**Birth:** August 4, 1994 (approximate), El Bayadh, Algeria
+**Birth:** August 8, 1994 (date confirmed 2026-11-06; time unknown — noon default), El Bayadh, Algeria
 
 | Planet | Sign | Degree | Nakshatra | Lord |
 |--------|------|--------|-----------|------|
-| Sun | Cancer | 18.11° | Ashlesha | Mercury |
-| Moon | Gemini | 13.35° | Ardra | Rahu |
-| Mercury | Cancer | 8.74° | Pushya | Saturn |
-| Venus | Virgo | 2.94° | Uttara Phalguni | Sun |
-| Mars | Taurus | 28.07° | Mrigashira | Mars |
-| Jupiter | Libra | 12.61° | Swati | Rahu |
-| Saturn | Aquarius | 17.25° | Shatabhisha | Rahu |
-| Uranus | Sagittarius | 29.87° | Uttara Ashadha | Sun |
-| Neptune | Sagittarius | 27.64° | Uttara Ashadha | Sun |
-| Rahu | Libra | 25.91° | Vishakha | Jupiter |
-| Ketu | Aries | 25.91° | Bharani | Venus |
+| Sun | Cancer | 21.89° | Ashlesha | Mercury |
+| Moon | Leo | 5.81° | Magha | Ketu |
+| Mercury | Cancer | 16.86° | Ashlesha | Mercury |
+| Venus | Virgo | 7.11° | Uttara Phalguni | Sun |
+| Mars | Gemini | 0.70° | Mrigashira | Mars |
+| Jupiter | Libra | 12.98° | Swati | Rahu |
+| Saturn | Aquarius | 16.98° | Shatabhisha | Rahu |
+| Uranus | Sagittarius | 29.72° | Uttara Ashadha | Sun |
+| Neptune | Sagittarius | 27.53° | Uttara Ashadha | Sun |
+| Rahu | Libra | 25.69° | Vishakha | Jupiter |
+| Ketu | Aries | 25.69° | Bharani | Venus |
 
 **Houses:** Not calculated (birth time unknown)
 
@@ -256,12 +256,12 @@
 - **Uttara Ashadha** (8): Universal influence - Father Jupiter+Saturn, Kheireddine Moon, Oumkeltoum Uranus+Neptune
 - **Swati** (7): Independence/freedom - Kheireddine Venus, Ghofran Venus, Zohra Venus+Mars, Father Neptune, Oumkeltoum Jupiter
 - **Purva Bhadra** (6): Fire/transformation - Kamel Sun+Mars+Saturn, Ikram Jupiter, Ghofran Saturn, Father Mercury
-- **Ardra** (6): Emotional depth - Kheireddine Mars, Ghofran Mars, Father Mars, Oumkeltoum Moon, Sara Mars+Saturn
+- **Ardra** (5): Emotional depth - Kheireddine Mars, Ghofran Mars, Father Mars, Sara Mars+Saturn *(Oumkeltoum's Moon removed 2026-11-06 — date confirmed Aug 8, Moon is Magha)*
 - **Uttara Phalguni** (5): Ancestor line - Kamel Moon, Kheireddine Jupiter, Ghofran Mercury, Father Moon, Oumkeltoum Venus
 - **Purva Ashadha** (5): Spiritual strength - Kamel Jupiter, Kheireddine Uranus+Neptune, Zohra Jupiter+Rahu
 - **Mrigashira** (5): Seeking/searching - Kheireddine Ketu, Ghofran Jupiter, Zohra Saturn, Oumkeltoum Mars, Sara Venus
 - **Chitra** (4): Creative power - Kamel Rahu, Kheireddine Mercury, Zohra Moon+Uranus
-- **Magha** (4): Royal/authority - Ikram Mercury+Venus+Rahu, Father Rahu
+- **Magha** (5): Royal/authority - Ikram Mercury+Venus+Rahu, Father Rahu, Oumkeltoum Moon (added 2026-11-06)
 
 ### Sun-Moon Combinations
 - Kamel: Sun Aquarius | Moon Virgo (Innovation + Analysis)
@@ -270,7 +270,7 @@
 - Ghofran: Sun Virgo | Moon Cancer (Analysis + Nurturing)
 - Zohra: Sun Scorpio | Moon Virgo (Depth + Analysis)
 - Father: Sun Pisces | Moon Virgo (Spiritual + Analysis)
-- Oumkeltoum: Sun Cancer | Moon Gemini (Nurturing + Communication)
+- Oumkeltoum: Sun Cancer | Moon Leo (Nurturing + Leadership)
 - Sara: Sun Taurus | Moon Cancer (Stability + Nurturing)
 
 ### Moon Nakshatra Lines
@@ -280,7 +280,7 @@
 - Ghofran: Pushya -> Dhruva line (stability, devotion)
 - Zohra: Chitra -> Vishwakarma line (creative power)
 - Father: Uttara Phalguni -> Ancestor line (prosperity)
-- Oumkeltoum: Ardra -> Transformation/emotional depth
+- Oumkeltoum: Magha -> Royal/ancestral authority *(was Ardra until 2026-11-06 date correction)*
 - Sara: Pushya -> Dhruva line (stability, devotion)
 
 ### Key Family Clusters

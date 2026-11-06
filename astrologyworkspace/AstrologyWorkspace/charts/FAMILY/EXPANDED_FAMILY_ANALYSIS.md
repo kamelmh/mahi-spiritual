@@ -2,7 +2,7 @@
 
 > **Complete Hellenistic techniques for the full Mahi family**
 > **Last Updated:** 2026-10-06
-> **Status:** ⚠️ **Engine correction (2026-10-06):** birth data for Oumkeltoum (Aug 4, 1994 — conflict with old "Aug 8" and "~1975-1980"), Ikram (1998-09-08) and Ghofran (2024-09-27) is now KNOWN and charts computed; Sara's date is **confirmed May 24, 2004** (2026-10-06). Retracted below: Oumkeltoum's "Mars debilitated + Jupiter exalted + Neecha Bhanga" (Mars Taurus, Jupiter Libra), Sara's "Aquarius/Leo reversed axis" (her Rahu = Aries 16°15'), Kheireddine's "Libra/Aries axis" (his = Sagittarius/Gemini), Zohra's "Leo/Aquarius + Rahu Leo 5°" (her Rahu = Sagittarius 25°23'), Ikram/Ghofran "Virgo/Pisces est." (Ikram = Leo/Aquarius, Ghofran = Pisces/Virgo), Father's "Rahu Leo 24°" (Rahu Leo 11°17'), and all "Jupiter exalted/time-lord" dignity claims. Antiscia/fixed-star tables = **TRIAGE**. V-A tables = superseded, pending re-derivation.
+> **Status:** ⚠️ **Engine correction (2026-10-06), updated 2026-11-06:** birth data for Oumkeltoum (**Aug 8, 1994 — CONFIRMED 2026-11-06**, replacing Aug 4 and the old "~1975-1980"), Ikram (1998-09-08) and Ghofran (2024-09-27) is now KNOWN and charts computed; Sara's date is **confirmed May 24, 2004** (2026-10-06). Retracted below: Oumkeltoum's "Mars debilitated + Jupiter exalted + Neecha Bhanga" (Mars Gemini 0°42', Jupiter Libra 12°59') **and her Gemini/Ardra Moon claims — the Aug 8 Moon is Leo 5°49' Magha**, Sara's "Aquarius/Leo reversed axis" (her Rahu = Aries 16°15'), Kheireddine's "Libra/Aries axis" (his = Sagittarius/Gemini), Zohra's "Leo/Aquarius + Rahu Leo 5°" (her Rahu = Sagittarius 25°23'), Ikram/Ghofran "Virgo/Pisces est." (Ikram = Leo/Aquarius, Ghofran = Pisces/Virgo), Father's "Rahu Leo 24°" (Rahu Leo 11°17'), and all "Jupiter exalted/time-lord" dignity claims. Antiscia/fixed-star tables = **TRIAGE**. V-A tables = superseded, pending re-derivation.
 
 ---
 
@@ -21,7 +21,7 @@
 ### Step-Family (Father + Oumkeltoum)
 | Member | Role | Birth | Status |
 |--------|------|-------|--------|
-| Oumkeltoum | Step-mother | **Aug 4, 1994** *(conflict: old file said Aug 8 / ~1975-1980 — flagged, not silently changed)* | Chart computed |
+| Oumkeltoum | Step-mother | **Aug 8, 1994** *(confirmed 2026-11-06 — Aug 4 and "~1975-1980" both retired)* | Chart computed |
 | Sara | **Oumkeltoum's SISTER** (NOT daughter) | May 24, 2004, 06:30 AM *(date confirmed May 24, 2004 — 2026-10-06)* | Chart computed |
 
 ### Family Connections
@@ -145,7 +145,7 @@
 
 ## OUMKELTOUM — Hellenistic Analysis
 
-**Birth:** ~~Unknown (~1975-1980)~~ **Aug 4, 1994** *(engine family.json; old files said "Aug 8" — conflict flagged, not silently changed. Old "~1975-1980" premise for this entire section was wrong.)*
+**Birth:** ~~Unknown (~1975-1980)~~ **Aug 8, 1994** *(engine family.json; confirmed 2026-11-06. Old "~1975-1980" premise for this entire section was wrong.)*
 **Confirmed Placements (engine 2026-10-06):** ASC Libra 0°29' | Sun Cancer 18°04' Ashlesha H10 | Moon Gemini 12°49' Ardra H9 | Mercury Cancer 8°38' H10 | Venus Virgo 2°53' H12 | Mars Taurus 28°01' | Jupiter Libra 12°35' | Saturn Aquarius 17°23' H5 | Rahu Libra 25°54' H1
 **Retracted:** ~~Mars debilitated~~ (Mars Taurus — not debilitated); ~~Jupiter exalted~~ (Jupiter Libra — in fall, opposite of exalted); ~~Neecha Bhanga Raja Yoga~~ (no debilitation to cancel); ~~Cancer ASC / Sun-Jupiter in same sign~~ — all below rest on the wrong premise.
 
@@ -159,8 +159,8 @@
 
 ### Annual Profections
 
-**Age in 2026:** 32 (born Aug 4, 1994 — ~~"If born ~1975 / ~1980"~~ retracted).
-- Profection house: 9th house (Gemini) from Libra ASC — communication, higher learning *(engine ASC; age 32 in 2026 after Aug 4 birthday; old "3rd/8th House Taurus ASC" estimates superseded)*
+**Age in 2026:** 32 (born Aug 8, 1994 — ~~"If born ~1975 / ~1980"~~ retracted).
+- Profection house: 9th house (Gemini) from Libra ASC — communication, higher learning *(engine ASC; age 32 in 2026 after Aug 8 birthday; old "3rd/8th House Taurus ASC" estimates superseded. **2026-11-06:** date moved Aug 4→Aug 8 confirmed — Moon now Leo 5°49' Magha, Mars Gemini 0°42', so any Ardra-Moon/Gemini-Moon or Taurus-Mars claim in this section is void.)*
 - Time Lord: Mercury *(rules Gemini)* — ~~Moon/Mars (Taurus-ASC estimates)~~ retracted
 
 ### Rahu/Ketu Analysis
@@ -195,7 +195,7 @@
 
 ### Sect Analysis
 
-**Day/night chart:** Born Aug 4, 1994 (date; time unknown) — sect determinable once time is confirmed.
+**Day/night chart:** Born Aug 8, 1994 (date; time unknown) — sect determinable once time is confirmed.
 ~~Jupiter exalted in Cancer = STRONG... Mars debilitated in Cancer = WEAK regardless of sect~~ — **retracted (wrong signs and dignities).**
 
 ---
@@ -322,7 +322,7 @@ BIOLOGICAL PARENTS
 | **Sara** | 22 | 11th (Pisces) *(from Taurus ASC)* | ~~Mars~~ **Jupiter** | Community, Goals |
 | **Zohra** | 53 | 6th (Gemini) *(age 53; Capricorn ASC)* | ~~Mars~~ **Mercury** | Service, health |
 | **Father** | 65 | 6th (Libra) *(age 65 in 2026; Gemini ASC; "Mars debilitated" retracted)* | ~~Mars debilitated~~ **Venus** | Service, health |
-| **Oumkeltoum** | 32 | 9th (Gemini) *(born Aug 4, 1994 — "~46-51" retracted)* | ~~Moon-Mars~~ **Mercury** | Learning, communication |
+| **Oumkeltoum** | 32 | 9th (Gemini) *(born Aug 8, 1994 — "~46-51" retracted)* | ~~Moon-Mars~~ **Mercury** | Learning, communication |
 
 <!-- TRIAGE: Kamel row engine-verified (Version B). Other rows re-derived from engine ascendants with standard whole-sign profection (age mod 12); Kheireddine/Zohra/Father still rest on provisional or noon charts — verify before citing. -->
 
@@ -409,7 +409,7 @@ BIOLOGICAL PARENTS
 5. ~~**Disciplined Teaching:** Jupiter in Saturn-term across family~~ — *TRIAGE: terms not engine-verified*
 
 **Challenges:**
-1. ~~**Mars Debilitation:** Kamel + Oumkeltoum — assertiveness issues~~ — **retracted: Kamel's Mars is Aquarius; Oumkeltoum's Mars is Taurus — neither debilitated**
+1. ~~**Mars Debilitation:** Kamel + Oumkeltoum — assertiveness issues~~ — **retracted: Kamel's Mars is Aquarius; Oumkeltoum's Mars is Gemini 0°42' — neither debilitated**
 2. **Saturn-Rahu:** Sara — *TRIAGE: verify against engine (Saturn Gemini 17°28, Rahu Aries 16°15 — no conjunction; retracted as stated)*
 3. **Antares Danger:** Kheireddine — *TRIAGE: not engine-verified*
 4. ~~**Unknown Charts:** Oumkeltoum, Ikram, Ghofran~~ — **resolved 2026-10-06: all three now computed**
@@ -435,7 +435,7 @@ BIOLOGICAL PARENTS
 
 | Member | Needed | Status |
 |--------|--------|--------|
-| Oumkeltoum | Exact birth time + location (date = Aug 4, 1994; Aug 8 conflict) | ⚠️ Date conflict, time missing |
+| Oumkeltoum | Exact birth time + location (date = **Aug 8, 1994 confirmed** 2026-11-06) | ⚠️ Time missing |
 | Ikram | Exact birth time (date = 1998-09-08) | ⚠️ Time missing |
 | Ghofran | Exact birth time (date = 2024-09-27) | ⚠️ Time missing |
 | Father | Month and day of birth (provisional Mar 31, 1961) | ❌ Missing |

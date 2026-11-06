@@ -80,7 +80,7 @@ const FAMILY_MEMBERS = {
   Ghofran:      { birth: { year: 2024, month: 9,  day: 27, hour: 5,    minute: 0 },  location: { latitude: 33.68, longitude: 1.02 }, role: "Daughter (Father + Oumkeltoum)", data_quality: "time_approximate" },
   Zohra:        { birth: { year: 1972, month: 12, day: 1,  hour: 12,   minute: 0 },  location: { latitude: 33.68, longitude: 1.02 }, role: "Mother",                    data_quality: "time_unknown" },
   Father:       { birth: { year: 1961, month: 3,  day: 31, hour: 12,   minute: 0 },  location: { latitude: 33.68, longitude: 1.02 }, role: "Father",                    data_quality: "date_unconfirmed" },
-  Oumkeltoum:   { birth: { year: 1994, month: 8,  day: 4,  hour: 12,   minute: 0 },  location: { latitude: 33.68, longitude: 1.02 }, role: "Step-mother",               data_quality: "time_unknown" },
+  Oumkeltoum:   { birth: { year: 1994, month: 8,  day: 8,  hour: 12,   minute: 0 },  location: { latitude: 33.68, longitude: 1.02 }, role: "Step-mother",               data_quality: "time_unknown" },
   Sara:         { birth: { year: 2004, month: 5,  day: 24, hour: 6,    minute: 30 }, location: { latitude: 33.68, longitude: 1.02 }, role: "Oumkeltoum's sister",       data_quality: "confirmed" },
 };
 

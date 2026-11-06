@@ -1,6 +1,6 @@
 # Family Birth Data — Verification Checklist
 
-> **Last updated:** 2026-08-25
+> **Last updated:** 2026-11-06
 > **Engine:** skyfield + de421.bsp + Lahiri ayanamsa (Version B)
 
 ## What's Already Verified ✅
@@ -39,11 +39,11 @@
 2. Birth certificate available?
 3. Any family recollections?
 
-### Oumkeltoum (Step-mother) — b. 1994-08-04
-- **Date ASSUMED August 4, 1994 (conflicts with guide's Aug 8 — see notes)**
+### Oumkeltoum (Step-mother) — b. 1994-08-08
+- **Date CONFIRMED August 8, 1994 (2026-11-06) — Aug 4 vs Aug 8 conflict RESOLVED; Aug 4 retired**
 - **Time needed:** Any estimate
-- **Current ASC with noon:** Libra 1° (likely inaccurate — right on the cusp)
-- **What's certain:** Sun in Leo, all planetary positions
+- **Current ASC with noon:** Libra 4° (likely inaccurate — ASC changes ~15°/hour)
+- **What's certain:** Sun in Cancer (21°53'), Moon in Leo (5°49' Magha), all planetary positions
 - **Why it matters:** Step-mother dynamics affect family synastry
 
 **Questions to ask:**

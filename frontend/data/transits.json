@@ -1,238 +1,274 @@
 {
-  "date": "2026-10-06",
+  "date": "2026-11-06",
   "current_transits": {
     "Sun": {
-      "tropical": 193.28,
-      "sidereal": 169.05,
-      "sign": "Virgo",
-      "degree": 19.05,
-      "minute": 2,
-      "nakshatra": "Hasta",
-      "nakshatra_lord": "Moon",
-      "pada": 3,
-      "dignity": "enemy",
+      "tropical": 224.41,
+      "sidereal": 200.18,
+      "sign": "Libra",
+      "degree": 20.18,
+      "minute": 10,
+      "nakshatra": "Vishakha",
+      "nakshatra_lord": "Jupiter",
+      "pada": 1,
+      "dignity": "debilitated",
       "d9": {
-        "sign": "Gemini",
-        "degree": 21.42
-      },
-      "d10": {
-        "sign": "Scorpio",
-        "degree": 10.47
-      }
-    },
-    "Moon": {
-      "tropical": 141.86,
-      "sidereal": 117.63,
-      "sign": "Cancer",
-      "degree": 27.63,
-      "minute": 37,
-      "nakshatra": "Ashlesha",
-      "nakshatra_lord": "Mercury",
-      "pada": 4,
-      "dignity": "own_sign",
-      "d9": {
-        "sign": "Pisces",
-        "degree": 8.67
+        "sign": "Aries",
+        "degree": 1.64
       },
       "d10": {
         "sign": "Aries",
-        "degree": 6.3
+        "degree": 21.82
+      }
+    },
+    "Moon": {
+      "tropical": 195.8,
+      "sidereal": 171.56,
+      "sign": "Virgo",
+      "degree": 21.56,
+      "minute": 33,
+      "nakshatra": "Hasta",
+      "nakshatra_lord": "Moon",
+      "pada": 4,
+      "dignity": "enemy",
+      "d9": {
+        "sign": "Cancer",
+        "degree": 14.08
+      },
+      "d10": {
+        "sign": "Sagittarius",
+        "degree": 5.65
       }
     },
     "Mercury": {
-      "tropical": 217.65,
-      "sidereal": 193.42,
+      "tropical": 219.37,
+      "sidereal": 195.14,
       "sign": "Libra",
-      "degree": 13.42,
-      "minute": 25,
+      "degree": 15.14,
+      "minute": 8,
       "nakshatra": "Swati",
       "nakshatra_lord": "Rahu",
       "pada": 3,
       "dignity": "friend",
       "d9": {
         "sign": "Aquarius",
-        "degree": 0.78
-      },
-      "d10": {
-        "sign": "Aquarius",
-        "degree": 14.2
-      }
-    },
-    "Venus": {
-      "tropical": 218.28,
-      "sidereal": 194.05,
-      "sign": "Libra",
-      "degree": 14.05,
-      "minute": 3,
-      "nakshatra": "Swati",
-      "nakshatra_lord": "Rahu",
-      "pada": 3,
-      "dignity": "moolatrikona",
-      "d9": {
-        "sign": "Aquarius",
-        "degree": 6.48
-      },
-      "d10": {
-        "sign": "Aquarius",
-        "degree": 20.54
-      }
-    },
-    "Mars": {
-      "tropical": 124.88,
-      "sidereal": 100.65,
-      "sign": "Cancer",
-      "degree": 10.65,
-      "minute": 38,
-      "nakshatra": "Pushya",
-      "nakshatra_lord": "Saturn",
-      "pada": 3,
-      "dignity": "debilitated",
-      "d9": {
-        "sign": "Libra",
-        "degree": 5.81
-      },
-      "d10": {
-        "sign": "Libra",
-        "degree": 16.46
-      }
-    },
-    "Jupiter": {
-      "tropical": 140.56,
-      "sidereal": 116.33,
-      "sign": "Cancer",
-      "degree": 26.33,
-      "minute": 19,
-      "nakshatra": "Ashlesha",
-      "nakshatra_lord": "Mercury",
-      "pada": 3,
-      "dignity": "exalted",
-      "d9": {
-        "sign": "Aquarius",
-        "degree": 26.93
+        "degree": 16.25
       },
       "d10": {
         "sign": "Pisces",
-        "degree": 23.26
+        "degree": 1.39
       }
     },
-    "Saturn": {
-      "tropical": 11.14,
-      "sidereal": 346.91,
-      "sign": "Pisces",
-      "degree": 16.91,
-      "minute": 54,
-      "nakshatra": "Revati",
-      "nakshatra_lord": "Mercury",
-      "pada": 1,
-      "dignity": "enemy",
+    "Venus": {
+      "tropical": 203.92,
+      "sidereal": 179.68,
+      "sign": "Virgo",
+      "degree": 29.68,
+      "minute": 40,
+      "nakshatra": "Chitra",
+      "nakshatra_lord": "Mars",
+      "pada": 2,
+      "dignity": "debilitated",
       "d9": {
-        "sign": "Sagittarius",
-        "degree": 2.2
+        "sign": "Virgo",
+        "degree": 27.15
+      },
+      "d10": {
+        "sign": "Aquarius",
+        "degree": 26.83
+      }
+    },
+    "Mars": {
+      "tropical": 141.5,
+      "sidereal": 117.27,
+      "sign": "Cancer",
+      "degree": 27.27,
+      "minute": 15,
+      "nakshatra": "Ashlesha",
+      "nakshatra_lord": "Mercury",
+      "pada": 4,
+      "dignity": "debilitated",
+      "d9": {
+        "sign": "Pisces",
+        "degree": 5.39
       },
       "d10": {
         "sign": "Aries",
-        "degree": 19.11
+        "degree": 2.66
+      }
+    },
+    "Jupiter": {
+      "tropical": 144.99,
+      "sidereal": 120.76,
+      "sign": "Leo",
+      "degree": 0.76,
+      "minute": 45,
+      "nakshatra": "Magha",
+      "nakshatra_lord": "Ketu",
+      "pada": 1,
+      "dignity": "friend",
+      "d9": {
+        "sign": "Aries",
+        "degree": 6.81
+      },
+      "d10": {
+        "sign": "Sagittarius",
+        "degree": 7.57
+      }
+    },
+    "Saturn": {
+      "tropical": 8.94,
+      "sidereal": 344.7,
+      "sign": "Pisces",
+      "degree": 14.7,
+      "minute": 42,
+      "nakshatra": "Uttara Bhadra",
+      "nakshatra_lord": "Saturn",
+      "pada": 4,
+      "dignity": "enemy",
+      "d9": {
+        "sign": "Scorpio",
+        "degree": 12.34
+      },
+      "d10": {
+        "sign": "Pisces",
+        "degree": 27.05
       }
     },
     "Uranus": {
-      "tropical": 65.42,
-      "sidereal": 41.19,
+      "tropical": 64.45,
+      "sidereal": 40.22,
       "sign": "Taurus",
-      "degree": 11.19,
-      "minute": 11,
+      "degree": 10.22,
+      "minute": 13,
       "nakshatra": "Rohini",
       "nakshatra_lord": "Moon",
       "pada": 1,
       "dignity": "neutral",
       "d9": {
         "sign": "Aries",
-        "degree": 10.7
+        "degree": 2
       },
       "d10": {
         "sign": "Sagittarius",
-        "degree": 21.89
+        "degree": 12.23
       }
     },
     "Neptune": {
-      "tropical": 2.71,
-      "sidereal": 338.48,
+      "tropical": 1.97,
+      "sidereal": 337.73,
       "sign": "Pisces",
-      "degree": 8.48,
-      "minute": 28,
+      "degree": 7.73,
+      "minute": 44,
       "nakshatra": "Uttara Bhadra",
       "nakshatra_lord": "Saturn",
       "pada": 2,
       "dignity": "neutral",
       "d9": {
         "sign": "Virgo",
-        "degree": 16.29
+        "degree": 9.6
       },
       "d10": {
         "sign": "Capricorn",
-        "degree": 24.77
+        "degree": 17.34
       }
     },
     "Rahu": {
-      "tropical": 327.42,
-      "sidereal": 303.19,
+      "tropical": 325.76,
+      "sidereal": 301.53,
       "sign": "Aquarius",
-      "degree": 3.19,
-      "minute": 11,
+      "degree": 1.53,
+      "minute": 31,
       "nakshatra": "Dhanishta",
       "nakshatra_lord": "Mars",
       "pada": 3,
       "dignity": "neutral",
       "d9": {
         "sign": "Libra",
-        "degree": 28.7
+        "degree": 13.77
       },
       "d10": {
-        "sign": "Cancer",
-        "degree": 1.89
+        "sign": "Gemini",
+        "degree": 15.3
       }
     },
     "Ketu": {
-      "tropical": 147.42,
-      "sidereal": 123.19,
+      "tropical": 145.76,
+      "sidereal": 121.53,
       "sign": "Leo",
-      "degree": 3.19,
-      "minute": 11,
+      "degree": 1.53,
+      "minute": 31,
       "nakshatra": "Magha",
       "nakshatra_lord": "Ketu",
       "pada": 1,
       "dignity": "neutral",
       "d9": {
         "sign": "Aries",
-        "degree": 28.7
+        "degree": 13.77
       },
       "d10": {
-        "sign": "Capricorn",
-        "degree": 1.89
+        "sign": "Sagittarius",
+        "degree": 15.3
       }
     }
   },
   "member_analyses": {
     "Kamel": {
       "member": "Kamel",
-      "transit_count": 8,
-      "significant_count": 5,
+      "transit_count": 13,
+      "significant_count": 9,
       "significant_transits": [
         {
-          "transit_planet": "Sun",
+          "transit_planet": "Moon",
           "transit_sign": "Virgo",
           "natal_planet": "Jupiter",
           "natal_sign": "Sagittarius",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 0.2
+          "degrees_orb": 2.7
         },
         {
-          "transit_planet": "Mars",
-          "transit_sign": "Cancer",
-          "natal_planet": "Venus",
-          "natal_sign": "Aries",
-          "aspect": "square",
-          "intensity": "moderate",
+          "transit_planet": "Moon",
+          "transit_sign": "Virgo",
+          "natal_planet": "Rahu",
+          "natal_sign": "Virgo",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 3.6
+        },
+        {
+          "transit_planet": "Moon",
+          "transit_sign": "Virgo",
+          "natal_planet": "Ketu",
+          "natal_sign": "Pisces",
+          "aspect": "opposition",
+          "intensity": "strong",
+          "degrees_orb": 3.6
+        },
+        {
+          "transit_planet": "Venus",
+          "transit_sign": "Virgo",
+          "natal_planet": "Rahu",
+          "natal_sign": "Virgo",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 4.5
+        },
+        {
+          "transit_planet": "Venus",
+          "transit_sign": "Virgo",
+          "natal_planet": "Ketu",
+          "natal_sign": "Pisces",
+          "aspect": "opposition",
+          "intensity": "strong",
+          "degrees_orb": 4.5
+        },
+        {
+          "transit_planet": "Jupiter",
+          "transit_sign": "Leo",
+          "natal_planet": "Mercury",
+          "natal_sign": "Aquarius",
+          "aspect": "opposition",
+          "intensity": "strong",
           "degrees_orb": 3.9
         },
         {
@@ -242,7 +278,7 @@
           "natal_sign": "Sagittarius",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 1.9
+          "degrees_orb": 4.1
         },
         {
           "transit_planet": "Rahu",
@@ -251,7 +287,7 @@
           "natal_sign": "Aquarius",
           "aspect": "conjunction",
           "intensity": "strong",
-          "degrees_orb": 1.5
+          "degrees_orb": 3.1
         },
         {
           "transit_planet": "Ketu",
@@ -260,23 +296,51 @@
           "natal_sign": "Aquarius",
           "aspect": "opposition",
           "intensity": "strong",
-          "degrees_orb": 1.5
+          "degrees_orb": 3.1
         }
       ],
       "predictions": [
         {
-          "planet": "Sun",
+          "planet": "Moon",
           "aspect": "square",
           "natal_planet": "Jupiter",
-          "theme": "Sun square — ego friction",
-          "advice": "Lower the temperature; pick your battles"
+          "theme": "Moon square — emotional friction",
+          "advice": "Name the feeling; don't react mid-storm"
         },
         {
-          "planet": "Mars",
-          "aspect": "square",
-          "natal_planet": "Venus",
-          "theme": "Mars square — frustration, need for patience",
-          "advice": "Channel energy carefully, avoid impulsive action"
+          "planet": "Moon",
+          "aspect": "conjunction",
+          "natal_planet": "Rahu",
+          "theme": "Monthly lunar return — emotional refresh",
+          "advice": "Check in with emotions, set monthly intentions"
+        },
+        {
+          "planet": "Moon",
+          "aspect": "opposition",
+          "natal_planet": "Ketu",
+          "theme": "Moon opposition — push-pull of needs",
+          "advice": "Balance self-care with others' demands"
+        },
+        {
+          "planet": "Venus",
+          "aspect": "conjunction",
+          "natal_planet": "Rahu",
+          "theme": "Venus transit — love and values activate",
+          "advice": "Invest in beauty, bonds, and worth"
+        },
+        {
+          "planet": "Venus",
+          "aspect": "opposition",
+          "natal_planet": "Ketu",
+          "theme": "Venus opposition — relational mirror",
+          "advice": "Meet halfway; review give/take"
+        },
+        {
+          "planet": "Jupiter",
+          "aspect": "opposition",
+          "natal_planet": "Mercury",
+          "theme": "Jupiter opposition — awareness of excess",
+          "advice": "Balance expansion with responsibility"
         },
         {
           "planet": "Saturn",
@@ -303,26 +367,44 @@
     },
     "Kheireddine": {
       "member": "Kheireddine",
-      "transit_count": 15,
-      "significant_count": 8,
+      "transit_count": 19,
+      "significant_count": 10,
       "significant_transits": [
         {
           "transit_planet": "Sun",
+          "transit_sign": "Libra",
+          "natal_planet": "Venus",
+          "natal_sign": "Libra",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 2.3
+        },
+        {
+          "transit_planet": "Sun",
+          "transit_sign": "Libra",
+          "natal_planet": "Saturn",
+          "natal_sign": "Capricorn",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 2
+        },
+        {
+          "transit_planet": "Moon",
           "transit_sign": "Virgo",
           "natal_planet": "Sun",
           "natal_sign": "Virgo",
           "aspect": "conjunction",
           "intensity": "strong",
-          "degrees_orb": 1.1
+          "degrees_orb": 3.6
         },
         {
-          "transit_planet": "Sun",
+          "transit_planet": "Moon",
           "transit_sign": "Virgo",
           "natal_planet": "Mars",
           "natal_sign": "Gemini",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 0.9
+          "degrees_orb": 3.4
         },
         {
           "transit_planet": "Mercury",
@@ -331,7 +413,7 @@
           "natal_sign": "Libra",
           "aspect": "conjunction",
           "intensity": "strong",
-          "degrees_orb": 4.5
+          "degrees_orb": 2.8
         },
         {
           "transit_planet": "Mercury",
@@ -340,25 +422,25 @@
           "natal_sign": "Capricorn",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 4.8
+          "degrees_orb": 3
         },
         {
           "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Venus",
-          "natal_sign": "Libra",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 3.9
-        },
-        {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Saturn",
+          "transit_sign": "Virgo",
+          "natal_planet": "Moon",
           "natal_sign": "Capricorn",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 4.1
+          "degrees_orb": 0.6
+        },
+        {
+          "transit_planet": "Venus",
+          "transit_sign": "Virgo",
+          "natal_planet": "Mercury",
+          "natal_sign": "Libra",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 2.4
         },
         {
           "transit_planet": "Saturn",
@@ -367,7 +449,7 @@
           "natal_sign": "Virgo",
           "aspect": "opposition",
           "intensity": "strong",
-          "degrees_orb": 1
+          "degrees_orb": 3.3
         },
         {
           "transit_planet": "Saturn",
@@ -376,23 +458,37 @@
           "natal_sign": "Gemini",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 1.2
+          "degrees_orb": 3.4
         }
       ],
       "predictions": [
         {
           "planet": "Sun",
           "aspect": "conjunction",
-          "natal_planet": "Sun",
+          "natal_planet": "Venus",
           "theme": "Solar return — personal new year, identity focus",
           "advice": "Focus on self-expression, vitality"
         },
         {
           "planet": "Sun",
           "aspect": "square",
-          "natal_planet": "Mars",
+          "natal_planet": "Saturn",
           "theme": "Sun square — ego friction",
           "advice": "Lower the temperature; pick your battles"
+        },
+        {
+          "planet": "Moon",
+          "aspect": "conjunction",
+          "natal_planet": "Sun",
+          "theme": "Monthly lunar return — emotional refresh",
+          "advice": "Check in with emotions, set monthly intentions"
+        },
+        {
+          "planet": "Moon",
+          "aspect": "square",
+          "natal_planet": "Mars",
+          "theme": "Moon square — emotional friction",
+          "advice": "Name the feeling; don't react mid-storm"
         },
         {
           "planet": "Mercury",
@@ -410,17 +506,17 @@
         },
         {
           "planet": "Venus",
-          "aspect": "conjunction",
-          "natal_planet": "Venus",
-          "theme": "Venus transit — love and values activate",
-          "advice": "Invest in beauty, bonds, and worth"
+          "aspect": "square",
+          "natal_planet": "Moon",
+          "theme": "Venus square — values tension",
+          "advice": "Clarify wants vs shoulds"
         },
         {
           "planet": "Venus",
-          "aspect": "square",
-          "natal_planet": "Saturn",
-          "theme": "Venus square — values tension",
-          "advice": "Clarify wants vs shoulds"
+          "aspect": "conjunction",
+          "natal_planet": "Mercury",
+          "theme": "Venus transit — love and values activate",
+          "advice": "Invest in beauty, bonds, and worth"
         },
         {
           "planet": "Saturn",
@@ -440,17 +536,26 @@
     },
     "Ikram": {
       "member": "Ikram",
-      "transit_count": 16,
-      "significant_count": 15,
+      "transit_count": 7,
+      "significant_count": 6,
       "significant_transits": [
         {
           "transit_planet": "Sun",
+          "transit_sign": "Libra",
+          "natal_planet": "Mars",
+          "natal_sign": "Cancer",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 2.2
+        },
+        {
+          "transit_planet": "Moon",
           "transit_sign": "Virgo",
           "natal_planet": "Moon",
           "natal_sign": "Pisces",
           "aspect": "opposition",
           "intensity": "strong",
-          "degrees_orb": 2.3
+          "degrees_orb": 4.8
         },
         {
           "transit_planet": "Mercury",
@@ -459,43 +564,7 @@
           "natal_sign": "Cancer",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 4.6
-        },
-        {
-          "transit_planet": "Mercury",
-          "transit_sign": "Libra",
-          "natal_planet": "Saturn",
-          "natal_sign": "Aries",
-          "aspect": "opposition",
-          "intensity": "strong",
-          "degrees_orb": 4.1
-        },
-        {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Mars",
-          "natal_sign": "Cancer",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 3.9
-        },
-        {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Saturn",
-          "natal_sign": "Aries",
-          "aspect": "opposition",
-          "intensity": "strong",
-          "degrees_orb": 4.7
-        },
-        {
-          "transit_planet": "Mars",
-          "transit_sign": "Cancer",
-          "natal_planet": "Saturn",
-          "natal_sign": "Aries",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 1.3
+          "degrees_orb": 2.8
         },
         {
           "transit_planet": "Saturn",
@@ -504,7 +573,7 @@
           "natal_sign": "Pisces",
           "aspect": "conjunction",
           "intensity": "strong",
-          "degrees_orb": 0.1
+          "degrees_orb": 2.1
         },
         {
           "transit_planet": "Rahu",
@@ -513,34 +582,7 @@
           "natal_sign": "Leo",
           "aspect": "opposition",
           "intensity": "strong",
-          "degrees_orb": 3.3
-        },
-        {
-          "transit_planet": "Rahu",
-          "transit_sign": "Aquarius",
-          "natal_planet": "Venus",
-          "natal_sign": "Leo",
-          "aspect": "opposition",
-          "intensity": "strong",
-          "degrees_orb": 4.8
-        },
-        {
-          "transit_planet": "Rahu",
-          "transit_sign": "Aquarius",
-          "natal_planet": "Rahu",
-          "natal_sign": "Leo",
-          "aspect": "opposition",
-          "intensity": "strong",
-          "degrees_orb": 3.4
-        },
-        {
-          "transit_planet": "Rahu",
-          "transit_sign": "Aquarius",
-          "natal_planet": "Ketu",
-          "natal_sign": "Aquarius",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 3.4
+          "degrees_orb": 5
         },
         {
           "transit_planet": "Ketu",
@@ -549,43 +591,23 @@
           "natal_sign": "Leo",
           "aspect": "conjunction",
           "intensity": "strong",
-          "degrees_orb": 3.3
-        },
-        {
-          "transit_planet": "Ketu",
-          "transit_sign": "Leo",
-          "natal_planet": "Venus",
-          "natal_sign": "Leo",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 4.8
-        },
-        {
-          "transit_planet": "Ketu",
-          "transit_sign": "Leo",
-          "natal_planet": "Rahu",
-          "natal_sign": "Leo",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 3.4
-        },
-        {
-          "transit_planet": "Ketu",
-          "transit_sign": "Leo",
-          "natal_planet": "Ketu",
-          "natal_sign": "Aquarius",
-          "aspect": "opposition",
-          "intensity": "strong",
-          "degrees_orb": 3.4
+          "degrees_orb": 5
         }
       ],
       "predictions": [
         {
           "planet": "Sun",
+          "aspect": "square",
+          "natal_planet": "Mars",
+          "theme": "Sun square — ego friction",
+          "advice": "Lower the temperature; pick your battles"
+        },
+        {
+          "planet": "Moon",
           "aspect": "opposition",
           "natal_planet": "Moon",
-          "theme": "Sun opposition — self vs other spotlight",
-          "advice": "Collaborate; don't dominate"
+          "theme": "Moon opposition — push-pull of needs",
+          "advice": "Balance self-care with others' demands"
         },
         {
           "planet": "Mercury",
@@ -593,34 +615,6 @@
           "natal_planet": "Mars",
           "theme": "Mercury square — mental friction",
           "advice": "Double-check details and messages"
-        },
-        {
-          "planet": "Mercury",
-          "aspect": "opposition",
-          "natal_planet": "Saturn",
-          "theme": "Mercury opposition — dialogue across the axis",
-          "advice": "Listen as much as you speak"
-        },
-        {
-          "planet": "Venus",
-          "aspect": "square",
-          "natal_planet": "Mars",
-          "theme": "Venus square — values tension",
-          "advice": "Clarify wants vs shoulds"
-        },
-        {
-          "planet": "Venus",
-          "aspect": "opposition",
-          "natal_planet": "Saturn",
-          "theme": "Venus opposition — relational mirror",
-          "advice": "Meet halfway; review give/take"
-        },
-        {
-          "planet": "Mars",
-          "aspect": "square",
-          "natal_planet": "Saturn",
-          "theme": "Mars square — frustration, need for patience",
-          "advice": "Channel energy carefully, avoid impulsive action"
         },
         {
           "planet": "Saturn",
@@ -637,78 +631,27 @@
           "advice": "Balance natal gift with transit hunger"
         },
         {
-          "planet": "Rahu",
-          "aspect": "opposition",
-          "natal_planet": "Venus",
-          "theme": "Rahu opposition — foreign pull across the axis",
-          "advice": "Balance natal gift with transit hunger"
-        },
-        {
-          "planet": "Rahu",
-          "aspect": "opposition",
-          "natal_planet": "Rahu",
-          "theme": "Rahu opposition — foreign pull across the axis",
-          "advice": "Balance natal gift with transit hunger"
-        },
-        {
-          "planet": "Rahu",
-          "aspect": "conjunction",
-          "natal_planet": "Ketu",
-          "theme": "Rahu transit — karmic lesson, obsession",
-          "advice": "Face fears, embrace growth, avoid obsession"
-        },
-        {
           "planet": "Ketu",
           "aspect": "conjunction",
           "natal_planet": "Mercury",
           "theme": "Ketu transit — detachment and release",
           "advice": "Let go of what no longer serves"
-        },
-        {
-          "planet": "Ketu",
-          "aspect": "conjunction",
-          "natal_planet": "Venus",
-          "theme": "Ketu transit — detachment and release",
-          "advice": "Let go of what no longer serves"
-        },
-        {
-          "planet": "Ketu",
-          "aspect": "conjunction",
-          "natal_planet": "Rahu",
-          "theme": "Ketu transit — detachment and release",
-          "advice": "Let go of what no longer serves"
-        },
-        {
-          "planet": "Ketu",
-          "aspect": "opposition",
-          "natal_planet": "Ketu",
-          "theme": "Ketu opposition — release across the axis",
-          "advice": "Simplify; trust the emptying"
         }
       ]
     },
     "Ghofran": {
       "member": "Ghofran",
       "transit_count": 11,
-      "significant_count": 9,
+      "significant_count": 6,
       "significant_transits": [
         {
-          "transit_planet": "Sun",
+          "transit_planet": "Moon",
           "transit_sign": "Virgo",
           "natal_planet": "Mars",
           "natal_sign": "Gemini",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 0.4
-        },
-        {
-          "transit_planet": "Mercury",
-          "transit_sign": "Libra",
-          "natal_planet": "Moon",
-          "natal_sign": "Cancer",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 4.9
+          "degrees_orb": 3
         },
         {
           "transit_planet": "Mercury",
@@ -717,34 +660,16 @@
           "natal_sign": "Libra",
           "aspect": "conjunction",
           "intensity": "strong",
-          "degrees_orb": 2.7
+          "degrees_orb": 4.4
         },
         {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Venus",
-          "natal_sign": "Libra",
-          "aspect": "conjunction",
+          "transit_planet": "Saturn",
+          "transit_sign": "Pisces",
+          "natal_planet": "Sun",
+          "natal_sign": "Virgo",
+          "aspect": "opposition",
           "intensity": "strong",
-          "degrees_orb": 3.3
-        },
-        {
-          "transit_planet": "Mars",
-          "transit_sign": "Cancer",
-          "natal_planet": "Moon",
-          "natal_sign": "Cancer",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 2.1
-        },
-        {
-          "transit_planet": "Mars",
-          "transit_sign": "Cancer",
-          "natal_planet": "Venus",
-          "natal_sign": "Libra",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 0.1
+          "degrees_orb": 4.4
         },
         {
           "transit_planet": "Saturn",
@@ -753,7 +678,7 @@
           "natal_sign": "Gemini",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 1.7
+          "degrees_orb": 3.9
         },
         {
           "transit_planet": "Saturn",
@@ -762,7 +687,7 @@
           "natal_sign": "Pisces",
           "aspect": "conjunction",
           "intensity": "strong",
-          "degrees_orb": 4.5
+          "degrees_orb": 2.3
         },
         {
           "transit_planet": "Saturn",
@@ -771,23 +696,16 @@
           "natal_sign": "Virgo",
           "aspect": "opposition",
           "intensity": "strong",
-          "degrees_orb": 4.5
+          "degrees_orb": 2.3
         }
       ],
       "predictions": [
         {
-          "planet": "Sun",
+          "planet": "Moon",
           "aspect": "square",
           "natal_planet": "Mars",
-          "theme": "Sun square — ego friction",
-          "advice": "Lower the temperature; pick your battles"
-        },
-        {
-          "planet": "Mercury",
-          "aspect": "square",
-          "natal_planet": "Moon",
-          "theme": "Mercury square — mental friction",
-          "advice": "Double-check details and messages"
+          "theme": "Moon square — emotional friction",
+          "advice": "Name the feeling; don't react mid-storm"
         },
         {
           "planet": "Mercury",
@@ -797,25 +715,11 @@
           "advice": "Write, negotiate, document; watch overthinking"
         },
         {
-          "planet": "Venus",
-          "aspect": "conjunction",
-          "natal_planet": "Venus",
-          "theme": "Venus transit — love and values activate",
-          "advice": "Invest in beauty, bonds, and worth"
-        },
-        {
-          "planet": "Mars",
-          "aspect": "conjunction",
-          "natal_planet": "Moon",
-          "theme": "Mars transit — energy surge, action needed",
-          "advice": "Direct energy positively, avoid conflict"
-        },
-        {
-          "planet": "Mars",
-          "aspect": "square",
-          "natal_planet": "Venus",
-          "theme": "Mars square — frustration, need for patience",
-          "advice": "Channel energy carefully, avoid impulsive action"
+          "planet": "Saturn",
+          "aspect": "opposition",
+          "natal_planet": "Sun",
+          "theme": "Saturn opposition — testing of relationships and partnerships",
+          "advice": "Review partnerships, accept limits, build maturity"
         },
         {
           "planet": "Saturn",
@@ -842,62 +746,98 @@
     },
     "Zohra": {
       "member": "Zohra",
-      "transit_count": 10,
-      "significant_count": 9,
+      "transit_count": 16,
+      "significant_count": 13,
       "significant_transits": [
         {
           "transit_planet": "Sun",
+          "transit_sign": "Libra",
+          "natal_planet": "Mars",
+          "natal_sign": "Libra",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 3.3
+        },
+        {
+          "transit_planet": "Moon",
           "transit_sign": "Virgo",
           "natal_planet": "Jupiter",
           "natal_sign": "Sagittarius",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 1.6
+          "degrees_orb": 4.1
         },
         {
-          "transit_planet": "Mercury",
-          "transit_sign": "Libra",
-          "natal_planet": "Venus",
-          "natal_sign": "Libra",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 1.6
-        },
-        {
-          "transit_planet": "Mercury",
-          "transit_sign": "Libra",
-          "natal_planet": "Mars",
-          "natal_sign": "Libra",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 3.4
-        },
-        {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Venus",
-          "natal_sign": "Libra",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 1
-        },
-        {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Mars",
-          "natal_sign": "Libra",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 2.8
-        },
-        {
-          "transit_planet": "Mars",
-          "transit_sign": "Cancer",
-          "natal_planet": "Venus",
-          "natal_sign": "Libra",
+          "transit_planet": "Moon",
+          "transit_sign": "Virgo",
+          "natal_planet": "Rahu",
+          "natal_sign": "Sagittarius",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 4.4
+          "degrees_orb": 3.8
+        },
+        {
+          "transit_planet": "Moon",
+          "transit_sign": "Virgo",
+          "natal_planet": "Ketu",
+          "natal_sign": "Gemini",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 3.8
+        },
+        {
+          "transit_planet": "Mercury",
+          "transit_sign": "Libra",
+          "natal_planet": "Venus",
+          "natal_sign": "Libra",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 0.1
+        },
+        {
+          "transit_planet": "Mercury",
+          "transit_sign": "Libra",
+          "natal_planet": "Mars",
+          "natal_sign": "Libra",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 1.7
+        },
+        {
+          "transit_planet": "Venus",
+          "transit_sign": "Virgo",
+          "natal_planet": "Moon",
+          "natal_sign": "Virgo",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 1.5
+        },
+        {
+          "transit_planet": "Venus",
+          "transit_sign": "Virgo",
+          "natal_planet": "Rahu",
+          "natal_sign": "Sagittarius",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 4.3
+        },
+        {
+          "transit_planet": "Venus",
+          "transit_sign": "Virgo",
+          "natal_planet": "Ketu",
+          "natal_sign": "Gemini",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 4.3
+        },
+        {
+          "transit_planet": "Jupiter",
+          "transit_sign": "Leo",
+          "natal_planet": "Mercury",
+          "natal_sign": "Scorpio",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 3.6
         },
         {
           "transit_planet": "Saturn",
@@ -906,7 +846,7 @@
           "natal_sign": "Sagittarius",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 0.5
+          "degrees_orb": 2.8
         },
         {
           "transit_planet": "Rahu",
@@ -915,7 +855,7 @@
           "natal_sign": "Scorpio",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 1.2
+          "degrees_orb": 2.9
         },
         {
           "transit_planet": "Ketu",
@@ -924,51 +864,79 @@
           "natal_sign": "Scorpio",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 1.2
+          "degrees_orb": 2.9
         }
       ],
       "predictions": [
         {
           "planet": "Sun",
+          "aspect": "conjunction",
+          "natal_planet": "Mars",
+          "theme": "Solar return — personal new year, identity focus",
+          "advice": "Focus on self-expression, vitality"
+        },
+        {
+          "planet": "Moon",
           "aspect": "square",
           "natal_planet": "Jupiter",
-          "theme": "Sun square — ego friction",
-          "advice": "Lower the temperature; pick your battles"
+          "theme": "Moon square — emotional friction",
+          "advice": "Name the feeling; don't react mid-storm"
         },
         {
-          "planet": "Mercury",
-          "aspect": "conjunction",
-          "natal_planet": "Venus",
-          "theme": "Mercury transit — mind on fire",
-          "advice": "Write, negotiate, document; watch overthinking"
-        },
-        {
-          "planet": "Mercury",
-          "aspect": "conjunction",
-          "natal_planet": "Mars",
-          "theme": "Mercury transit — mind on fire",
-          "advice": "Write, negotiate, document; watch overthinking"
-        },
-        {
-          "planet": "Venus",
-          "aspect": "conjunction",
-          "natal_planet": "Venus",
-          "theme": "Venus transit — love and values activate",
-          "advice": "Invest in beauty, bonds, and worth"
-        },
-        {
-          "planet": "Venus",
-          "aspect": "conjunction",
-          "natal_planet": "Mars",
-          "theme": "Venus transit — love and values activate",
-          "advice": "Invest in beauty, bonds, and worth"
-        },
-        {
-          "planet": "Mars",
+          "planet": "Moon",
           "aspect": "square",
+          "natal_planet": "Rahu",
+          "theme": "Moon square — emotional friction",
+          "advice": "Name the feeling; don't react mid-storm"
+        },
+        {
+          "planet": "Moon",
+          "aspect": "square",
+          "natal_planet": "Ketu",
+          "theme": "Moon square — emotional friction",
+          "advice": "Name the feeling; don't react mid-storm"
+        },
+        {
+          "planet": "Mercury",
+          "aspect": "conjunction",
           "natal_planet": "Venus",
-          "theme": "Mars square — frustration, need for patience",
-          "advice": "Channel energy carefully, avoid impulsive action"
+          "theme": "Mercury transit — mind on fire",
+          "advice": "Write, negotiate, document; watch overthinking"
+        },
+        {
+          "planet": "Mercury",
+          "aspect": "conjunction",
+          "natal_planet": "Mars",
+          "theme": "Mercury transit — mind on fire",
+          "advice": "Write, negotiate, document; watch overthinking"
+        },
+        {
+          "planet": "Venus",
+          "aspect": "conjunction",
+          "natal_planet": "Moon",
+          "theme": "Venus transit — love and values activate",
+          "advice": "Invest in beauty, bonds, and worth"
+        },
+        {
+          "planet": "Venus",
+          "aspect": "square",
+          "natal_planet": "Rahu",
+          "theme": "Venus square — values tension",
+          "advice": "Clarify wants vs shoulds"
+        },
+        {
+          "planet": "Venus",
+          "aspect": "square",
+          "natal_planet": "Ketu",
+          "theme": "Venus square — values tension",
+          "advice": "Clarify wants vs shoulds"
+        },
+        {
+          "planet": "Jupiter",
+          "aspect": "square",
+          "natal_planet": "Mercury",
+          "theme": "Jupiter square — growth through friction",
+          "advice": "Avoid overcommitment; choose one path"
         },
         {
           "planet": "Saturn",
@@ -996,52 +964,34 @@
     "Father": {
       "member": "Father",
       "transit_count": 10,
-      "significant_count": 7,
+      "significant_count": 4,
       "significant_transits": [
         {
-          "transit_planet": "Sun",
+          "transit_planet": "Moon",
           "transit_sign": "Virgo",
           "natal_planet": "Sun",
           "natal_sign": "Pisces",
           "aspect": "opposition",
           "intensity": "strong",
-          "degrees_orb": 1.9
+          "degrees_orb": 4.4
         },
         {
-          "transit_planet": "Sun",
+          "transit_planet": "Moon",
           "transit_sign": "Virgo",
           "natal_planet": "Mars",
           "natal_sign": "Gemini",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 0.8
-        },
-        {
-          "transit_planet": "Mercury",
-          "transit_sign": "Libra",
-          "natal_planet": "Jupiter",
-          "natal_sign": "Capricorn",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 4.1
+          "degrees_orb": 1.7
         },
         {
           "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Jupiter",
-          "natal_sign": "Capricorn",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 4.7
-        },
-        {
-          "transit_planet": "Mars",
-          "transit_sign": "Cancer",
-          "natal_planet": "Jupiter",
-          "natal_sign": "Capricorn",
+          "transit_sign": "Virgo",
+          "natal_planet": "Venus",
+          "natal_sign": "Aries",
           "aspect": "opposition",
           "intensity": "strong",
-          "degrees_orb": 1.3
+          "degrees_orb": 3.8
         },
         {
           "transit_planet": "Saturn",
@@ -1050,53 +1000,30 @@
           "natal_sign": "Pisces",
           "aspect": "conjunction",
           "intensity": "strong",
-          "degrees_orb": 0.3
-        },
-        {
-          "transit_planet": "Saturn",
-          "transit_sign": "Pisces",
-          "natal_planet": "Mars",
-          "natal_sign": "Gemini",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 3
+          "degrees_orb": 2.5
         }
       ],
       "predictions": [
         {
-          "planet": "Sun",
+          "planet": "Moon",
           "aspect": "opposition",
           "natal_planet": "Sun",
-          "theme": "Sun opposition — self vs other spotlight",
-          "advice": "Collaborate; don't dominate"
+          "theme": "Moon opposition — push-pull of needs",
+          "advice": "Balance self-care with others' demands"
         },
         {
-          "planet": "Sun",
+          "planet": "Moon",
           "aspect": "square",
           "natal_planet": "Mars",
-          "theme": "Sun square — ego friction",
-          "advice": "Lower the temperature; pick your battles"
-        },
-        {
-          "planet": "Mercury",
-          "aspect": "square",
-          "natal_planet": "Jupiter",
-          "theme": "Mercury square — mental friction",
-          "advice": "Double-check details and messages"
+          "theme": "Moon square — emotional friction",
+          "advice": "Name the feeling; don't react mid-storm"
         },
         {
           "planet": "Venus",
-          "aspect": "square",
-          "natal_planet": "Jupiter",
-          "theme": "Venus square — values tension",
-          "advice": "Clarify wants vs shoulds"
-        },
-        {
-          "planet": "Mars",
           "aspect": "opposition",
-          "natal_planet": "Jupiter",
-          "theme": "Mars opposition — competitive tension",
-          "advice": "Negotiate; don't force"
+          "natal_planet": "Venus",
+          "theme": "Venus opposition — relational mirror",
+          "advice": "Meet halfway; review give/take"
         },
         {
           "planet": "Saturn",
@@ -1104,35 +1031,37 @@
           "natal_planet": "Sun",
           "theme": "Saturn Return or Saturn transit — major life restructuring",
           "advice": "Accept responsibility, build structures, be patient"
-        },
-        {
-          "planet": "Saturn",
-          "aspect": "square",
-          "natal_planet": "Mars",
-          "theme": "Saturn square — obstacles and growth through challenge",
-          "advice": "Work through obstacles, build discipline, avoid shortcuts"
         }
       ]
     },
     "Oumkeltoum": {
       "member": "Oumkeltoum",
-      "transit_count": 17,
-      "significant_count": 12,
+      "transit_count": 13,
+      "significant_count": 8,
       "significant_transits": [
         {
-          "transit_planet": "Moon",
-          "transit_sign": "Cancer",
-          "natal_planet": "Rahu",
-          "natal_sign": "Libra",
+          "transit_planet": "Sun",
+          "transit_sign": "Libra",
+          "natal_planet": "Sun",
+          "natal_sign": "Cancer",
           "aspect": "square",
           "intensity": "moderate",
           "degrees_orb": 1.7
         },
         {
-          "transit_planet": "Moon",
-          "transit_sign": "Cancer",
-          "natal_planet": "Ketu",
-          "natal_sign": "Aries",
+          "transit_planet": "Sun",
+          "transit_sign": "Libra",
+          "natal_planet": "Mercury",
+          "natal_sign": "Cancer",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 3.3
+        },
+        {
+          "transit_planet": "Mercury",
+          "transit_sign": "Libra",
+          "natal_planet": "Mercury",
+          "natal_sign": "Cancer",
           "aspect": "square",
           "intensity": "moderate",
           "degrees_orb": 1.7
@@ -1140,333 +1069,276 @@
         {
           "transit_planet": "Mercury",
           "transit_sign": "Libra",
+          "natal_planet": "Jupiter",
+          "natal_sign": "Libra",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 2.2
+        },
+        {
+          "transit_planet": "Mars",
+          "transit_sign": "Cancer",
+          "natal_planet": "Rahu",
+          "natal_sign": "Libra",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 1.6
+        },
+        {
+          "transit_planet": "Mars",
+          "transit_sign": "Cancer",
+          "natal_planet": "Ketu",
+          "natal_sign": "Aries",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 1.6
+        },
+        {
+          "transit_planet": "Rahu",
+          "transit_sign": "Aquarius",
+          "natal_planet": "Moon",
+          "natal_sign": "Leo",
+          "aspect": "opposition",
+          "intensity": "strong",
+          "degrees_orb": 4.3
+        },
+        {
+          "transit_planet": "Ketu",
+          "transit_sign": "Leo",
+          "natal_planet": "Moon",
+          "natal_sign": "Leo",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 4.3
+        }
+      ],
+      "predictions": [
+        {
+          "planet": "Sun",
+          "aspect": "square",
           "natal_planet": "Sun",
+          "theme": "Sun square — ego friction",
+          "advice": "Lower the temperature; pick your battles"
+        },
+        {
+          "planet": "Sun",
+          "aspect": "square",
+          "natal_planet": "Mercury",
+          "theme": "Sun square — ego friction",
+          "advice": "Lower the temperature; pick your battles"
+        },
+        {
+          "planet": "Mercury",
+          "aspect": "square",
+          "natal_planet": "Mercury",
+          "theme": "Mercury square — mental friction",
+          "advice": "Double-check details and messages"
+        },
+        {
+          "planet": "Mercury",
+          "aspect": "conjunction",
+          "natal_planet": "Jupiter",
+          "theme": "Mercury transit — mind on fire",
+          "advice": "Write, negotiate, document; watch overthinking"
+        },
+        {
+          "planet": "Mars",
+          "aspect": "square",
+          "natal_planet": "Rahu",
+          "theme": "Mars square — frustration, need for patience",
+          "advice": "Channel energy carefully, avoid impulsive action"
+        },
+        {
+          "planet": "Mars",
+          "aspect": "square",
+          "natal_planet": "Ketu",
+          "theme": "Mars square — frustration, need for patience",
+          "advice": "Channel energy carefully, avoid impulsive action"
+        },
+        {
+          "planet": "Rahu",
+          "aspect": "opposition",
+          "natal_planet": "Moon",
+          "theme": "Rahu opposition — foreign pull across the axis",
+          "advice": "Balance natal gift with transit hunger"
+        },
+        {
+          "planet": "Ketu",
+          "aspect": "conjunction",
+          "natal_planet": "Moon",
+          "theme": "Ketu transit — detachment and release",
+          "advice": "Let go of what no longer serves"
+        }
+      ]
+    },
+    "Sara": {
+      "member": "Sara",
+      "transit_count": 17,
+      "significant_count": 11,
+      "significant_transits": [
+        {
+          "transit_planet": "Sun",
+          "transit_sign": "Libra",
+          "natal_planet": "Mercury",
+          "natal_sign": "Aries",
+          "aspect": "opposition",
+          "intensity": "strong",
+          "degrees_orb": 4.4
+        },
+        {
+          "transit_planet": "Sun",
+          "transit_sign": "Libra",
+          "natal_planet": "Rahu",
+          "natal_sign": "Aries",
+          "aspect": "opposition",
+          "intensity": "strong",
+          "degrees_orb": 4
+        },
+        {
+          "transit_planet": "Sun",
+          "transit_sign": "Libra",
+          "natal_planet": "Ketu",
+          "natal_sign": "Libra",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 4
+        },
+        {
+          "transit_planet": "Moon",
+          "transit_sign": "Virgo",
+          "natal_planet": "Mars",
+          "natal_sign": "Gemini",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 4.8
+        },
+        {
+          "transit_planet": "Moon",
+          "transit_sign": "Virgo",
+          "natal_planet": "Saturn",
+          "natal_sign": "Gemini",
+          "aspect": "square",
+          "intensity": "moderate",
+          "degrees_orb": 4.3
+        },
+        {
+          "transit_planet": "Mercury",
+          "transit_sign": "Libra",
+          "natal_planet": "Mercury",
+          "natal_sign": "Aries",
+          "aspect": "opposition",
+          "intensity": "strong",
+          "degrees_orb": 0.7
+        },
+        {
+          "transit_planet": "Mercury",
+          "transit_sign": "Libra",
+          "natal_planet": "Rahu",
+          "natal_sign": "Aries",
+          "aspect": "opposition",
+          "intensity": "strong",
+          "degrees_orb": 1
+        },
+        {
+          "transit_planet": "Mercury",
+          "transit_sign": "Libra",
+          "natal_planet": "Ketu",
+          "natal_sign": "Libra",
+          "aspect": "conjunction",
+          "intensity": "strong",
+          "degrees_orb": 1
+        },
+        {
+          "transit_planet": "Venus",
+          "transit_sign": "Virgo",
+          "natal_planet": "Moon",
           "natal_sign": "Cancer",
           "aspect": "square",
           "intensity": "moderate",
           "degrees_orb": 4.6
         },
         {
-          "transit_planet": "Mercury",
-          "transit_sign": "Libra",
-          "natal_planet": "Mercury",
-          "natal_sign": "Cancer",
+          "transit_planet": "Saturn",
+          "transit_sign": "Pisces",
+          "natal_planet": "Mars",
+          "natal_sign": "Gemini",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 4.8
-        },
-        {
-          "transit_planet": "Mercury",
-          "transit_sign": "Libra",
-          "natal_planet": "Jupiter",
-          "natal_sign": "Libra",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 0.8
-        },
-        {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Sun",
-          "natal_sign": "Cancer",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 4
-        },
-        {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Jupiter",
-          "natal_sign": "Libra",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 1.5
-        },
-        {
-          "transit_planet": "Mars",
-          "transit_sign": "Cancer",
-          "natal_planet": "Mercury",
-          "natal_sign": "Cancer",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 2
-        },
-        {
-          "transit_planet": "Mars",
-          "transit_sign": "Cancer",
-          "natal_planet": "Jupiter",
-          "natal_sign": "Libra",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 1.9
-        },
-        {
-          "transit_planet": "Jupiter",
-          "transit_sign": "Cancer",
-          "natal_planet": "Rahu",
-          "natal_sign": "Libra",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 0.4
-        },
-        {
-          "transit_planet": "Jupiter",
-          "transit_sign": "Cancer",
-          "natal_planet": "Ketu",
-          "natal_sign": "Aries",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 0.4
+          "degrees_orb": 2.1
         },
         {
           "transit_planet": "Saturn",
           "transit_sign": "Pisces",
-          "natal_planet": "Moon",
+          "natal_planet": "Saturn",
           "natal_sign": "Gemini",
           "aspect": "square",
           "intensity": "moderate",
-          "degrees_orb": 4.1
+          "degrees_orb": 2.6
         }
       ],
       "predictions": [
         {
-          "planet": "Moon",
-          "aspect": "square",
-          "natal_planet": "Rahu",
-          "theme": "Moon square — emotional friction",
-          "advice": "Name the feeling; don't react mid-storm"
-        },
-        {
-          "planet": "Moon",
-          "aspect": "square",
-          "natal_planet": "Ketu",
-          "theme": "Moon square — emotional friction",
-          "advice": "Name the feeling; don't react mid-storm"
-        },
-        {
-          "planet": "Mercury",
-          "aspect": "square",
-          "natal_planet": "Sun",
-          "theme": "Mercury square — mental friction",
-          "advice": "Double-check details and messages"
-        },
-        {
-          "planet": "Mercury",
-          "aspect": "square",
+          "planet": "Sun",
+          "aspect": "opposition",
           "natal_planet": "Mercury",
-          "theme": "Mercury square — mental friction",
-          "advice": "Double-check details and messages"
+          "theme": "Sun opposition — self vs other spotlight",
+          "advice": "Collaborate; don't dominate"
+        },
+        {
+          "planet": "Sun",
+          "aspect": "opposition",
+          "natal_planet": "Rahu",
+          "theme": "Sun opposition — self vs other spotlight",
+          "advice": "Collaborate; don't dominate"
+        },
+        {
+          "planet": "Sun",
+          "aspect": "conjunction",
+          "natal_planet": "Ketu",
+          "theme": "Solar return — personal new year, identity focus",
+          "advice": "Focus on self-expression, vitality"
+        },
+        {
+          "planet": "Moon",
+          "aspect": "square",
+          "natal_planet": "Mars",
+          "theme": "Moon square — emotional friction",
+          "advice": "Name the feeling; don't react mid-storm"
+        },
+        {
+          "planet": "Moon",
+          "aspect": "square",
+          "natal_planet": "Saturn",
+          "theme": "Moon square — emotional friction",
+          "advice": "Name the feeling; don't react mid-storm"
+        },
+        {
+          "planet": "Mercury",
+          "aspect": "opposition",
+          "natal_planet": "Mercury",
+          "theme": "Mercury opposition — dialogue across the axis",
+          "advice": "Listen as much as you speak"
+        },
+        {
+          "planet": "Mercury",
+          "aspect": "opposition",
+          "natal_planet": "Rahu",
+          "theme": "Mercury opposition — dialogue across the axis",
+          "advice": "Listen as much as you speak"
         },
         {
           "planet": "Mercury",
           "aspect": "conjunction",
-          "natal_planet": "Jupiter",
+          "natal_planet": "Ketu",
           "theme": "Mercury transit — mind on fire",
           "advice": "Write, negotiate, document; watch overthinking"
         },
         {
           "planet": "Venus",
           "aspect": "square",
-          "natal_planet": "Sun",
+          "natal_planet": "Moon",
           "theme": "Venus square — values tension",
           "advice": "Clarify wants vs shoulds"
-        },
-        {
-          "planet": "Venus",
-          "aspect": "conjunction",
-          "natal_planet": "Jupiter",
-          "theme": "Venus transit — love and values activate",
-          "advice": "Invest in beauty, bonds, and worth"
-        },
-        {
-          "planet": "Mars",
-          "aspect": "conjunction",
-          "natal_planet": "Mercury",
-          "theme": "Mars transit — energy surge, action needed",
-          "advice": "Direct energy positively, avoid conflict"
-        },
-        {
-          "planet": "Mars",
-          "aspect": "square",
-          "natal_planet": "Jupiter",
-          "theme": "Mars square — frustration, need for patience",
-          "advice": "Channel energy carefully, avoid impulsive action"
-        },
-        {
-          "planet": "Jupiter",
-          "aspect": "square",
-          "natal_planet": "Rahu",
-          "theme": "Jupiter square — growth through friction",
-          "advice": "Avoid overcommitment; choose one path"
-        },
-        {
-          "planet": "Jupiter",
-          "aspect": "square",
-          "natal_planet": "Ketu",
-          "theme": "Jupiter square — growth through friction",
-          "advice": "Avoid overcommitment; choose one path"
-        },
-        {
-          "planet": "Saturn",
-          "aspect": "square",
-          "natal_planet": "Moon",
-          "theme": "Saturn square — obstacles and growth through challenge",
-          "advice": "Work through obstacles, build discipline, avoid shortcuts"
-        }
-      ]
-    },
-    "Sara": {
-      "member": "Sara",
-      "transit_count": 15,
-      "significant_count": 10,
-      "significant_transits": [
-        {
-          "transit_planet": "Sun",
-          "transit_sign": "Virgo",
-          "natal_planet": "Mars",
-          "natal_sign": "Gemini",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 2.3
-        },
-        {
-          "transit_planet": "Sun",
-          "transit_sign": "Virgo",
-          "natal_planet": "Saturn",
-          "natal_sign": "Gemini",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 1.8
-        },
-        {
-          "transit_planet": "Mercury",
-          "transit_sign": "Libra",
-          "natal_planet": "Mercury",
-          "natal_sign": "Aries",
-          "aspect": "opposition",
-          "intensity": "strong",
-          "degrees_orb": 2.4
-        },
-        {
-          "transit_planet": "Mercury",
-          "transit_sign": "Libra",
-          "natal_planet": "Rahu",
-          "natal_sign": "Aries",
-          "aspect": "opposition",
-          "intensity": "strong",
-          "degrees_orb": 2.7
-        },
-        {
-          "transit_planet": "Mercury",
-          "transit_sign": "Libra",
-          "natal_planet": "Ketu",
-          "natal_sign": "Libra",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 2.7
-        },
-        {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Mercury",
-          "natal_sign": "Aries",
-          "aspect": "opposition",
-          "intensity": "strong",
-          "degrees_orb": 1.8
-        },
-        {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Rahu",
-          "natal_sign": "Aries",
-          "aspect": "opposition",
-          "intensity": "strong",
-          "degrees_orb": 2.1
-        },
-        {
-          "transit_planet": "Venus",
-          "transit_sign": "Libra",
-          "natal_planet": "Ketu",
-          "natal_sign": "Libra",
-          "aspect": "conjunction",
-          "intensity": "strong",
-          "degrees_orb": 2.1
-        },
-        {
-          "transit_planet": "Saturn",
-          "transit_sign": "Pisces",
-          "natal_planet": "Mars",
-          "natal_sign": "Gemini",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 0.2
-        },
-        {
-          "transit_planet": "Saturn",
-          "transit_sign": "Pisces",
-          "natal_planet": "Saturn",
-          "natal_sign": "Gemini",
-          "aspect": "square",
-          "intensity": "moderate",
-          "degrees_orb": 0.4
-        }
-      ],
-      "predictions": [
-        {
-          "planet": "Sun",
-          "aspect": "square",
-          "natal_planet": "Mars",
-          "theme": "Sun square — ego friction",
-          "advice": "Lower the temperature; pick your battles"
-        },
-        {
-          "planet": "Sun",
-          "aspect": "square",
-          "natal_planet": "Saturn",
-          "theme": "Sun square — ego friction",
-          "advice": "Lower the temperature; pick your battles"
-        },
-        {
-          "planet": "Mercury",
-          "aspect": "opposition",
-          "natal_planet": "Mercury",
-          "theme": "Mercury opposition — dialogue across the axis",
-          "advice": "Listen as much as you speak"
-        },
-        {
-          "planet": "Mercury",
-          "aspect": "opposition",
-          "natal_planet": "Rahu",
-          "theme": "Mercury opposition — dialogue across the axis",
-          "advice": "Listen as much as you speak"
-        },
-        {
-          "planet": "Mercury",
-          "aspect": "conjunction",
-          "natal_planet": "Ketu",
-          "theme": "Mercury transit — mind on fire",
-          "advice": "Write, negotiate, document; watch overthinking"
-        },
-        {
-          "planet": "Venus",
-          "aspect": "opposition",
-          "natal_planet": "Mercury",
-          "theme": "Venus opposition — relational mirror",
-          "advice": "Meet halfway; review give/take"
-        },
-        {
-          "planet": "Venus",
-          "aspect": "opposition",
-          "natal_planet": "Rahu",
-          "theme": "Venus opposition — relational mirror",
-          "advice": "Meet halfway; review give/take"
-        },
-        {
-          "planet": "Venus",
-          "aspect": "conjunction",
-          "natal_planet": "Ketu",
-          "theme": "Venus transit — love and values activate",
-          "advice": "Invest in beauty, bonds, and worth"
         },
         {
           "planet": "Saturn",

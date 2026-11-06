@@ -316,7 +316,7 @@ Rahu in Leo in House 5 = **OBSESSION WITH CREATIVITY**:
 ## OUMKELTOUM — House Deep Dive
 
 **ASC Scorpio 15° | MC Virgo 10°**
-<!-- TRIAGE: ASC wrong — engine: Libra 0°29' (born Aug 4, 1994). Section = Version A; engine houses: Sun Cancer H10, Moon Gemini H9, Jupiter Libra H1, Rahu/Ketu Libra/Aries H1/H7 (section's Jupiter+Rahu House 7 premise from wrong ASC). -->
+<!-- TRIAGE: ASC wrong — engine (Aug 8, 1994 confirmed 2026-11-06): Libra 3°46' Chitra P4 (born Aug 4 was Libra 0°29'). Section = Version A; engine houses: Sun Cancer H10, Moon LEO 5°49' MAGHA H11 (was Gemini/Ardra H9 on Aug 4 — "Moon in Ardra" below is void), Mars Gemini 0°42' H9, Jupiter Libra H1, Rahu/Ketu Libra/Aries H1/H7 (section's Jupiter+Rahu House 7 premise from wrong ASC). -->
 
 ### The Home Stellium: House 4 (Sun + Mercury)
 Sun (identity) + Mercury (communication) in Cancer in House 4:

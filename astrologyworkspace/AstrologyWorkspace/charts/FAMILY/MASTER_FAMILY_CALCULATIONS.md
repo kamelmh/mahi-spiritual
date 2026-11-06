@@ -4,7 +4,7 @@
 > **Last Updated:** 2026-10-06
 > **Members:** Kamel, Kheireddine, Ikram, Ghofran, Zohra, Father, Oumkeltoum, Sara
 
-> ⚠️ **Engine correction (2026-10-06):** Kamel's tables are corrected (§2). **All other members' natal tables, fixed-star, Egyptian-terms, decan, profection, joy and antiscia rows below are Version A and conflict with the engine** (see `family.json` / truth table) — each section now carries an engine-retraction note with the correct rows; treat the V-A tables as superseded, not current fact. Retracted across sections: "share Virgo rising" (only Ikram rises Virgo), "Jupiter EXALTED in 7th/for Kamel" (own sign Sagittarius), "Sun's Joy 9th shared Father+Kamel" (Father's Sun = 10th house Revati), the Oumkeltoum "Mars debilitated + Jupiter exalted + Neecha Bhanga" block (Mars Taurus, Jupiter Libra), and the "Kamel/Father/Sara shared antiscia inheritance" (antiscia not engine-computed = **TRIAGE**).
+> ⚠️ **Engine correction (2026-10-06):** Kamel's tables are corrected (§2). **All other members' natal tables, fixed-star, Egyptian-terms, decan, profection, joy and antiscia rows below are Version A and conflict with the engine** (see `family.json` / truth table) — each section now carries an engine-retraction note with the correct rows; treat the V-A tables as superseded, not current fact. Retracted across sections: "share Virgo rising" (only Ikram rises Virgo), "Jupiter EXALTED in 7th/for Kamel" (own sign Sagittarius), "Sun's Joy 9th shared Father+Kamel" (Father's Sun = 10th house Revati), the Oumkeltoum "Mars debilitated + Jupiter exalted + Neecha Bhanga" block (Mars Gemini 0°42', Jupiter Libra 12°59'), and the "Kamel/Father/Sara shared antiscia inheritance" (antiscia not engine-computed = **TRIAGE**).
 
 ---
 
@@ -37,7 +37,7 @@
 | Ghofran | Daughter | Sep 27, 2024, ~05:00 | Oumkeltoum | Father | Complete |
 | Zohra | Mother | Dec 1, 1972, noon | — | — | Complete |
 | Father | Father | 1961 (year only) | — | — | Partial |
-| Oumkeltoum | Step-mother | Aug 4, 1994 | — | — | Complete |
+| Oumkeltoum | Step-mother | Aug 8, 1994 | — | — | Complete |
 | Sara | Oumkeltoum's sister | May 24, 2004, 06:30 | — | — | Complete |
 
 ### The Two Families
@@ -665,10 +665,10 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 ## OUMKELTOUM — MASTER CALCULATION
 
-> ⚠️ **ENGINE CORRECTION (2026-10-06):** ~~**Confirmed:** Mars debilitated, Jupiter exalted~~ **RETRACTED — neither is true:** Mars **Taurus 28°01' Mrigashira** (not debilitated), Jupiter **Libra 12°35' Swati** (not exalted — exaltation is Cancer). The Neecha Bhanga claim below does not exist. Engine rows: ASC Libra 0°29' (noon, on cusp) | Sun **Can 18°04' Ashlesha H10** | Moon **Gem 12°49' Ardra H9** | Mercury **Can 8°38' Pushya H10** | Venus **Vir 2°53' UP H12** | Saturn **Aq 17°23' Shatabhisha H5** | Rahu **Lib 25°54' Vishakha H1** / Ketu Ari. **DATE CONFLICT: family.json says Aug 4, 1994; this file says Aug 8 — flagged, do not silently change.** Everything derived below from the V-A positions is superseded.
+> ⚠️ **ENGINE CORRECTION (2026-10-06), UPDATED 2026-11-06:** ~~**Confirmed:** Mars debilitated, Jupiter exalted~~ **RETRACTED — neither is true.** ~~Mars Taurus 28°01'~~ → now **Mars Gemini 0°42' Mrigashira H9** (neutral) and **Jupiter Libra 12°59' Swati H1** (not exalted — exaltation is Cancer), because the birth date was moved to the confirmed **Aug 8, 1994**. **Engine rows (Aug 8, 1994 noon):** ASC **Lib 3°46' Chitra P4** | MC Can 6°46' | Sun **Can 21°53' Ashlesha H10** | Moon **Leo 5°49' Magha H11** (was Gemini Ardra on Aug 4) | Mercury **Can 16°52' Ashlesha H10** | Venus **Vir 7°07' UP H12** (debilitated) | Mars **Gem 0°42' H9** | Jupiter **Lib 12°59' H1** | Saturn **Aq 16°59' Shatabhisha H5** (own, R) | Rahu **Lib 25°41' Vishakha H1** / Ketu **Ari 25°41' H7**. **Date conflict RESOLVED 2026-11-06 — Aug 8, 1994 confirmed (Aug 4 retired).** Everything derived below from the V-A positions is superseded.
 
-**Birth:** August 8, 1994 *(conflict: family.json says Aug 4 — flagged)*, noon default, El Bayadh, Algeria
-**Age (2026):** 31 years old
+**Birth:** August 8, 1994 *(date confirmed 2026-11-06; Aug 4 retired)*, noon default, El Bayadh, Algeria
+**Age (2026):** 32 years old (turned 32 on Aug 8)
 
 ### 1. NATAL CHART (Sidereal)
 
@@ -691,7 +691,7 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 ~~**Jupiter EXALTED in Cancer (12°47'):**~~ — retracted; Oumkeltoum's Jupiter is Libra 12°35'
 - ~~Same exalted position as Kamel's Jupiter — shared spiritual foundation~~ — no such position
 
-~~**Mars DEBILITATED in Cancer (0°14'):**~~ — retracted; Oumkeltoum's Mars is Taurus 28°01'
+~~**Mars DEBILITATED in Cancer (0°14'):**~~ — retracted; Oumkeltoum's Mars is Gemini 0°42' (Aug 8, 1994 date)
 - ~~Same debilitation as Kamel's Mars — shared emotional action pattern~~ — no such position
 
 ~~**Neecha Bhanga Raja Yoga:** Mars debilitated + Jupiter exalted = struggles transformed through wisdom~~ — **RETRACTED: the premise (debilitated Mars + exalted Jupiter) does not exist in either chart.**
@@ -781,7 +781,7 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 
 **Rahu in Gemini:** Must learn communication, knowledge, versatility
 **Ketu in Sagittarius:** Already masters philosophy, wisdom, faith
-**Axis:** Gemini/Sagittarius — Knowledge balanced with wisdom (SAME as Oumkeltoum!)
+**Axis:** Gemini/Sagittarius — Knowledge balanced with wisdom (~~SAME as Oumkeltoum!~~ **NO — Oumkeltoum's engine Rahu/Ketu is Libra/Aries 25°41', not Gemini/Sagittarius**)
 
 ### 4. FIXED STARS
 
@@ -928,7 +928,7 @@ All planets remain in same signs — natal chart IS ancestral pattern.
 - Mission: Create vision (parents) → Protect it (Kheireddine) → Build it (Kamel, Ikram)
 
 **NEW FAMILY (Father + Oumkeltoum):**
-- ~~Oumkeltoum: Neecha Bhanga Raja Yoga — struggles transformed through wisdom~~ — **retracted** (Mars Taurus, Jupiter Libra — no debilitation/exaltation)
+- ~~Oumkeltoum: Neecha Bhanga Raja Yoga — struggles transformed through wisdom~~ — **retracted** (Mars Gemini 0°42', Jupiter Libra 12°59' — no debilitation/exaltation)
 - Ghofran: Bridge between old and new family
 - ~~Sara: Aquarius/Leo REVERSED~~ — Sara's Rahu = **Aries 16°15'** / Ketu Libra
 - Mission: ~~Transform struggles (Oumkeltoum)~~ → Bridge (Ghofran) → Innovate (Sara)

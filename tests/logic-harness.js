@@ -117,10 +117,10 @@ ok(card && card.due, 'FSRS review schedules due date');
 
 // ─── transits.json is fresh ───
 const transits = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'frontend', 'data', 'transits.json'), 'utf8'));
-ok(transits.date === '2026-10-06', `transits date 2026-10-06 (got ${transits.date})`);
+ok(transits.date === '2026-11-06', `transits date 2026-11-06 (got ${transits.date})`);
 ok(transits.current_transits.Mercury.sign === 'Libra', 'Mercury transit Libra');
 ok(transits.current_transits.Mars.dignity === 'debilitated', 'Mars debilitated Cancer');
-ok(transits.current_transits.Venus.sign === 'Libra', 'Venus in Libra (moolatrikona, now Rx)');
+ok(transits.current_transits.Venus.sign === 'Virgo' && transits.current_transits.Venus.dignity === 'debilitated', 'Venus in Virgo (debilitated)');
 ok(transits.member_analyses.Kamel, 'Kamel analysis present');
 ok(transits.member_analyses.Kamel.significant_count > 0, 'Kamel has significant transits');
 

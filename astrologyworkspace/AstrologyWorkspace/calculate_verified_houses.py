@@ -135,7 +135,7 @@ FAMILY_CHARTS = {
         }
     },
     "OUMKELTOUM": {
-        "birth": {"year": 1994, "month": 8, "day": 4, "hour": 12, "minute": 0},
+        "birth": {"year": 1994, "month": 8, "day": 8, "hour": 12, "minute": 0},
         "time_accuracy": "NOON DEFAULT - Needs rectification",
         "ascendant_sign": "Libra",
         "ascendant_degree": 15.0,

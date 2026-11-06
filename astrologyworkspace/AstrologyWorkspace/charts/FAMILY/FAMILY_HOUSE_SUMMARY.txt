@@ -42,8 +42,13 @@ Home 4: Jupiter + Saturn — Home was BOTH nurturing AND restrictive.
 Home 8: Sun in Scorpio — Death and rebirth identity. Has died and been reborn multiple times.
 Home 5: Rahu in Leo — Obsession with creativity. Children are karmic lesson.
 OUMKELTOUM — ASC Scorpio 15°
+<!-- SUPERSEDED (2026-11-06): birth date confirmed Aug 8, 1994 (Aug 4 retired).
+     Engine: ASC Libra 3°46' Chitra P4, Sun Cancer H10, Moon LEO 5°49' MAGHA H11
+     (NOT Ardra), Mars Gemini 0°42', Jupiter Libra H1, Rahu/Ketu Libra/Aries H1/H7.
+     Whole section below = Version A, do not cite. -->
 
 Home 4 Stellium (2 planets): Sun + Mercury in Cancer. Her identity IS home.
 Home 7: Jupiter + Rahu — Relationships are INTENSE. Must balance freedom and commitment.
 Home 1: Ketu — Past-life self-mastery. Already knows who she is.
 Home 3: Moon in Ardra — Tears in communication. The wound that must be healed.
+<!-- RETRACTED 2026-11-06: Moon is Leo 5°49' Magha (H11 under the engine Libra ASC), not Ardra. -->

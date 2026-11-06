@@ -2,68 +2,77 @@
   "birth": {
     "name": "Oumkeltoum",
     "role": "Step-mother (Father's wife)",
-    "date": "August 4, 1994 (confirmed)",
+    "date": "August 8, 1994 (confirmed 2026-11-06; Aug 4 retired)",
     "time": "Unknown — noon chart used",
     "location": "El Bayadh, Algeria",
-    "note": "Birth date verified as August 4, 1994. Previous positions were ESTIMATED and WRONG. Corrected positions computed via skyfield + Lahiri ayanamsa."
+    "note": "Birth date confirmed as August 8, 1994 (2026-11-06). Positions below recomputed for Aug 8 from frontend/data/family.json (sweph + Lahiri, whole-sign). The earlier Aug 4 positions are superseded."
   },
   "confirmed_placements": {
-    "Sun": {"sign": "Cancer", "degree": 18.1, "nakshatra": "Ashlesha", "pada": 1, "dignity": "neutral"},
-    "Moon": {"sign": "Gemini", "degree": 13.3, "nakshatra": "Ardra", "pada": 3, "dignity": "neutral"},
-    "Mercury": {"sign": "Cancer", "degree": 8.7, "nakshatra": "Pushya", "pada": 2, "dignity": "neutral"},
-    "Venus": {"sign": "Virgo", "degree": 2.9, "nakshatra": "Uttara Phalguni", "pada": 2, "dignity": "debilitated"},
-    "Mars": {"sign": "Taurus", "degree": 28.1, "nakshatra": "Mrigashira", "pada": 2, "dignity": "neutral"},
-    "Jupiter": {"sign": "Libra", "degree": 12.6, "nakshatra": "Swati", "pada": 2, "dignity": "neutral"},
-    "Saturn": {"sign": "Aquarius", "degree": 17.2, "nakshatra": "Shatabhisha", "pada": 4, "dignity": "own_sign"},
-    "Rahu": {"sign": "Libra", "degree": 25.9, "nakshatra": "Vishakha", "pada": 2, "dignity": "neutral"},
-    "Ketu": {"sign": "Aries", "degree": 25.9, "nakshatra": "Bharani", "pada": 4, "dignity": "neutral"}
+    "Sun": {"sign": "Cancer", "degree": 21.89, "nakshatra": "Ashlesha", "pada": 2, "dignity": "neutral"},
+    "Moon": {"sign": "Leo", "degree": 5.81, "nakshatra": "Magha", "pada": 2, "dignity": "neutral"},
+    "Mercury": {"sign": "Cancer", "degree": 16.86, "nakshatra": "Ashlesha", "pada": 1, "dignity": "neutral"},
+    "Venus": {"sign": "Virgo", "degree": 7.11, "nakshatra": "Uttara Phalguni", "pada": 4, "dignity": "debilitated"},
+    "Mars": {"sign": "Gemini", "degree": 0.70, "nakshatra": "Mrigashira", "pada": 3, "dignity": "neutral"},
+    "Jupiter": {"sign": "Libra", "degree": 12.98, "nakshatra": "Swati", "pada": 2, "dignity": "neutral"},
+    "Saturn": {"sign": "Aquarius", "degree": 16.98, "nakshatra": "Shatabhisha", "pada": 4, "dignity": "own_sign"},
+    "Rahu": {"sign": "Libra", "degree": 25.69, "nakshatra": "Vishakha", "pada": 2, "dignity": "neutral"},
+    "Ketu": {"sign": "Aries", "degree": 25.69, "nakshatra": "Bharani", "pada": 4, "dignity": "neutral"}
   },
+  "ascendant": {"sign": "Libra", "degree": 3.77, "nakshatra": "Chitra", "pada": 4, "note": "noon default — provisional, birth time unknown"},
+  "mc": {"sign": "Cancer", "degree": 6.76},
   "corrections": {
     "previous_error": "Mars was incorrectly shown as debilitated in Cancer. Jupiter was incorrectly shown as exalted in Cancer. These positions were ESTIMATED for unknown date.",
-    "corrected_by": "Skyfield ephemeris + Lahiri ayanamsa calculation",
-    "corrected_date": "2026-07-28"
+    "date_correction": "Birth date moved from Aug 4 to the confirmed Aug 8, 1994 on 2026-11-06: Moon Gemini 13°18' Ardra -> Leo 5°49' Magha; Mars Taurus 28°06' -> Gemini 0°42'; Sun 18°06' -> 21°53'; the Moon-Mercury Parivartana yoga no longer exists.",
+    "corrected_by": "frontend/data/family.json (backend/regenerate-family.js, sweph + Lahiri ayanamsa)",
+    "corrected_date": "2026-11-06"
   },
   "sidereal": {
-    "Sun": {"sign": "Cancer", "degree": 18.1, "minute": 6, "nakshatra": "Ashlesha", "pada": 1},
-    "Moon": {"sign": "Gemini", "degree": 13.3, "minute": 18, "nakshatra": "Ardra", "pada": 3},
-    "Mercury": {"sign": "Cancer", "degree": 8.7, "minute": 42, "nakshatra": "Pushya", "pada": 2},
-    "Venus": {"sign": "Virgo", "degree": 2.9, "minute": 54, "nakshatra": "Uttara Phalguni", "pada": 2, "dignity": "debilitated"},
-    "Mars": {"sign": "Taurus", "degree": 28.1, "minute": 6, "nakshatra": "Mrigashira", "pada": 2},
-    "Jupiter": {"sign": "Libra", "degree": 12.6, "minute": 36, "nakshatra": "Swati", "pada": 2},
-    "Saturn": {"sign": "Aquarius", "degree": 17.2, "minute": 12, "nakshatra": "Shatabhisha", "pada": 4, "dignity": "own_sign"},
-    "Rahu": {"sign": "Libra", "degree": 25.9, "minute": 54, "nakshatra": "Vishakha", "pada": 2},
-    "Ketu": {"sign": "Aries", "degree": 25.9, "minute": 54, "nakshatra": "Bharani", "pada": 4}
+    "Sun": {"sign": "Cancer", "degree": 21.89, "minute": 53, "nakshatra": "Ashlesha", "pada": 2},
+    "Moon": {"sign": "Leo", "degree": 5.81, "minute": 49, "nakshatra": "Magha", "pada": 2},
+    "Mercury": {"sign": "Cancer", "degree": 16.86, "minute": 52, "nakshatra": "Ashlesha", "pada": 1},
+    "Venus": {"sign": "Virgo", "degree": 7.11, "minute": 7, "nakshatra": "Uttara Phalguni", "pada": 4, "dignity": "debilitated"},
+    "Mars": {"sign": "Gemini", "degree": 0.70, "minute": 42, "nakshatra": "Mrigashira", "pada": 3},
+    "Jupiter": {"sign": "Libra", "degree": 12.98, "minute": 59, "nakshatra": "Swati", "pada": 2},
+    "Saturn": {"sign": "Aquarius", "degree": 16.98, "minute": 59, "nakshatra": "Shatabhisha", "pada": 4, "dignity": "own_sign"},
+    "Rahu": {"sign": "Libra", "degree": 25.69, "minute": 41, "nakshatra": "Vishakha", "pada": 2},
+    "Ketu": {"sign": "Aries", "degree": 25.69, "minute": 41, "nakshatra": "Bharani", "pada": 4}
   },
   "yogas": [
     {
-      "name": "Moon-Mercury Exchange (Parivartana)",
-      "planets": "Moon in Gemini (Mercury's sign) + Mercury in Cancer (Moon's sign)",
-      "description": "Moon and Mercury exchange signs — emotional intelligence merged with communication. She thinks with her heart and speaks with feeling. Deep emotional understanding expressed through words."
+      "name": "Sun-Mercury conjunction in Cancer",
+      "planets": "Sun in Cancer (21°53') + Mercury in Cancer (16°52')",
+      "description": "Budha-Aditya: intellect and identity fused. Communication carries authority; sharp, persuasive mind. Both in Ashlesha."
     },
     {
       "name": "Saturn in Own Sign (Aquarius)",
       "planets": "Saturn in Aquarius",
-      "description": "Saturn is strong in its own sign — natural authority in innovation, community, and humanitarian work. Structured approach to future vision."
+      "description": "Saturn is strong in its own sign — natural authority in innovation, community, and humanitarian work. Structured approach to future vision. Retrograde."
     },
     {
       "name": "Venus Debilitated in Virgo",
       "planets": "Venus in Virgo",
       "description": "Venus debilitated — love feels constrained, practical, perfectionist. Must learn to accept imperfection in relationships. Service in love heals Venus."
+    },
+    {
+      "name": "Jupiter + Rahu in Libra (1st house, noon chart)",
+      "planets": "Jupiter 12°59' + Rahu 25°41' in Libra",
+      "description": "Guru-Chandala-adjacent pairing in the ascendant sign: ideals and ambition amplify each other. House placement provisional — depends on the unknown birth time."
     }
   ],
   "core_strengths": [
     "Saturn in own sign (Aquarius) — strong structural authority, innovative discipline",
-    "Moon-Mercury exchange — emotional intelligence expressed through communication",
     "Sun in Ashlesha — access to hidden knowledge, kundalini energy, transformative identity",
-    "Mercury in Pushya — nourishing communication, teaching ability"
+    "Mercury in Ashlesha — precise, penetrating, strategic communication",
+    "Moon in Magha — regal bearing, respect for lineage, leadership through family standing"
   ],
   "core_challenges": [
     "Venus debilitated in Virgo — difficulty expressing romantic love freely, perfectionist in relationships",
-    "Mars in Taurus — slow to act, stubborn, may resist change",
+    "Mars in Gemini at 0°42' — restless, scattered drive; acts through words and debate, can overthink action",
     "Jupiter in Libra — wisdom through balance, may be indecisive in philosophy",
+    "Moon in Magha — pride and status sensitivity; attachment to how she is regarded",
     "Unknown birth time — house placements unknown"
   ],
-  "soul_purpose": "Emotional nurturing through transformation. Moon-Mercury exchange gives ability to express feelings and nurture through words. Sun in Ashlesha provides access to hidden wisdom. Saturn in Aquarius structures innovation for community service.",
-  "family_role": "Step-mother. Brings emotional depth (Ashlesha Sun), communication skills (Moon-Mercury exchange), and structural authority (Saturn in Aquarius) to the family. Venus debilitated suggests she shows love through service, not romance.",
+  "soul_purpose": "Ancestral dignity and family standing (Moon Magha) fused with deep, investigative intellect (Sun/Mercury Ashlesha). Sun in Cancer ties identity to the household; Saturn in Aquarius structures her into service of the wider community. Venus debilitated asks her to learn unconditional love over perfectionism.",
+  "family_role": "Step-mother. Brings a Magha Moon's sense of lineage and standing, Ashlesha Sun's penetrating depth, and Saturn-in-Aquarius structural authority to the family. Venus debilitated suggests she shows love through service, not romance.",
   "quranic_connection": "Connected to Surah At-Tahrim (66) — purification through family bonds. Also connected to Surah Al-Mujadila (58) — the woman who argued with the Prophet, representing standing up for truth in relationships."
 }

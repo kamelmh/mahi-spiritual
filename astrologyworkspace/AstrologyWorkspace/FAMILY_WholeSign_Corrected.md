@@ -2,7 +2,7 @@
 ## Based on MASTER_FAMILY_CALCULATIONS.md Positions
 ## Lahiri Ayanamsa | Whole Sign Houses
 
-> ✅ **CORRECTION 2026-10-06 (final):** Triage complete. Kamel's section = engine values. All other members' tables below are **Version-A history only — superseded** by the engine (sweph + Lahiri, whole-sign; source: `frontend/data/family.json` / family truth table). Per-member corrected charts: `docs/family/*_CHART.md` in the mahi-spiritual repo. Data conflicts still open: **Oumkeltoum date (Aug 4 vs Aug 8)**, Father date unconfirmed (provisional 1961-03-31 noon), all birth *times* except Kamel's are estimates. ~~Sara date (May 24 vs Jun 17)~~ RESOLVED 2026-10-06 — May 24 confirmed.
+> ✅ **CORRECTION 2026-10-06 (final):** Triage complete. Kamel's section = engine values. All other members' tables below are **Version-A history only — superseded** by the engine (sweph + Lahiri, whole-sign; source: `frontend/data/family.json` / family truth table). Per-member corrected charts: `docs/family/*_CHART.md` in the mahi-spiritual repo. Data conflicts: ~~**Oumkeltoum date (Aug 4 vs Aug 8)**~~ RESOLVED 2026-11-06 — **Aug 8, 1994 confirmed**, charts regenerated; Father date unconfirmed (provisional 1961-03-31 noon), all birth *times* except Kamel's are estimates. ~~Sara date (May 24 vs Jun 17)~~ RESOLVED 2026-10-06 — May 24 confirmed.
 
 ---
 
@@ -208,9 +208,9 @@
 
 ---
 
-## OUMKELTOUM (date conflict — Aug 4 vs Aug 8)
+## OUMKELTOUM (date CONFIRMED Aug 8, 1994)
 
-> ⚠️ **Triage (2026-10-06):** birth **date conflict unresolved** — Aug 4 1968 (`frontend/data/family.json`) vs Aug 8 (`docs/family/DATA_COLLECTION_GUIDE.md`). Table below = Version-A positions, NOT engine-verified. Engine chart exists for the Aug 4 input; Aries-ASC estimate unverified. Rebuild after the family confirms the date. Canonical: `docs/family/OUMKELTOUM_CHART.md`.
+> ✅ **RESOLVED 2026-11-06:** birth date **CONFIRMED August 8, 1994** (user-confirmed) — Aug 4 retired. (The "Aug 4 1968" cited here before was doubly wrong: wrong day *and* wrong year; actual year **1994**.) Engine chart regenerated from `backend/regenerate-family.js` for Aug 8 noon: **ASC Libra 3°46' Chitra P4**, MC Cancer 6°46', Sun **Can 21°53' Ashlesha H10**, Moon **Leo 5°49' Magha H11**, Mercury Can 16°52' H10, Venus Vir 7°07' UP (debil.) H12, Mars **Gem 0°42' Mrigashira H9**, Jupiter Lib 12°59' Swati H1, Saturn Aq 16°59' Shatabhisha H5 (own, R), Rahu Lib 25°41' H1 / Ketu Ari 25°41' H7. Table below = Version-A positions, NOT engine-verified — still superseded. Canonical: `docs/family/OUMKELTOUM_CHART.md`.
 
 | Planet | Sign | Degree | House |
 |--------|------|--------|-------|
@@ -286,7 +286,7 @@
 | Ghofran | Leo 16°47' | H2 (Sun, Merc) | Partnerships (Sat H7, Rahu H8) |
 | Zohra | Capricorn 18°59' | H10 (Venus, Mars) + H11 (Sun, Merc) | Career mastery |
 | Father | Gemini 16°52' (provisional) | none — Mars on ASC | Mars-on-rising initiative |
-| Oumkeltoum | TRIAGE | TRIAGE (date conflict Aug 4 vs Aug 8) | — |
+| Oumkeltoum | TRIAGE | TRIAGE (V-A table; date now confirmed Aug 8 1994 — engine chart in `docs/family/OUMKELTOUM_CHART.md`) | — |
 | Sara | Taurus 19°06' (May 24 input) | H2 (Venus, Mars, Saturn) | Wealth and family |
 
 *(Engine rebuild 2026-10-06 — replaces the Version-A stellium column.)*
@@ -303,7 +303,7 @@
 | Ghofran | APPROXIMATE | Born Sep 27 2024; time estimate, engine ASC Leo 16°47' |
 | Zohra | NOON DEFAULT | Needs rectification (engine ASC Capricorn 18°59') |
 | Father | DATE UNCONFIRMED | Provisional 1961-03-31 noon (engine ASC Gemini 16°52') |
-| Oumkeltoum | DATE CONFLICT | Aug 4 vs Aug 8 unresolved; noon default |
+| Oumkeltoum | DATE CONFIRMED | Aug 8, 1994 (resolved 2026-11-06); noon default time — rectify ASC/houses only |
 | Sara | DATE CONFIRMED | May 24, 2004 (confirmed 2026-10-06; engine = May 24 06:30) |
 
 ---

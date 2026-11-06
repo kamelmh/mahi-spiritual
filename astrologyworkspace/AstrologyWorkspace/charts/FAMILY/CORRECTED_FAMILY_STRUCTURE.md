@@ -94,7 +94,7 @@ FATHER (1961)
 
 ### Ghofran's Chart
 - Ghofran is Father + Oumkeltoum's daughter
-- ~~She may share patterns with Oumkeltoum (debilitated Mars, exalted Jupiter)~~ — Oumkeltoum has neither (Mars Taurus, Jupiter Libra); Ghofran's Mars = Gemini 18°37', Jupiter = Taurus 26°53'
+- ~~She may share patterns with Oumkeltoum (debilitated Mars, exalted Jupiter)~~ — Oumkeltoum has neither (Mars Gemini 0°42', Jupiter Libra 12°59'); Ghofran's Mars = Gemini 18°37', Jupiter = Taurus 26°53'
 - ~~She may share patterns with Father (Sun in 9th, teaching identity)~~ — Ghofran's Sun = Virgo 10°20' Hasta, 2nd house; Father's Sun = Pisces Revati, 10th house (provisional)
 - She is NOT part of the "siblings" Virgo rising pattern (only Ikram rises Virgo)
 

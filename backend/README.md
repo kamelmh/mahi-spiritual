@@ -61,7 +61,7 @@ python -m backend.cli report family
 | **Ghofran** | Sep 27, 2024, ~05:00 | Virgo 10° | Cancer 9° | Half-sister |
 | **Zohra** | Dec 1, 1972, noon | Scorpio 16° | Virgo 29° | Mother |
 | **Father** | Mar 31, 1961, noon | Pisces 17° | Virgo 9° | Father (rectified) |
-| **Oumkeltoum** | Aug 4, 1994, noon | Cancer 18° | Gemini 13° | Step-mother (corrected) |
+| **Oumkeltoum** | Aug 8, 1994, noon | Cancer 21° | Leo 6° | Step-mother (date confirmed 2026-11-06) |
 | **Sara** | May 24, 2004, 06:30 | Taurus 10° | Cancer 5° | Oumkeltoum's sister |
 
 ---

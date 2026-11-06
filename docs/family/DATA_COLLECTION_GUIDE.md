@@ -27,7 +27,7 @@
 
 ### 2. Oumkeltoum Djerjour (Step-Mother)
 **Birth Date:** August 8, 1994
-**Note (2026-10-06):** family.json and OUMKELTOUM_CHART use August 4, 1994 — conflict with this guide (Aug 8); confirm with family.
+**Note (2026-11-06):** ✅ **CONFIRMED Aug 8, 1994** by Kamel — the earlier Aug 4 vs Aug 8 conflict is RESOLVED; family.json and OUMKELTOUM_CHART now regenerated on Aug 8. This guide was right.
 **Birth Time:** ❌ UNKNOWN — **ASK FAMILY**
 
 **Questions to Ask:**
