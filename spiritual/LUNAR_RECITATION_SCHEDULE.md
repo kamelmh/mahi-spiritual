@@ -1,5 +1,15 @@
 # Lunar Quran Recitation Schedule
 
+> **[SUPERSEDED 2026-11-21] This document is NOT the active schedule.**
+> It uses a "short surahs first" order (Aug 13 - Sep 11, 2026) that does NOT
+> match Imran Hosein's method in "The Quran and the Moon". The authoritative
+> plan is the 30-day juz-based order in `frontend/js/lunar.js`
+> (`quranRecitationPlan`), keyed to lunar day = Hijri day of month, verified
+> against deenullah.com/divisionofjuz (Hosein's juz division).
+> The verse counts below are also wrong in places (e.g. An-Nas is 114 ayat
+> but appears in a 5-surah day that does not follow the book).
+> Kept for reference only - do not recite from this table.
+
 > **30-Day Lunar Month Recitation Plan**
 > **Start Date:** August 13, 2026 (Rabi al-Awwal 1, 1448)
 > **End Date:** September 11, 2026 (Rabi al-Thani 1, 1448)

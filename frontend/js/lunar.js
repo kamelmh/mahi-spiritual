@@ -46,7 +46,7 @@ function getPersonalChartVerse() {
 // the Surah-Nakshatra-Ruqya map from Islamic spiritual literature.
 // Each mansion is ~12.86° of the ecliptic (360°/28).
 // The surah assignments link each mansion to a Quran surah whose theme,
-// ruling planet, or spiritual属性 resonates with the mansion's energy.
+// ruling planet, or spiritual quality resonates with the mansion's energy.
 // This is distinct from the Imran Hosein 30-day recitation plan (below).
 const lunarMansions = [
     { num: 1, name: "Al-Sharatain", arabic: "الشراطين", meaning: "The Two Horns", sign: "Aries", degree: 0, surah: 1, surahName: "Al-Fatihah", surahArabic: "الفاتحة", divineName: "Al-Awwal", reason: "Opening — Mars rules Aries; Al-Fatihah is the master opener for all healing" },
@@ -83,11 +83,11 @@ const lunarMansions = [
 // Each day = one complete Surah or logical grouping
 const quranRecitationPlan = [
     // Week 1: Days 1-7 (Six Days of Creation + Sabbath)
-    { day: 1, surah: "Al-Baqarah (2)", verses: 286, theme: "Foundation, law, covenant" },
+    { day: 1, surah: "Al-Fatihah (1) + Al-Baqarah (2)", verses: 293, theme: "Opening + Foundation, law, covenant" },
     { day: 2, surah: "Al-Imran (3)", verses: 200, theme: "Family, dialogue, unity" },
-    { day: 3, surah: "An-Nisa (4)", verses: 177, theme: "Women, justice, social order" },
+    { day: 3, surah: "An-Nisa (4)", verses: 176, theme: "Women, justice, social order" },
     { day: 4, surah: "Al-Ma'idah (5)", verses: 120, theme: "Food, fulfillment, completion" },
-    { day: 5, surah: "Al-An'am (6)", verses: 166, theme: "Cattle, unity, divine signs" },
+    { day: 5, surah: "Al-An'am (6)", verses: 165, theme: "Cattle, unity, divine signs" },
     { day: 6, surah: "Al-A'raf (7)", verses: 206, theme: "Heights, Noah, Moses, Jesus" },
     { day: 7, surah: "Al-Anfal (8) + At-Tawbah (9)", verses: 204, theme: "Battle, repentance (no Bismillah link)" },
     // Week 2: Days 8-14
@@ -110,7 +110,7 @@ const quranRecitationPlan = [
     { day: 22, surah: "Al-Jathiyah (45) + Al-Ahqaf (46) + Muhammad (47) + Al-Fath (48) + Al-Hujurat (49)", verses: 157, theme: "Crouching, wind, Muhammad, victory, rooms" },
     { day: 23, surah: "Qaf (50) + Adh-Dhariyat (51) + At-Tur (52) + An-Najm (53) + Al-Qamar (54)", verses: 271, theme: "Qaf, winds, mount, star, moon" },
     { day: 24, surah: "Ar-Rahman (55) + Al-Waqi'ah (56) + Al-Hadid (57) + Al-Mujadilah (58)", verses: 225, theme: "Mercy, event, iron, pleading" },
-    { day: 25, surah: "Al-Hashr (59) + Al-Mumtahanah (60) + As-Saff (61) + Al-Jumu'ah (62) + Al-Munafiqun (63) + At-Taghabun (64) + Al-Halq (65) + At-Tahrim (66) + Al-Mulk (67) + Al-Qalam (68)", verses: 187, theme: "Gathering, testing, row, Friday, hypocrites, loss, divorce, prohibition, sovereignty, pen" },
+    { day: 25, surah: "Al-Hashr (59) + Al-Mumtahanah (60) + As-Saff (61) + Al-Jumu'ah (62) + Al-Munafiqun (63) + At-Taghabun (64) + Al-Halq (65) + At-Tahrim (66) + Al-Mulk (67) + Al-Qalam (68)", verses: 197, theme: "Gathering, testing, row, Friday, hypocrites, loss, divorce, prohibition, sovereignty, pen" },
     { day: 26, surah: "Al-Haqqah (69) + Al-Ma'arij (70) + Nuh (71) + Al-Jinn (72) + Al-Muzzammil (73) + Al-Muddaththir (74)", verses: 228, theme: "Reality, ascents, Noah, jinn, wrapped, cloaked" },
     { day: 27, surah: "Al-Qiyamah (75) + Al-Insan (76) + Al-Mursalat (77) + An-Naba (78) + An-Nazi'at (79)", verses: 207, theme: "Resurrection, human, sent, news, draggers" },
     { day: 28, surah: "Abasa (80) + At-Takwir (81) + Al-Infitar (82) + Al-Mutaffifin (83) + Al-Inshiqaq (84) + Al-Buruj (85) + At-Tariq (86) + Al-Ala (87) + Al-Ghashiyah (88)", verses: 235, theme: "Frowned, shatter, split, defrauders, cleave, mansions, nightcomer, Most High, overwhelming" },
@@ -178,7 +178,7 @@ function updateLunarPhase() {
     lunarPhase.innerHTML = `
         <div class="lunar-phase-icon">${phase.icon}</div>
         <div class="lunar-phase-name">${phase.name}</div>
-        <div class="lunar-day-info">Lunar Day ${lunarDay} of 29.5</div>
+        <div class="lunar-day-info">Lunar Day ${lunarDay} of 30</div>
         <div class="hijri-date-display">${hijri.day} ${hijri.month} ${hijri.year} AH</div>
         <div class="planetary-day">${dayNames[dayOfWeek]}</div>
         <div class="lunar-mansion ${manzil.num === 28 ? 'personal-mansion' : ''}">
@@ -208,8 +208,12 @@ function updateLunarPhase() {
     `;
 }
 
-// Get moon phase
+// Get moon phase — delegates to MoonEngine, maps to {name, icon, cycle}
 function getMoonPhase(date) {
+    if (window.MoonEngine && MoonEngine.calculatePhase) {
+        const p = MoonEngine.calculatePhase(date);
+        return { name: p.name, icon: p.emoji, cycle: p.phase };
+    }
     const year = date.getFullYear();
     const month = date.getMonth() + 1;
     const day = date.getDate();
@@ -253,8 +257,11 @@ function getMoonPhase(date) {
     return { name, icon, cycle };
 }
 
-// Get moon position (simplified)
+// Get moon position (ecliptic longitude, degrees) — delegates to MoonEngine
 function getMoonPosition(date) {
+    if (window.MoonEngine && MoonEngine.getMoonEclipticLong) {
+        return MoonEngine.getMoonEclipticLong(date);
+    }
     // Simplified calculation for moon position in degrees
     const year = date.getFullYear();
     const month = date.getMonth() + 1;
@@ -272,39 +279,44 @@ function getHijriDate(date) {
     if (window.MoonEngine && MoonEngine.getHijriDate) {
         return MoonEngine.getHijriDate(date);
     }
-    // Fallback: proper month-length iteration
-    const safarStart = new Date(Date.UTC(2026, 6, 17)); // July 17 = 1 Safar 1448
-    const diffDays = Math.floor((date - safarStart) / (1000 * 60 * 60 * 24));
+    // Fallback (only if moon-engine.js failed to load):
+    // tabular month lengths anchored on 1 Safar 1448 = 2026-07-15
+    // (verified against Umm al-Qura via aladhan API).
+    const safarStart = Date.UTC(2026, 6, 15);
+    const diffDays = Math.floor((Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) - safarStart) / 86400000);
     const months = [
-        { name: 'Muharram', days: 30 }, { name: 'Safar', days: 29 },
-        { name: 'Rabi al-Awwal', days: 30 }, { name: 'Rabi al-Thani', days: 29 },
-        { name: 'Jumada al-Ula', days: 30 }, { name: 'Jumada al-Thani', days: 29 },
-        { name: 'Rajab', days: 30 }, { name: "Sha'ban", days: 29 },
-        { name: 'Ramadan', days: 30 }, { name: 'Shawwal', days: 29 },
-        { name: "Dhul Qi'dah", days: 30 }, { name: 'Dhul Hijjah', days: 29 }
+        { name: 'Safar', days: 30 },
+        { name: 'Rabi al-Awwal', days: 29 },
+        { name: 'Rabi al-Thani', days: 30 },
+        { name: 'Jumada al-Ula', days: 30 },
+        { name: 'Jumada al-Thani', days: 29 },
+        { name: 'Rajab', days: 30 },
+        { name: "Sha'ban", days: 30 },
+        { name: 'Ramadan', days: 29 },
+        { name: 'Shawwal', days: 30 },
+        { name: "Dhul Qi'dah", days: 29 },
+        { name: 'Dhul Hijjah', days: 30 },
+        { name: 'Muharram', days: 29 }
     ];
-    let remaining = diffDays, monthIndex = 1, dayInMonth = remaining + 1;
+    let remaining = diffDays, monthIndex = 0, year = 1448, dayInMonth = remaining + 1;
     while (dayInMonth > months[monthIndex].days) {
         dayInMonth -= months[monthIndex].days;
-        monthIndex = (monthIndex + 1) % 12;
+        monthIndex += 1;
+        if (monthIndex >= months.length) {
+            monthIndex = 0;
+            year += 1;
+        }
     }
-    return { day: dayInMonth, month: months[monthIndex].name, year: 1448 };
+    return { day: dayInMonth, month: months[monthIndex].name, year: year };
 }
 
-// Get lunar day in cycle (1-29/30) — uses JD for accuracy, matches MoonEngine
+// Get lunar day in cycle (1-29/30) — delegates to MoonEngine if available
 function getLunarDay(date) {
     if (window.MoonEngine && MoonEngine.getLunarDay) {
         return MoonEngine.getLunarDay(date);
     }
-    const year = date.getFullYear();
-    const month = date.getMonth() + 1;
-    const day = date.getDate();
-    let c, e, jd;
-    if (month < 3) { c = year - 1; e = month + 12; } else { c = year; e = month; }
-    jd = Math.floor(365.25 * (c + 4716)) + Math.floor(30.6001 * (e + 1)) + day - 1524.5;
-    const newMoonJd = 2461249.5;
-    const diffDays = jd - newMoonJd;
-    return ((diffDays % 29.5305882) + 29.5305882) % 29.5305882 + 1;
+    // Fallback: lunar day = Hijri day of month (single source of truth)
+    return getHijriDate(date).day;
 }
 
 // Get today's recitation based on lunar day (Imran Hosein method)

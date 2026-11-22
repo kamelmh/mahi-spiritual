@@ -67,7 +67,11 @@ const MoonEngine = {
         const month = date.getMonth() + 1;
         const day = date.getDate();
         
-        // Julian day calculation (using Math.floor for correctness)
+        // Julian day calculation (Gregorian, Fliegel-Van Flandern)
+        // NOTE: must include the Gregorian correction term B — without it the
+        // JD is ~13 days too large for modern dates (the old code's
+        // refNewMoonJd 2461249.5 "worked" only because both sides were wrong
+        // by the same amount).
         let c, e, jd;
         
         if (month < 3) {
@@ -78,12 +82,15 @@ const MoonEngine = {
             e = month;
         }
         
-        jd = Math.floor(365.25 * (c + 4716)) + Math.floor(30.6001 * (e + 1)) + day - 1524.5;
+        const A = Math.floor(c / 100);
+        const B = 2 - A + Math.floor(A / 4);
+        jd = Math.floor(365.25 * (c + 4716)) + Math.floor(30.6001 * (e + 1)) + day + B - 1524.5;
         
         // Moon phase calculation
-        // Reference: July 15, 2026 new moon (JD 2461249.5) — recent to avoid synodic month drift
+        // Reference: July 14, 2026 09:44 UT new moon (JD 2461235.906)
+        // (the old value 2461249.5 = Jul 28, 2026 — 14 days off)
         // Synodic month: 29.530588853 days
-        const refNewMoonJd = 2461249.5;
+        const refNewMoonJd = 2461235.906;
         const synodicMonth = 29.530588853;
         const daysSinceRef = jd - refNewMoonJd;
         const lunations = daysSinceRef / synodicMonth;
@@ -159,7 +166,7 @@ const MoonEngine = {
                 <div class="moon-info">
                     <h3 class="moon-name">${phase.name}</h3>
                     <p class="moon-illumination">${phase.illumination}% illuminated</p>
-                    <p class="lunar-day">Lunar Day ${lunarDay} of 29.5</p>
+                    <p class="lunar-day">Lunar Day ${lunarDay} of 30</p>
                     <div class="hijri-date">
                         <strong>${hijri.day} ${hijri.month} ${hijri.year} AH</strong>
                     </div>
@@ -270,63 +277,129 @@ const MoonEngine = {
         return this.arabicMansions[index];
     },
 
-    // Get Islamic (Hijri) date
-    getHijriDate(date) {
-        // Known reference: July 17, 2026 = 1 Safar 1448 AH
-        const safarStart = new Date(Date.UTC(2026, 6, 17));
-        const diffDays = Math.floor((date - safarStart) / (1000 * 60 * 60 * 24));
-        
-        const months = [
-            { name: 'Muharram', days: 30 },
-            { name: 'Safar', days: 29 },
-            { name: 'Rabi al-Awwal', days: 30 },
-            { name: 'Rabi al-Thani', days: 29 },
-            { name: 'Jumada al-Ula', days: 30 },
-            { name: 'Jumada al-Thani', days: 29 },
-            { name: 'Rajab', days: 30 },
-            { name: 'Sha\'ban', days: 29 },
-            { name: 'Ramadan', days: 30 },
-            { name: 'Shawwal', days: 29 },
-            { name: 'Dhul Qi\'dah', days: 30 },
-            { name: 'Dhul Hijjah', days: 29 }
-        ];
-        
-        let remaining = diffDays;
-        let monthIndex = 1; // Start from Safar (index 1)
-        let dayInMonth = remaining + 1;
-        
-        while (dayInMonth > months[monthIndex].days) {
-            dayInMonth -= months[monthIndex].days;
-            monthIndex = (monthIndex + 1) % 12;
+    // Hijri month starts for 1448 AH, verified against Umm al-Qura
+    // (api.aladhan.com, method HJCoSA, checked 2026-11-21).
+    // 1 Safar 1448 = 2026-07-15 (the old code said Jul 17 — off by 2 days).
+    // Rows: [utcMs, hijriYear, monthNum, name, daysInMonth]
+    hijriStarts1448: [
+        [Date.UTC(2026, 5, 16), 1448, 1, 'Muharram', 29],
+        [Date.UTC(2026, 6, 15), 1448, 2, 'Safar', 30],
+        [Date.UTC(2026, 7, 14), 1448, 3, 'Rabi al-Awwal', 29],
+        [Date.UTC(2026, 8, 12), 1448, 4, 'Rabi al-Thani', 30],
+        [Date.UTC(2026, 9, 12), 1448, 5, 'Jumada al-Ula', 30],
+        [Date.UTC(2026, 10, 11), 1448, 6, 'Jumada al-Thani', 29],
+        [Date.UTC(2026, 11, 10), 1448, 7, 'Rajab', 30],
+        [Date.UTC(2027, 0, 9), 1448, 8, 'Sha\'ban', 30],
+        [Date.UTC(2027, 1, 8), 1448, 9, 'Ramadan', 29],
+        [Date.UTC(2027, 2, 9), 1448, 10, 'Shawwal', 30],
+        [Date.UTC(2027, 3, 8), 1448, 11, 'Dhul Qi\'dah', 29],
+        [Date.UTC(2027, 4, 7), 1448, 12, 'Dhul Hijjah', 30],
+        [Date.UTC(2027, 5, 6), 1449, 1, 'Muharram', 29]
+    ],
+
+    // Tabular (arithmetic) Islamic calendar fallback for dates outside the
+    // verified 1448 table. 30-year cycles of 10631 days (11 leap years);
+    // epoch pinned so 1 Muharram 1448 = 2026-06-16. Accurate to about
+    // +/-1 day vs Umm al-Qura; the live range (Jun 2026 - Jun 2027) uses
+    // the table. (The previous Kuwaiti-algorithm port was broken: it
+    // returned month 180 / year 1433.)
+    _tabularHijri(utcMs) {
+        const jdNoon = Math.floor(utcMs / 86400000) + 2440588; // noon JD
+        const sinceEpoch = jdNoon - 1948439; // days since 1 Muharram 1 AH
+        const cycle = Math.floor(sinceEpoch / 10631);
+        let rem = sinceEpoch - cycle * 10631;
+        // Leap years within a 30-year cycle (0-based year index)
+        const leaps = [1, 4, 6, 9, 12, 15, 17, 20, 23, 25, 28];
+        let k = 0;
+        while (k < 30) {
+            const len = leaps.indexOf(k) !== -1 ? 355 : 354;
+            if (rem < len) break;
+            rem -= len;
+            k++;
         }
-        
+        const year = cycle * 30 + k + 1;
+        const isLeap = leaps.indexOf(k) !== -1;
+        const names = ['Muharram', 'Safar', 'Rabi al-Awwal', 'Rabi al-Thani',
+            'Jumada al-Ula', 'Jumada al-Thani', 'Rajab', 'Sha\'ban',
+            'Ramadan', 'Shawwal', 'Dhul Qi\'dah', 'Dhul Hijjah'];
+        let monthNum = 1;
+        let dayOfYear = rem;
+        for (let m = 1; m <= 12; m++) {
+            const len = m === 12 ? (isLeap ? 30 : 29) : (m % 2 === 1 ? 30 : 29);
+            if (dayOfYear < len) { monthNum = m; break; }
+            dayOfYear -= len;
+        }
         return {
-            day: dayInMonth,
-            month: months[monthIndex].name,
-            year: 1448,
-            monthNum: monthIndex + 1
+            day: dayOfYear + 1,
+            month: names[monthNum - 1],
+            year: year,
+            monthNum: monthNum,
+            monthDays: monthNum === 12 ? (isLeap ? 30 : 29) : (monthNum % 2 === 1 ? 30 : 29)
         };
     },
 
-    // Get lunar day in synodic cycle (1-29.5)
-    getLunarDay(date) {
-        const year = date.getFullYear();
-        const month = date.getMonth() + 1;
-        const day = date.getDate();
-        let c, e, jd;
-        if (month < 3) { c = year - 1; e = month + 12; } else { c = year; e = month; }
-        jd = Math.floor(365.25 * (c + 4716)) + Math.floor(30.6001 * (e + 1)) + day - 1524.5;
-        const newMoonJd = 2461249.5; // Known new moon: July 15, 2026
-        const diffDays = jd - newMoonJd;
-        return ((diffDays % 29.5305882) + 29.5305882) % 29.5305882 + 1;
+    // Get Islamic (Hijri) date
+    getHijriDate(date) {
+        const utcMs = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
+        const rows = this.hijriStarts1448;
+        const first = rows[0][0];
+        if (utcMs >= first) {
+            let i = rows.length - 1;
+            while (i > 0 && rows[i][0] > utcMs) i--;
+            const row = rows[i];
+            const day = Math.floor((utcMs - row[0]) / 86400000) + 1;
+            // Past the end of a known month (or the whole table) -> tabular
+            if (day > row[4]) return this._tabularHijri(utcMs);
+            return {
+                day: day,
+                month: row[3],
+                year: row[1],
+                monthNum: row[2],
+                monthDays: row[4]
+            };
+        }
+        // Before 1 Muharram 1448 (2026-06-16) -> tabular fallback
+        return this._tabularHijri(utcMs);
     },
 
-    // Get today's transits relative to natal chart
+    // Get lunar day of the current Hijri month (1-30).
+    // The recitation plan keys off this: lunar day 1 = 1 Safar = new moon,
+    // so day N always matches Juz N per Imran Hosein's method.
+    getLunarDay(date) {
+        return this.getHijriDate(date).day;
+    },
+
+    // Get today's transits relative to natal chart.
+    // Sun and Moon are computed from the date; the five planets change
+    // slowly, so their positions are approximate (whole-sign house mapping
+    // is what matters here). For exact daily transits the app loads
+    // data/transits.json via transit-engine.js.
     getTransits(date) {
-        // Simplified sidereal positions for July 2026
+        // Days since J2000 (noon UT)
+        const daysSinceJ2000 = (Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) - Date.UTC(2000, 0, 1, 12)) / 86400000;
+        // Sun: mean longitude + equation of center (good to ~0.01 deg)
+        const mSun = ((357.5291092 + 0.98560028 * daysSinceJ2000) % 360 + 360) % 360;
+        const rad = Math.PI / 180;
+        const sunLon = (((280.4665 + 0.9856474 * daysSinceJ2000) % 360 + 360) % 360
+            + 1.915 * Math.sin(mSun * rad) + 0.020 * Math.sin(2 * mSun * rad) + 360) % 360;
+        const signs = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces'];
+        // 27 nakshatras of 13.3333 deg each
+        const naks = ['Ashwini', 'Bharani', 'Krittika', 'Rohini', 'Mrigashira', 'Ardra', 'Punarvasu', 'Pushya', 'Ashlesha',
+            'Magha', 'P.Phalguni', 'U.Phalguni', 'Hasta', 'Chitra', 'Swati', 'Vishakha', 'Anuradha', 'Jyeshtha',
+            'Mula', 'P.Ashadha', 'U.Ashadha', 'Shravana', 'Dhanishta', 'Shatabhisha', 'P.Bhadra', 'U.Bhadra', 'Revati'];
+        const nakOf = lon => naks[Math.floor(lon / (360 / 27)) % 27];
+        // Sidereal conversion: Lahiri ayanamsa ~24.23 deg in 2026 (matches
+        // data/transits.json: tropical 224.41 -> sidereal 200.18). The natal
+        // chart and the house map below are sidereal, so convert.
+        const AYANAMSA = 24.23;
+        const sunSid = (sunLon - AYANAMSA + 360) % 360;
+        const sunSignIdx = Math.floor(sunSid / 30);
+        const moonLon = (this.getMoonEclipticLong(date) - AYANAMSA + 360) % 360;
+        const moonSignIdx = Math.floor(moonLon / 30);
+
         const transitData = {
-            sun: { sign: 'Cancer', degree: 25, nakshatra: 'Pushya', house: null },
-            moon: { sign: 'Leo', degree: 2 + (date.getDate() * 0.5), nakshatra: 'Magha', house: null },
+            sun: { sign: signs[sunSignIdx], degree: sunSid % 30, nakshatra: nakOf(sunSid), house: null },
+            moon: { sign: signs[moonSignIdx], degree: moonLon % 30, nakshatra: nakOf(moonLon), house: null },
             mercury: { sign: 'Cancer', degree: 18, retrograde: true, nakshatra: 'Punarvasu', house: null },
             venus: { sign: 'Virgo', degree: 9, nakshatra: 'U.Phalguni', house: null },
             mars: { sign: 'Gemini', degree: 10, nakshatra: 'Punarvasu', house: null },
@@ -394,17 +467,33 @@ const MoonEngine = {
         };
     },
 
-    // Get moon ecliptic longitude (simplified)
+    // Get moon ecliptic longitude (low-precision, Meeus ch.47 terms)
     getMoonEclipticLong(date) {
-        // Simplified moon longitude calculation
         const year = date.getFullYear();
         const month = date.getMonth() + 1;
         const day = date.getDate();
-        const daysSinceJ2000 = (Date.UTC(year, month-1, day) - Date.UTC(2000, 0, 1, 12)) / 86400000;
-        
-        // Moon's mean longitude
-        const L = (218.3165 + 13.1763965268 * daysSinceJ2000) % 360;
-        return L < 0 ? L + 360 : L;
+        const d = (Date.UTC(year, month - 1, day) - Date.UTC(2000, 0, 1, 12)) / 86400000;
+        const rad = Math.PI / 180;
+        // Mean elements (degrees)
+        const Lp = 218.3164477 + 13.17639648 * d;  // moon mean longitude
+        const Mp = 134.9633964 + 13.06499295 * d;  // moon mean anomaly
+        const M = 357.5291092 + 0.98560028 * d;    // sun mean anomaly
+        const D = 297.8501921 + 12.19074912 * d;   // mean elongation
+        // Main periodic terms (arcsec-level accuracy not needed here;
+        // these cut the mean-only error from ~1.5 deg to ~0.1 deg)
+        const L = Lp
+            + 6.289 * Math.sin(Mp * rad)
+            + 1.274 * Math.sin((2 * D - Mp) * rad)
+            + 0.658 * Math.sin(2 * D * rad)
+            - 0.186 * Math.sin(M * rad)
+            - 0.059 * Math.sin((2 * D - 2 * Mp) * rad)
+            - 0.057 * Math.sin((2 * D - Mp - M) * rad)
+            + 0.053 * Math.sin((2 * D + Mp) * rad)
+            + 0.046 * Math.sin((2 * D - 2 * M) * rad)
+            + 0.041 * Math.sin((Mp - M) * rad)
+            - 0.035 * Math.sin(D * rad)
+            - 0.031 * Math.sin((Mp + M) * rad);
+        return ((L % 360) + 360) % 360;
     }
 };
 

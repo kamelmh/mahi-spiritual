@@ -85,8 +85,11 @@ const Utils = {
         return this.isSameDay(date, new Date());
     },
 
-    // Calculate moon phase (simplified)
+    // Calculate moon phase (delegates to MoonEngine when available)
     getMoonPhase(date = new Date()) {
+        if (window.MoonEngine && MoonEngine.calculatePhase) {
+            return MoonEngine.calculatePhase(date);
+        }
         const year = date.getFullYear();
         const month = date.getMonth() + 1;
         const day = date.getDate();

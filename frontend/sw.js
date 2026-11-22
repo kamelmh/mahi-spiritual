@@ -1,7 +1,7 @@
 // MAHI Spiritual System — Service Worker
 // Enables offline use after first visit
 
-const CACHE_NAME = 'mahi-spiritual-v8';
+const CACHE_NAME = 'mahi-spiritual-v9';
 const ASSETS = [
   '/',
   '/index.html',

@@ -18,11 +18,11 @@
     "6": { "planet": "Saturn", "surah": 50, "name": "Qaf", "theme": "Time, accountability, depth" }
   },
   "lunarDays": [
-    { "day": 1, "surahs": [2], "names": ["Al-Baqarah"], "verses": 286, "theme": "Foundation, law, covenant", "files": ["002.mp3"] },
+    { "day": 1, "surahs": [1, 2], "names": ["Al-Fatihah", "Al-Baqarah"], "verses": 293, "theme": "Opening + Foundation, law, covenant", "files": ["001.mp3", "002.mp3"] },
     { "day": 2, "surahs": [3], "names": ["Ali Imran"], "verses": 200, "theme": "Family, dialogue, unity", "files": ["003.mp3"] },
-    { "day": 3, "surahs": [4], "names": ["An-Nisa"], "verses": 177, "theme": "Women, justice, social order", "files": ["004.mp3"] },
+    { "day": 3, "surahs": [4], "names": ["An-Nisa"], "verses": 176, "theme": "Women, justice, social order", "files": ["004.mp3"] },
     { "day": 4, "surahs": [5], "names": ["Al-Ma'idah"], "verses": 120, "theme": "Food, fulfillment, completion", "files": ["005.mp3"] },
-    { "day": 5, "surahs": [6], "names": ["Al-An'am"], "verses": 166, "theme": "Cattle, unity, divine signs", "files": ["006.mp3"] },
+    { "day": 5, "surahs": [6], "names": ["Al-An'am"], "verses": 165, "theme": "Cattle, unity, divine signs", "files": ["006.mp3"] },
     { "day": 6, "surahs": [7], "names": ["Al-A'raf"], "verses": 206, "theme": "Heights, Noah, Moses, Jesus", "files": ["007.mp3"] },
     { "day": 7, "surahs": [8, 9], "names": ["Al-Anfal", "At-Tawbah"], "verses": 204, "theme": "Battle, repentance (no Bismillah link)", "files": ["008.mp3", "009.mp3"] },
     { "day": 8, "surahs": [10, 11], "names": ["Yunus", "Hud"], "verses": 232, "theme": "Prophets, patience, signs", "files": ["010.mp3", "011.mp3"] },
@@ -42,7 +42,7 @@
     { "day": 22, "surahs": [45, 46, 47, 48, 49], "names": ["Al-Jathiyah", "Al-Ahqaf", "Muhammad", "Al-Fath", "Al-Hujurat"], "verses": 157, "theme": "Crouching, wind, Muhammad, victory, rooms", "files": ["045.mp3", "046.mp3", "047.mp3", "048.mp3", "049.mp3"] },
     { "day": 23, "surahs": [50, 51, 52, 53, 54], "names": ["Qaf", "Adh-Dhariyat", "At-Tur", "An-Najm", "Al-Qamar"], "verses": 271, "theme": "Qaf, winds, mount, star, moon — starlight replaces moonlight", "files": ["050.mp3", "051.mp3", "052.mp3", "053.mp3", "054.mp3"] },
     { "day": 24, "surahs": [55, 56, 57, 58], "names": ["Ar-Rahman", "Al-Waqi'ah", "Al-Hadid", "Al-Mujadilah"], "verses": 225, "theme": "Mercy, event, iron, pleading", "files": ["055.mp3", "056.mp3", "057.mp3", "058.mp3"] },
-    { "day": 25, "surahs": [59, 60, 61, 62, 63, 64, 65, 66, 67, 68], "names": ["Al-Hashr", "Al-Mumtahanah", "As-Saff", "Al-Jumu'ah", "Al-Munafiqun", "At-Taghabun", "At-Talaq", "At-Tahrim", "Al-Mulk", "Al-Qalam"], "verses": 187, "theme": "Gathering, testing, row, Friday, hypocrites, divorce, prohibition, sovereignty, pen", "files": ["059.mp3", "060.mp3", "061.mp3", "062.mp3", "063.mp3", "064.mp3", "065.mp3", "066.mp3", "067.mp3", "068.mp3"] },
+    { "day": 25, "surahs": [59, 60, 61, 62, 63, 64, 65, 66, 67, 68], "names": ["Al-Hashr", "Al-Mumtahanah", "As-Saff", "Al-Jumu'ah", "Al-Munafiqun", "At-Taghabun", "At-Talaq", "At-Tahrim", "Al-Mulk", "Al-Qalam"], "verses": 197, "theme": "Gathering, testing, row, Friday, hypocrites, divorce, prohibition, sovereignty, pen", "files": ["059.mp3", "060.mp3", "061.mp3", "062.mp3", "063.mp3", "064.mp3", "065.mp3", "066.mp3", "067.mp3", "068.mp3"] },
     { "day": 26, "surahs": [69, 70, 71, 72, 73, 74], "names": ["Al-Haqqah", "Al-Ma'arij", "Nuh", "Al-Jinn", "Al-Muzzammil", "Al-Muddaththir"], "verses": 228, "theme": "Reality, ascents, Noah, jinn, wrapped, cloaked", "files": ["069.mp3", "070.mp3", "071.mp3", "072.mp3", "073.mp3", "074.mp3"] },
     { "day": 27, "surahs": [75, 76, 77, 78, 79], "names": ["Al-Qiyamah", "Al-Insan", "Al-Mursalat", "An-Naba", "An-Nazi'at"], "verses": 207, "theme": "Resurrection, human, sent, news, draggers", "files": ["075.mp3", "076.mp3", "077.mp3", "078.mp3", "079.mp3"] },
     { "day": 28, "surahs": [80, 81, 82, 83, 84, 85, 86, 87, 88], "names": ["Abasa", "At-Takwir", "Al-Infitar", "Al-Mutaffifin", "Al-Inshiqaq", "Al-Buruj", "At-Tariq", "Al-A'la", "Al-Ghashiyah"], "verses": 235, "theme": "Frowned, shatter, split, defrauders, cleave, mansions, nightcomer, Most High, overwhelming", "files": ["080.mp3", "081.mp3", "082.mp3", "083.mp3", "084.mp3", "085.mp3", "086.mp3", "087.mp3", "088.mp3"] },

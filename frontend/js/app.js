@@ -515,6 +515,7 @@ function showEmergencyPractice(emotion){
 function closeModal(){ const m=$('emergencyModal'); if(m)m.classList.remove('active'); }
 
 function getMoonPhase(date){
+    if(window.MoonEngine&&MoonEngine.calculatePhase){const p=MoonEngine.calculatePhase(date);return{name:p.name,icon:p.emoji,cycle:p.phase};}
     const y=date.getFullYear(),m=date.getMonth()+1,d=date.getDate();
     const c=Math.floor(365.25*y),e=Math.floor(30.6*m),jd=c+e+d-694039.09;
     const phase=jd/29.5305882,cycle=phase-Math.floor(phase);
