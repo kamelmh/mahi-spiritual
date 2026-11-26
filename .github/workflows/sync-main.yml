@@ -1,0 +1,29 @@
+name: Sync main with master
+
+# Netlify deploys from `main`, but development happens on `master`.
+# Without this, a push to master never reaches the live site.
+# Pushes made with GITHUB_TOKEN do not trigger other workflows, so this
+# does not cause a second deploy run for `main`.
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-main
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fast-forward main to master
+        run: git push origin HEAD:main
