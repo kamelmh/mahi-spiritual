@@ -552,10 +552,8 @@ def calculate_full_chart(name: str, year: int, month: int, day: int, hour: int =
     # Calculate IC (Imum Coeli — opposite MC)
     mc_cusp = mc_data.get("cusp_degree", 0)
     ic_cusp = (mc_cusp + 180) % 360
-    ic_sign, ic_deg = get_sign(ic_cusp) if 'get_sign' in dir() else ("Unknown", 0)
     # Use the module-level get_sign
-    from engine import get_sign as _get_sign
-    ic_sign, ic_deg = _get_sign(ic_cusp)
+    ic_sign, ic_deg = get_sign(ic_cusp)
 
     # Calculate DSC (Descendant — opposite ASC)
     asc_cusp = asc_data.get("cusp_degree", 0)
