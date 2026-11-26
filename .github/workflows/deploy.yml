@@ -1,8 +1,11 @@
 name: Build and Deploy to GitHub Pages
 
+# Legacy GitHub Pages deploy. Production is Netlify (mahi-spiritual.netlify.app).
+# Automatic triggers were removed on 2026-11-26: the workflow duplicated the
+# Netlify build on every push and its `main` runs failed at the Pages deploy
+# step, sending "Run failed" emails. Kept for manual reference; run it from
+# the Actions tab with "Run workflow" if ever needed.
 on:
-  push:
-    branches: [master, main]
   workflow_dispatch:
 
 permissions:

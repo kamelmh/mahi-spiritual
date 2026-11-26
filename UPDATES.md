@@ -7,6 +7,12 @@ When finishing work, append an entry below.
 
 ## Recent Changes
 
+### 2026-11-26 - Legacy GitHub Pages workflow disabled (manual dispatch only)
+- **What:** `.github/workflows/deploy.yml` no longer triggers on push to `master`/`main`; only `workflow_dispatch` remains. The file is kept for reference and can still be run manually from the Actions tab.
+- **Why:** Production is Netlify (`main`). The workflow duplicated the Netlify build on every push, and its `main` runs failed at the Pages deploy step (e.g. run 45811991304), producing "Run failed" emails. The built-in `pages-build-deployment` runs and the legacy Pages site settings were left untouched.
+- **Verification:** after this commit, a push should start only the `Sync main with master` workflow - no `Build and Deploy to GitHub Pages` run.
+- **Files:** `.github/workflows/deploy.yml`, `UPDATES.md`.
+
 ### 2026-11-26 - Auto-sync workflow: every `master` push now fast-forwards `main` (Netlify deploys automatically)
 - **What:** Added `.github/workflows/sync-main.yml` - on every push to `master` (plus manual dispatch) it checks out with full history and runs `git push origin HEAD:main` with the built-in `GITHUB_TOKEN` (`permissions: contents: write`, `concurrency: sync-main`). Pushes made with `GITHUB_TOKEN` do not trigger other workflows, so `deploy.yml` does not run twice for the same commit.
 - **Why:** Netlify's production branch is `main`, while development happens on `master`; before this a `master`-only push silently left the live site stale (see entry below).
