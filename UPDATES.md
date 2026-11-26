@@ -7,6 +7,17 @@ When finishing work, append an entry below.
 
 ## Recent Changes
 
+### 2026-11-26 - Oumkeltoum Aug 8 data synced to LifeWorkspace/Drive; stale KARMIC table row fixed
+- **What:**
+  - **LifeWorkspace/Drive** (`C:\Users\Admin\My Drive\LifeWorkspace`, also reachable as the `projects\LifeWorkspace` junction) updated from the repo's authoritative Aug 8 chart:
+    - `Family/OUMKELTOUM_CHART.md` replaced with `docs/family/OUMKELTOUM_CHART.md` (engine positions + Version A history banners).
+    - `Family/FAMILY_TRUTH_TABLE.md`: Oumkeltoum block now **Aug 8** - ASC Libra 3°46' (Chitra P4), Sun Cancer 21°53' (Ashlesha P2), Moon **Leo 5°49'** (Magha P2), Mercury Cancer 16°52', Venus Virgo 7°07', Mars **Gemini 0°42'** (Mrigashira P3), Jupiter Libra 12°59', Saturn Aquarius 16°59' (R), Rahu/Ketu 25°41'; houses H1 Lib (Jupiter+Rahu), H5 Aq (Saturn), H7 Ari (Ketu), H9 Gem (Mars), H10 Can (Sun+Mercury), H11 Leo (Moon), H12 Vir (Venus). The old "DATE CONFLICT - do not silently change" note is replaced by the resolved note.
+    - `Family/FAMILY_KARMIC_PATTERNS.md`, `FAMILY_ASTROLOGY_REPORT.md`, `COMPREHENSIVE_INTEGRATION.md`, `ELABORATION.md`: stale Oumkeltoum rows/claims corrected (Moon Leo, Mars Gemini, Jupiter Libra); retractions struck through with the reason inline.
+  - **Repo:** `docs/family/FAMILY_KARMIC_PATTERNS.md` "Family at a Glance" row corrected - it still had Libra ~0°, Cancer 18°04', Gemini 12°49', Cancer 8°38' despite the file's later note saying Aug 8 was resolved.
+- **Verification:** grep over the whole `12_Astrology` tree finds no live old values; remaining matches are struck-through retractions or Version A sections under explicit SUPERSEDED banners. `astro-spiritual.json` was left untouched - it is a historical chat export (info/messages), not live data.
+- **Files:** `docs/family/FAMILY_KARMIC_PATTERNS.md`, `UPDATES.md`; external: 6 files under `My Drive/LifeWorkspace/12_Astrology/`.
+- **Notes:** `projects\LifeWorkspace` is a **junction** to `My Drive\LifeWorkspace`, so there is one physical copy and the edits are already in Google Drive. Remaining stale Version-A blocks live under `astrologyworkspace/AstrologyWorkspace/charts/FAMILY/` - most carry SUPERSEDED banners, but `EXPANDED_FAMILY_ANALYSIS.md` L149 still labels the Aug 4 values "Confirmed Placements (engine 2026-10-06)"; flagged, not edited in this pass.
+
 ### 2026-11-26 - Legacy GitHub Pages workflow disabled (manual dispatch only)
 - **What:** `.github/workflows/deploy.yml` no longer triggers on push to `master`/`main`; only `workflow_dispatch` remains. The file is kept for reference and can still be run manually from the Actions tab.
 - **Why:** Production is Netlify (`main`). The workflow duplicated the Netlify build on every push, and its `main` runs failed at the Pages deploy step (e.g. run 45811991304), producing "Run failed" emails. The built-in `pages-build-deployment` runs and the legacy Pages site settings were left untouched.

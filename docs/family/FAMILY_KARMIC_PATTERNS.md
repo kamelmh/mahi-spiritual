@@ -17,7 +17,7 @@
 | **Kheireddine** | Pisces 5°43' | Virgo 17°58' (Hasta P3) | Capricorn 0°20' (11th) | Libra 2°04' (8th) | The Builder |
 | **Ikram** | Virgo 8°50' | Leo 21°36' | Pisces 16°47' (7th) | Leo 6°31' (12th) | The Healer |
 | **Ghofran** | Leo 16°47' | Virgo 10°20' (Hasta P1) | Cancer 8°31' (12th) | Virgo 7°19' (2nd) | The Nurturer |
-| **Oumkeltoum** | Libra ~0° (noon, on cusp) | Cancer 18°04' | Gemini 12°49' | Cancer 8°38' (10th) | The Stepmother |
+| **Oumkeltoum** | Libra 3°46' (noon, provisional) | Cancer 21°53' | Leo 5°49' | Cancer 16°52' (10th) | The Stepmother |
 | **Sara (A)** | Taurus 19°06' | Taurus 9°28' | Cancer 4°16' (engine) | Aries 15°48' | The Step-Aunt |
 
 **Key observation (corrected):** The old "three siblings share Virgo rising" claim is **false** — engine ascendants are Kheireddine Pisces, Ikram Virgo, Ghofran Leo. Only Ikram rises Virgo. The genuine Virgo thread is planetary instead: Kheireddine's and Ghofran's Suns both sit in Virgo (both in Hasta), Kamel's Moon and Rahu are in Virgo, and Kamel's Moon shares Uttara Phalguni with Father's Moon. The family operates through a Virgo *field* — analysis, service, craft — but not through Virgo *rising* in three charts.
