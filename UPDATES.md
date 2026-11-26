@@ -7,6 +7,18 @@ When finishing work, append an entry below.
 
 ## Recent Changes
 
+### 2026-11-26 - Deploy pipeline fixed; live site current again (Netlify tracks `main`, not `master`)
+- **What:**
+  - **Root cause 1 (build failure):** `backend/engine.py` `calculate_full_chart()` still contained a leftover `from engine import get_sign as _get_sign` (plus a stray `_get_sign` call). Under `python -m backend.generate` there is no top-level `engine` module, so every build (GitHub Actions and Netlify) died at "Generate chart data" with `ModuleNotFoundError`, and the previous deploy stayed live. Fixed by calling the module-level `get_sign` directly.
+  - **Root cause 2 (deploy never triggered):** the Netlify production branch is **`main`**, which was 16 commits behind `master`. The live `transits.json` was dated **2026-08-28**, matching `main`'s last commit - pushes to `master` never reached Netlify. Fast-forwarded `main` to `master` (`87908f2..9a87476`); future pushes must update both branches (or add an auto-sync workflow).
+- **Verification:**
+  - GitHub Actions "Build and Deploy to GitHub Pages" run **45809831788 - success (29s)**.
+  - Live site verified: `js/lunar.js` now has day 1 = Al-Fatihah (1) + Al-Baqarah (2), no "of 29.5"; `sw.js` cache **v9**; `transits.json` date **2026-11-26** (build regenerated data); `ruqya.html` uses `css/style.css`.
+  - In-page check (main world): `MoonEngine` loaded, `getLunarDay` = **16**, `getHijriDate` = **16 Jumada al-Thani 1448**; today's recitation = **Al-Furqan (25) + Ash-Shu'ara (26), 304 verses** (Hosein day 16).
+  - Console: only pre-existing noise (notifications JSON fetch falls back to index.html; manifest icon-192 warning).
+- **Files:** `backend/engine.py`, `UPDATES.md`.
+- **Notes:** GitHub Pages (`kamelmh.github.io/mahi-spiritual`) is configured as a **legacy** branch build serving the repo root, so it 404s - the custom Pages workflow artifact is not used. Production is Netlify only. If `main` drifts again, the site silently freezes; consider adding a `master -> main` sync workflow.
+
 ### 2026-11-22 - Lunar engine rebuilt + verified vs Swiss Ephemeris; 30-day plan corrected to Hosein's book; ruqya.html CSS typo fixed
 - **What:**
   - **`moon-engine.js` rebuilt:** `getHijriDate` now uses a verified 13-row 1448 AH month-start table (1 Muharram 1448 = 2026-06-16, 1 Safar = 2026-07-15, cross-checked against the aladhan API) plus a Kuwaiti tabular fallback (`_tabularHijri` rewritten - the old port returned garbage: month 180 / year 1433). `getLunarDay` now returns `getHijriDate(date).day` (single source of truth, label "of 30"). `calculatePhase` reference fixed to **JD 2461235.906** (new moon 2026-07-14 09:44 UT, verified by Swiss Ephemeris elongation 0.004 deg) and the missing Gregorian correction term **B** added to the JD formula (the old 2461249.5 "worked" only because both sides were off by ~13 days). `getMoonEclipticLong` upgraded to the Meeus ch.47 series. `getTransits` replaced the fake `moon degree = 2 + date.getDate()*0.5` with computed Sun/Moon (equation of centre for the Sun, 27 real nakshatra names, Lahiri ayanamsa 24.23 deg to match `transits.json`).
