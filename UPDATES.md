@@ -7,6 +7,13 @@ When finishing work, append an entry below.
 
 ## Recent Changes
 
+### 2026-11-26 - Auto-sync workflow: every `master` push now fast-forwards `main` (Netlify deploys automatically)
+- **What:** Added `.github/workflows/sync-main.yml` - on every push to `master` (plus manual dispatch) it checks out with full history and runs `git push origin HEAD:main` with the built-in `GITHUB_TOKEN` (`permissions: contents: write`, `concurrency: sync-main`). Pushes made with `GITHUB_TOKEN` do not trigger other workflows, so `deploy.yml` does not run twice for the same commit.
+- **Why:** Netlify's production branch is `main`, while development happens on `master`; before this a `master`-only push silently left the live site stale (see entry below).
+- **Verification:** `gh auth refresh --scopes workflow` re-authorized (the CLI token previously lacked the `workflow` scope, so the first push was rejected). Run **45847770833 - success (7s)** fast-forwarded `main` `3c40245..869bf18`; `git ls-remote` shows `master` = `main` = `869bf18`. This `UPDATES.md` commit is the end-to-end test: it should sync `main` and trigger a Netlify build without touching `main` by hand.
+- **Files:** `.github/workflows/sync-main.yml`, `UPDATES.md`.
+- **Notes:** Never commit directly to `main` - the next `master` sync will overwrite it; always commit on `master`. The legacy GitHub Pages workflow still runs on both branches and still fails; it does not affect Netlify.
+
 ### 2026-11-26 - Deploy pipeline fixed; live site current again (Netlify tracks `main`, not `master`)
 - **What:**
   - **Root cause 1 (build failure):** `backend/engine.py` `calculate_full_chart()` still contained a leftover `from engine import get_sign as _get_sign` (plus a stray `_get_sign` call). Under `python -m backend.generate` there is no top-level `engine` module, so every build (GitHub Actions and Netlify) died at "Generate chart data" with `ModuleNotFoundError`, and the previous deploy stayed live. Fixed by calling the module-level `get_sign` directly.
