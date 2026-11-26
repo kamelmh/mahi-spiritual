@@ -558,7 +558,7 @@ def calculate_full_chart(name: str, year: int, month: int, day: int, hour: int =
     # Calculate DSC (Descendant — opposite ASC)
     asc_cusp = asc_data.get("cusp_degree", 0)
     dsc_cusp = (asc_cusp + 180) % 360
-    dsc_sign, dsc_deg = _get_sign(dsc_cusp)
+    dsc_sign, dsc_deg = get_sign(dsc_cusp)
 
     # Build chart summary
     chart = {
