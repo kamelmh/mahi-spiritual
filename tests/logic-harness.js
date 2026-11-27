@@ -223,7 +223,7 @@ ok(plan.findIndex(p => p.surah.indexOf('Al-Baqarah') !== -1) === 0, 'Al-Baqarah 
 
 // ─── SW cache bumped ───
 const sw = fs.readFileSync(path.join(__dirname, '..', 'frontend', 'sw.js'), 'utf8');
-ok(/mahi-spiritual-v9/.test(sw), 'SW cache v9');
+ok(/mahi-spiritual-v10/.test(sw), 'SW cache v10');
 
 // ─── package / regenerate scripts parse ───
 // already node --check'd externally

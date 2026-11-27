@@ -2865,7 +2865,7 @@
         // Init new modules after DOM ready
         document.addEventListener('DOMContentLoaded', () => {
             if (window.AudioPlayer) AudioPlayer.init();
-            if (window.QuranAudio) QuranAudio.init();
+            if (window.QuranAudio) QuranAudio.init({ controls: false });
             if (window.HifdhEngine) HifdhEngine.init();
             if (window.QuranProgression) QuranProgression.init();
             if (window.QuranAIStudy) QuranAIStudy.init();

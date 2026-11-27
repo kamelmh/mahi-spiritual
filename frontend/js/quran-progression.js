@@ -443,3 +443,5 @@ const QuranProgression = (() => {
     init: load,
   };
 })();
+
+window.QuranProgression = QuranProgression;

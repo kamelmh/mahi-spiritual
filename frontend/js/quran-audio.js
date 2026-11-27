@@ -79,9 +79,11 @@ const QuranAudio = (() => {
     }
   }
 
-  // --- Build Al Quran Cloud audio URL ---
+  // --- Build everyayah.com audio URL (per-ayah, Hafs an Asim) ---
   function getAudioUrl(surah, ayah) {
-    return `https://cdn.islamic.network/quran/audio/128/ar.alafasy/${surah}.mp3`;
+    const s = String(surah).padStart(3, '0');
+    const a = String(ayah).padStart(3, '0');
+    return `https://everyayah.com/data/Alafasy_128kbps/${s}${a}.mp3`;
   }
 
   // --- Format time ---
@@ -118,6 +120,7 @@ const QuranAudio = (() => {
 
   // --- Audio engine ---
   function initAudio() {
+    if (audio) return;
     audio = new Audio();
     audio.preload = 'metadata';
     audio.volume = volume;
@@ -169,6 +172,23 @@ const QuranAudio = (() => {
       updatePlayBtn();
     };
     window.speechSynthesis.speak(utter);
+  }
+
+  // --- Display-only helpers (used when another engine owns transport) ---
+  async function showAyah(surah, ayah) {
+    currentSurah = surah;
+    currentAyah = ayah;
+    await loadAyah(surah, ayah);
+    updateDisplay();
+    save();
+  }
+
+  function setProgress(currentTime, duration) {
+    if (el.progressFill && duration) {
+      el.progressFill.style.width = `${(currentTime / duration) * 100}%`;
+    }
+    if (el.currentTime) el.currentTime.textContent = fmt(currentTime);
+    if (el.duration) el.duration.textContent = fmt(duration);
   }
 
   // --- Controls ---
@@ -345,6 +365,7 @@ const QuranAudio = (() => {
   }
 
   function updatePlayBtn() {
+    if (!ownsControls) return;
     if (el.playBtn) el.playBtn.textContent = isPlaying ? '⏸' : '▶';
   }
 
@@ -372,7 +393,7 @@ const QuranAudio = (() => {
   }
 
   // --- Event binding ---
-  function bind() {
+  function bind(options = {}) {
     el.surahSelect = document.getElementById('qa-surah');
     el.playBtn = document.getElementById('qa-play');
     el.pauseBtn = document.getElementById('qa-pause');
@@ -391,6 +412,9 @@ const QuranAudio = (() => {
     el.ayahRef = document.getElementById('qa-ref');
     el.ayahCount = document.getElementById('qa-ayah-count');
     el.playingInfo = document.getElementById('qa-playing-info');
+
+    // UI-only mode: another engine (QuranAudioEngine) drives the transport
+    if (options.controls === false) return;
 
     el.playBtn?.addEventListener('click', () => isPlaying ? pause() : play());
     el.pauseBtn?.addEventListener('click', pause);
@@ -600,10 +624,16 @@ const QuranAudio = (() => {
   }
 
   // --- Public API ---
-  async function init() {
+  let initialized = false;
+  let ownsControls = true;
+  async function init(options = {}) {
+    if (initialized) return;
+    initialized = true;
+    ownsControls = options.controls !== false;
     load();
-    initAudio();
-    bind();
+    // controls:false = UI/data only; the Repetition Engine owns transport
+    if (options.controls !== false) initAudio();
+    bind(options);
     await fetchSurahList();
     populateSurahSelect();
     if (el.volumeSlider) el.volumeSlider.value = Math.round(volume * 100);
@@ -621,6 +651,8 @@ const QuranAudio = (() => {
     prevAyah,
     toggleRepeat,
     setVolume,
+    showAyah,
+    setProgress,
     loadSurah: loadSurahFromAudio,
     dhikrAdd,
     dhikrReset,
@@ -631,3 +663,5 @@ const QuranAudio = (() => {
     get isPlaying() { return isPlaying; },
   };
 })();
+
+window.QuranAudio = QuranAudio;

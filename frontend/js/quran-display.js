@@ -894,3 +894,5 @@ const QuranDisplay = (() => {
     JUZ_RANGES,
   };
 })();
+
+window.QuranDisplay = QuranDisplay;

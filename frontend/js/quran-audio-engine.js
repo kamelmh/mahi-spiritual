@@ -9,7 +9,7 @@
  * - Sleep/background continuous mode
  * - Multiple renowned qari support
  * 
- * Audio sources: everyayah.com (per-ayah), mp3quran.net (per-surah), cdn.islamic.network
+ * Audio sources: everyayah.com (per-ayah), mp3quran.net CDN (per-surah)
  */
 const QuranAudioEngine = (() => {
   'use strict';
@@ -20,64 +20,63 @@ const QuranAudioEngine = (() => {
       id: 'alafasy',
       name: 'Mishary Rashid Alafasy',
       shortName: 'Alafasy',
-      ayahBase: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy',
-      surahBase: 'https://server8.mp3quran.net/afs',
+      ayahBase: 'https://everyayah.com/data/Alafasy_128kbps',
+      surahBase: 'https://cdn.mp3quran.net/audio/mishary-alafasy/r1',
       quality: 'high',
     },
       basit: {
       id: 'basit',
       name: 'Abdul Basit Abdul Samad (Murattal)',
       shortName: 'Abdul Basit',
-      ayahBase: 'https://cdn.islamic.network/quran/audio/128/ar.abdulbasitmurattal',
-      surahBase: 'https://server8.mp3quran.net/abdulbasitmurattal',
+      ayahBase: 'https://everyayah.com/data/Abdul_Basit_Murattal_192kbps',
+      surahBase: 'https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r3',
       quality: 'high',
     },
     muaiqly: {
       id: 'muaiqly',
       name: 'Maher Al Muaiqly',
       shortName: 'Muaiqly',
-      ayahBase: 'https://cdn.islamic.network/quran/audio/128/ar.muaiqly',
-      surahBase: 'https://server8.mp3quran.net/muaiqly',
+      ayahBase: 'https://everyayah.com/data/MaherAlMuaiqly128kbps',
+      surahBase: 'https://cdn.mp3quran.net/audio/maher-muaiqly/r1',
       quality: 'high',
     },
     minshawi: {
       id: 'minshawi',
       name: 'Muhammad Siddiq Al-Minshawi',
       shortName: 'Minshawi',
-      ayahBase: 'https://cdn.islamic.network/quran/audio/128/ar.minshawi',
-      surahBase: 'https://server8.mp3quran.net/minshawi',
+      ayahBase: 'https://everyayah.com/data/Minshawy_Murattal_128kbps',
+      surahBase: 'https://cdn.mp3quran.net/audio/muhammad-minshawi/r1',
       quality: 'medium',
     },
     husary: {
       id: 'husary',
       name: 'Mahmoud Khalil Al-Husary',
       shortName: 'Husary',
-      ayahBase: 'https://cdn.islamic.network/quran/audio/128/ar.husary',
-      surahBase: 'https://server8.mp3quran.net/husary',
+      ayahBase: 'https://everyayah.com/data/Husary_128kbps',
+      surahBase: 'https://cdn.mp3quran.net/audio/mahmoud-husary/r1',
       quality: 'medium',
     },
     ajmee: {
       id: 'ajmee',
       name: 'Saad Al-Ghamdi',
       shortName: 'Al-Ghamdi',
-      ayahBase: 'https://cdn.islamic.network/quran/audio/128/ar.ahmedajamy',
-      surahBase: 'https://server8.mp3quran.net/ahmedajamy',
+      ayahBase: 'https://everyayah.com/data/Ghamadi_40kbps',
+      surahBase: 'https://cdn.mp3quran.net/audio/saad-ghamdi/r1',
       quality: 'high',
     },
     radwaan: {
       id: 'radwaan',
-      name: 'Muhammad Radwan',
-      shortName: 'Radwan',
-      ayahBase: 'https://cdn.islamic.network/quran/audio/128/ar.muhammadjibril',
-      surahBase: 'https://server8.mp3quran.net/jbr',
+      name: 'Muhammad Jibreel',
+      shortName: 'Jibreel',
+      ayahBase: 'https://everyayah.com/data/Muhammad_Jibreel_128kbps',
+      surahBase: 'https://cdn.mp3quran.net/audio/muhammad-jibreel/r1',
       quality: 'high',
     },
     hafsan_asim: {
       id: 'hafsan_asim',
       name: 'Maher Al Muaiqly (Hafs an Asim)',
-      shortName: 'Muaiqly-Local',
-      local: true,
-      audioBase: 'audio/hafs-an-asim/',
+      shortName: 'Muaiqly',
+      surahBase: 'https://server11.mp3quran.net/maher',
       quality: 'high',
     },
   };
@@ -93,9 +92,6 @@ const QuranAudioEngine = (() => {
   function getSurahAudioUrl(surah, reciterId = 'alafasy') {
     const reciter = RECITERS[reciterId] || RECITERS.alafasy;
     const s = String(surah).padStart(3, '0');
-    if (reciter.local) {
-      return `${reciter.audioBase}${s}.mp3`;
-    }
     return `${reciter.surahBase}/${s}.mp3`;
   }
 
@@ -169,6 +165,8 @@ const QuranAudioEngine = (() => {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) state = { ...state, ...JSON.parse(raw) };
+      // A reload never resumes audio; never restore a stale "playing" flag.
+      state.isPlaying = false;
     } catch (_) {}
   }
 
@@ -334,6 +332,7 @@ const QuranAudioEngine = (() => {
   function play() {
     state.isPlaying = true;
     playCurrentAyah();
+    notifyStateChange();
   }
 
   function pause() {
@@ -601,3 +600,5 @@ const QuranAudioEngine = (() => {
     init: () => { load(); initAudio(); },
   };
 })();
+
+window.QuranAudioEngine = QuranAudioEngine;

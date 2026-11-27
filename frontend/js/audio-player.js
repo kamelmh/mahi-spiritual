@@ -6,9 +6,9 @@
   'use strict';
 
   const RECITERS = [
-    { id: 'alafasy', name: 'Mishary Rashid Alafasy', server: 'server12.mp3quran.net', folder: 'afs' },
-    { id: 'abdulbasit', name: 'Abdul Basit Abdul Samad', server: 'server7.mp3quran.net', folder: 'abdulbasit' },
-    { id: 'maher', name: 'Maher Al Muaiqly', server: 'server11.mp3quran.net', folder: 'maher' }
+    { id: 'alafasy', name: 'Mishary Rashid Alafasy', server: 'cdn.mp3quran.net', folder: 'audio/mishary-alafasy/r1' },
+    { id: 'abdulbasit', name: 'Abdul Basit Abdul Samad', server: 'cdn.mp3quran.net', folder: 'audio/abdulbasit-abdulsamad/r3' },
+    { id: 'maher', name: 'Maher Al Muaiqly', server: 'cdn.mp3quran.net', folder: 'audio/maher-muaiqly/r1' }
   ];
 
   const STORAGE_KEY = 'quran-audio-player-state';

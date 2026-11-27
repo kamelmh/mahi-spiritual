@@ -1,7 +1,7 @@
 {
   "method": "Imran Hosein - Quran and Moon",
   "reciter": "Hafs an Asim",
-  "audioBase": "audio/hafs-an-asim/",
+  "audioBase": "https://server11.mp3quran.net/maher/",
   "rule": "NEVER chop a Surah — read complete chapters",
   "dailyCore": {
     "yunusDhikr": { "surah": 21, "ayah": 87, "count_waxing": 100, "count_waning": 50, "arabic": "لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ", "transliteration": "La ilaha illa Anta, Subhanaka, inni kuntu min al-dhalimeen" },

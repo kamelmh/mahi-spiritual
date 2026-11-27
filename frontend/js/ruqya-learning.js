@@ -643,3 +643,5 @@ document.addEventListener('DOMContentLoaded', () => {
     RuqyaLearning.init();
   }
 });
+
+window.RuqyaLearning = RuqyaLearning;

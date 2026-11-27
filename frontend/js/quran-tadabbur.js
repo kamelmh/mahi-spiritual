@@ -531,3 +531,5 @@ const QuranTadabbur = (() => {
     init: load,
   };
 })();
+
+window.QuranTadabbur = QuranTadabbur;

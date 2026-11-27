@@ -75,7 +75,9 @@ function navigateTo(page){
         case 'progress': if(window.ProgressCharts)ProgressCharts.init(); break;
         case 'audio':
             if(window.AudioPlayer)AudioPlayer.init();
-            if(window.QuranAudio)QuranAudio.init();
+            // QuranAudio supplies the surah list + ayah text; the Repetition
+            // Engine owns transport so the two never play at the same time.
+            if(window.QuranAudio)QuranAudio.init({ controls: false });
             if(window.QuranAudioEngine){
                 QuranAudioEngine.init();
                 // Bridge main player controls to Repetition Engine
@@ -84,11 +86,22 @@ function navigateTo(page){
                 const engStop=document.getElementById('qa-stop');
                 const engPrev=document.getElementById('qa-prev');
                 const engNext=document.getElementById('qa-next');
+                const engVol=document.getElementById('qa-volume');
+                const engRepeat=document.getElementById('qa-repeat');
                 if(engPlay) engPlay.onclick=()=>QuranAudioEngine.togglePlay();
                 if(engPause) engPause.onclick=()=>QuranAudioEngine.pause();
                 if(engStop) engStop.onclick=()=>QuranAudioEngine.stop();
                 if(engPrev) engPrev.onclick=()=>QuranAudioEngine.prevAyah();
                 if(engNext) engNext.onclick=()=>QuranAudioEngine.nextAyah();
+                if(engVol) engVol.oninput=function(){ QuranAudioEngine.setVolume(parseInt(this.value,10)/100); };
+                const patterns=[[1],[3],[5],[3,7,10]];
+                let patternIdx=0;
+                if(engRepeat) engRepeat.onclick=function(){
+                    patternIdx=(patternIdx+1)%patterns.length;
+                    QuranAudioEngine.setRepeatPattern(patterns[patternIdx]);
+                    this.title='Repeat pattern: '+patterns[patternIdx].join('-')+'x';
+                    this.classList.toggle('active', patterns[patternIdx][0]>1);
+                };
                 // Sync display on state change
                 QuranAudioEngine.setOnStateChange((s)=>{
                     const ref=document.getElementById('qa-ref');
@@ -97,6 +110,16 @@ function navigateTo(page){
                     if(ref) ref.textContent=`Surah ${s.currentSurah}:${s.currentAyah}`;
                     if(cnt) cnt.textContent=`Ayah ${s.currentAyah} of ${s.rangeEnd||'?'}`;
                     if(btn) btn.textContent=s.isPlaying?'⏸':'▶';
+                });
+                // Live ayah text + progress
+                let lastAyahKey='';
+                QuranAudioEngine.setOnAyahChange((a)=>{
+                    const key=a.surah+':'+a.ayah;
+                    if(key!==lastAyahKey){
+                        lastAyahKey=key;
+                        if(window.QuranAudio) QuranAudio.showAyah(a.surah,a.ayah);
+                    }
+                    if(window.QuranAudio) QuranAudio.setProgress(a.currentTime,a.duration);
                 });
                 // Sync surah select to Engine
                 const sel=document.getElementById('qa-surah');

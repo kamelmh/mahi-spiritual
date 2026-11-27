@@ -989,7 +989,9 @@ document.head.appendChild(lunarStyleSheet);
 
 // ─── Lunar Audio Player — Full Manifest ────────────────────────
 const LunarAudio = (() => {
-    const AUDIO_BASE = 'audio/hafs-an-asim/';
+    // Streamed from mp3quran.net — the local MP3 mirror is gitignored, so a
+    // relative path 404s on the deployed site (Netlify serves index.html).
+    const AUDIO_BASE = 'https://server11.mp3quran.net/maher/';
     const STORAGE_KEY = 'lunar-audio-player';
     let audio = null;
     let progressInterval = null;
@@ -1140,7 +1142,12 @@ const LunarAudio = (() => {
 
     function onError() {
         console.warn('LunarAudio: error loading', audio?.src);
-        advanceQueue();
+        // Surface the failure instead of silently stopping (the old bug: a
+        // 404 returned index.html, so the player just sat at 0:00).
+        state.isPlaying = false;
+        state.currentName = 'Audio unavailable - check connection';
+        stopProgress();
+        updateUI();
     }
 
     function advanceQueue() {
@@ -1177,7 +1184,13 @@ const LunarAudio = (() => {
         ensureAudio();
         audio.src = AUDIO_BASE + file;
         audio.playbackRate = state.playbackRate;
-        audio.play().catch(() => {});
+        audio.play().catch((err) => {
+            if (err && err.name === 'NotAllowedError') {
+                state.isPlaying = false;
+                state.currentName = 'Tap play to start audio';
+                updateUI();
+            }
+        });
 
         state.totalPlayed++;
         startProgress();
@@ -1498,6 +1511,8 @@ const LunarAudio = (() => {
         getState: () => ({ ...state }),
     };
 })();
+
+window.LunarAudio = LunarAudio;
 
 // Initialize when DOM is ready
 document.addEventListener('DOMContentLoaded', () => {
