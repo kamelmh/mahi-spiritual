@@ -17,6 +17,7 @@ When finishing work, append an entry below.
 - **Verification:** `npm.cmd run test:all` -> **57 passed, 0 failed** (SW cache assertion updated to v10). Local browser: lunar day 17 played An-Naml (`0:03 / 20:12`, pause icon); Audio page played exactly one stream (`Alafasy_128kbps/001001.mp3`), with time/progress/ayah text updating and pause working; `quran-display`, `ruqya-learning` and `progress` pages render with no console errors.
 - **Files:** `frontend/js/lunar.js`, `frontend/js/quran-audio.js`, `frontend/js/quran-audio-engine.js`, `frontend/js/quran-display.js`, `frontend/js/quran-progression.js`, `frontend/js/quran-tadabbur.js`, `frontend/js/ruqya-learning.js`, `frontend/js/audio-player.js`, `frontend/js/app.js`, `frontend/data/lunar-recitation.json`, `frontend/sw.js`, `frontend/index.html`, `tests/logic-harness.js`, `UPDATES.md`.
 - **Notes:** the local 646 MB `frontend/audio/hafs-an-asim/` mirror is now unused; it is **left in place** (no deletion without explicit approval). SW cache bumped **v9 -> v10** so clients drop the old cached JS and the HTML responses cached under MP3 URLs.
+- **PWA icons:** `frontend/manifest.json` references `icons/icon-192.png` and `icons/icon-512.png`, but neither file existed in the repo, so an install to the home screen (required for Android/Chrome standalone use) would be blocked. Generated valid RGBA PNGs (dark background `#0a0a0f`, gold `#d4a574` disc, per theme) at `frontend/icons/`.
 
 ### 2026-11-26 - Oumkeltoum Aug 8 data synced to LifeWorkspace/Drive; stale KARMIC table row fixed
 - **What:**
