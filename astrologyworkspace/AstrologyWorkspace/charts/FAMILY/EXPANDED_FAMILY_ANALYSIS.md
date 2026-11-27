@@ -146,16 +146,16 @@
 ## OUMKELTOUM — Hellenistic Analysis
 
 **Birth:** ~~Unknown (~1975-1980)~~ **Aug 8, 1994** *(engine family.json; confirmed 2026-11-06. Old "~1975-1980" premise for this entire section was wrong.)*
-**Confirmed Placements (engine 2026-10-06):** ASC Libra 0°29' | Sun Cancer 18°04' Ashlesha H10 | Moon Gemini 12°49' Ardra H9 | Mercury Cancer 8°38' H10 | Venus Virgo 2°53' H12 | Mars Taurus 28°01' | Jupiter Libra 12°35' | Saturn Aquarius 17°23' H5 | Rahu Libra 25°54' H1
-**Retracted:** ~~Mars debilitated~~ (Mars Taurus — not debilitated); ~~Jupiter exalted~~ (Jupiter Libra — in fall, opposite of exalted); ~~Neecha Bhanga Raja Yoga~~ (no debilitation to cancel); ~~Cancer ASC / Sun-Jupiter in same sign~~ — all below rest on the wrong premise.
+**Confirmed Placements (engine, Aug 8 1994):** ASC Libra 3°46' Chitra P4 (noon, provisional) | Sun Cancer 21°53' Ashlesha P2 H10 | Moon **Leo 5°49' Magha P2 H11** | Mercury Cancer 16°52' Ashlesha P1 H10 | Venus Virgo 7°07' UP P4 H12 | Mars **Gemini 0°42' Mrigashira P3 H9** | Jupiter Libra 12°59' Swati P2 H1 | Saturn Aquarius 16°59' Shatabhisha P4 H5 (R) | Rahu Libra 25°41' H1 / Ketu Aries 25°41' H7
+**Retracted:** ~~Mars debilitated~~ (Mars Gemini 0°42' — not debilitated); ~~Jupiter exalted~~ (Jupiter Libra 12°59' — neither exalted nor debilitated); ~~Neecha Bhanga Raja Yoga~~ (no debilitation to cancel); ~~Cancer ASC / Sun-Jupiter in same sign~~ — all below rest on the wrong premise.
 
 ### ~~Known Patterns~~ — RETRACTED (2026-10-06)
 
-~~**Mars Debilitated:** Passive-aggressive tendencies / struggles with assertiveness / indirect anger / must learn to assert self through patience~~ — **retracted: Mars is in Taurus, not debilitated.**
+~~**Mars Debilitated:** Passive-aggressive tendencies / struggles with assertiveness / indirect anger / must learn to assert self through patience~~ — **retracted: Mars is in Gemini (0°42'), not debilitated.**
 
-~~**Jupiter Exalted:** Extraordinary wisdom and spiritual teaching / generosity / natural teaching ability / spiritual authority~~ — **retracted: Jupiter is in Libra (detriment), the opposite of exaltation.**
+~~**Jupiter Exalted:** Extraordinary wisdom and spiritual teaching / generosity / natural teaching ability / spiritual authority~~ — **retracted: Jupiter is in Libra (12°59'), neutral — neither exalted nor debilitated.**
 
-~~**Neecha Bhanga Raja Yoga (Cancellation of Debilitation):** Mars debilitated + Jupiter exalted in same sign (Cancer) / struggles are TRANSFORMED through wisdom / greatest challenges become greatest strengths / Mars gains strength through Jupiter's exaltation~~ — **retracted: neither limb exists — no Mars debilitation, no Jupiter exaltation, not in the same sign.** <!-- TRIAGE: engine Jupiter Libra 12°35 IS in fall — a genuine debilitated-Jupiter chart; any positive "exalted Jupiter" readings must be rebuilt from Jupiter-in-Libra, not reused. -->
+~~**Neecha Bhanga Raja Yoga (Cancellation of Debilitation):** Mars debilitated + Jupiter exalted in same sign (Cancer) / struggles are TRANSFORMED through wisdom / greatest challenges become greatest strengths / Mars gains strength through Jupiter's exaltation~~ — **retracted: neither limb exists — no Mars debilitation, no Jupiter exaltation, not in the same sign.** <!-- TRIAGE: engine Jupiter Libra 12°59 is neutral (neither exalted nor debilitated); any positive "exalted Jupiter" readings must be rebuilt from Jupiter-in-Libra, not reused. -->
 
 ### Annual Profections
 
@@ -402,7 +402,7 @@ BIOLOGICAL PARENTS
 ### The Mahi Family's Complete Profile
 
 **Strengths:**
-1. ~~**Extraordinary Wisdom:** Jupiter exalted in Kamel + Oumkeltoum, Jupiter strong in Father~~ — **retracted:** Kamel's Jupiter is in own sign (Sagittarius, not exalted); Oumkeltoum's Jupiter is in Libra (detriment); Father's Jupiter Capricorn (no dignity)
+1. ~~**Extraordinary Wisdom:** Jupiter exalted in Kamel + Oumkeltoum, Jupiter strong in Father~~ — **retracted:** Kamel's Jupiter is in own sign (Sagittarius, not exalted); Oumkeltoum's Jupiter is in Libra 12°59' (neutral, not exalted); Father's Jupiter is in Capricorn (debilitated/fall)
 2. **Spiritual Vision:** Fomalhusha conjunctions — *TRIAGE: not engine-verified*
 3. **Royal Authority:** Regulus connections — *TRIAGE: not engine-verified*
 4. **Secret Alignment:** Sun-Moon + Jupiter-Venus antiscia — *TRIAGE: not engine-verified*
